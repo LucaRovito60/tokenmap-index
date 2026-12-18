@@ -5,7 +5,7 @@
   "description": "The Python micro framework for building web applications.",
   "stars": 73623,
   "commit": "49943b5a94413a530761350f04e896f76e8d620e",
-  "scannedAt": "2026-12-18T10:22:53.968Z",
+  "scannedAt": "2026-12-18T10:27:24.968Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

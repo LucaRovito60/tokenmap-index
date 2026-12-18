@@ -3,9 +3,9 @@
   "repo": "n8n-io/n8n",
   "category": "app",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 214529,
+  "stars": 214530,
   "commit": "ba6a3e1ba1a70a1bc6c030b8c48078f58fb2e075",
-  "scannedAt": "2026-12-18T10:23:37.335Z",
+  "scannedAt": "2026-12-18T10:28:03.651Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

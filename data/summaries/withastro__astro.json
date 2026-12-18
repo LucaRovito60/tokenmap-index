@@ -5,7 +5,7 @@
   "description": "The web framework for content-driven websites.",
   "stars": 64676,
   "commit": "a2fe33ea970a36739d191a2d16859bb914dbb0ab",
-  "scannedAt": "2026-12-18T10:21:49.246Z",
+  "scannedAt": "2026-12-18T10:26:31.137Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

@@ -5,7 +5,7 @@
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
   "stars": 116135,
   "commit": "d531bddca9bf94020f361c7e5df5428baa159087",
-  "scannedAt": "2026-12-18T10:23:57.877Z",
+  "scannedAt": "2026-12-18T10:28:23.616Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

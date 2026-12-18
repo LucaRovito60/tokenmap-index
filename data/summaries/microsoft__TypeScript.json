@@ -5,7 +5,7 @@
   "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
   "stars": 112082,
   "commit": "936387e23bdb49cda89ab1bd81b8e04b2a7eb077",
-  "scannedAt": "2026-12-18T10:22:26.922Z",
+  "scannedAt": "2026-12-18T10:27:02.321Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

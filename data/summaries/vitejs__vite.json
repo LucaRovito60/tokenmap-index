@@ -5,7 +5,7 @@
   "description": "Next generation frontend tooling. It's fast!",
   "stars": 84539,
   "commit": "e89f649086e1fe3b5a8fa73185bffafdae01ed41",
-  "scannedAt": "2026-12-18T10:21:35.986Z",
+  "scannedAt": "2026-12-18T10:26:19.740Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

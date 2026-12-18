@@ -5,7 +5,7 @@
   "description": "The library for web and native user interfaces.",
   "stars": 251499,
   "commit": "e1dc39a000fdca480a56ed38ea9fbb25c1729037",
-  "scannedAt": "2026-12-18T10:21:41.692Z",
+  "scannedAt": "2026-12-18T10:26:23.829Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

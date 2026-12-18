@@ -4,13 +4,13 @@
   "category": "app",
   "description": "Visual Studio Code",
   "stars": 194520,
-  "commit": "b05673b16512cf47b88fa90e78d87aa645ad1de3",
-  "scannedAt": "2026-12-18T10:24:17.057Z",
+  "commit": "1ae90cd3f819fdba47abaf7a371d59d381219af8",
+  "scannedAt": "2026-12-18T10:28:29.540Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 81681803,
-    "bytes": 317637716,
+    "tokens": 81682410,
+    "bytes": 317640238,
     "files": 21389,
     "skippedFiles": 342
   },
@@ -18,23 +18,23 @@
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 638.1391
+      "share": 638.1438
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 408.409
+      "share": 408.4121
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 81.6818
+      "share": 81.6824
     }
   ],
   "folders": [
     {
       "name": "src",
-      "tokens": 56187390,
+      "tokens": 56187997,
       "files": 14004,
       "share": 0.6879
     },
@@ -134,7 +134,7 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 565,
-      "tokens": 32590683,
+      "tokens": 32590713,
       "share": 0.399
     },
     "noise": {
