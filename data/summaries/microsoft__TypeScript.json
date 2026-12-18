@@ -1,0 +1,277 @@
+{
+  "summarySchema": 1,
+  "repo": "microsoft/TypeScript",
+  "category": "tooling",
+  "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+  "stars": 112082,
+  "commit": "936387e23bdb49cda89ab1bd81b8e04b2a7eb077",
+  "scannedAt": "2026-12-18T09:53:17.072Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 68923913,
+    "bytes": 230383947,
+    "files": 70159,
+    "skippedFiles": 28
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 538.4681
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 344.6196
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 68.9239
+    }
+  ],
+  "folders": [
+    {
+      "name": "tsc",
+      "tokens": 67435316,
+      "files": 69679,
+      "share": 0.9784
+    },
+    {
+      "name": "packages",
+      "tokens": 1009254,
+      "files": 299,
+      "share": 0.0146
+    },
+    {
+      "name": "tools",
+      "tokens": 316289,
+      "files": 126,
+      "share": 0.0046
+    },
+    {
+      "name": "(root files)",
+      "tokens": 123074,
+      "files": 20,
+      "share": 0.0018
+    },
+    {
+      "name": ".github",
+      "tokens": 23683,
+      "files": 26,
+      "share": 0.0003
+    },
+    {
+      "name": "docs",
+      "tokens": 14091,
+      "files": 4,
+      "share": 0.0002
+    },
+    {
+      "name": ".vscode",
+      "tokens": 1979,
+      "files": 4,
+      "share": 0
+    },
+    {
+      "name": ".devcontainer",
+      "tokens": 227,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 300,
+      "tokens": 28162774,
+      "share": 0.4086
+    },
+    "noise": {
+      "tokens": 3457306,
+      "files": 314,
+      "share": 0.0502,
+      "kinds": [
+        {
+          "kind": "generated",
+          "tokens": 3255296,
+          "files": 307,
+          "share": 0.0472
+        },
+        {
+          "kind": "minified",
+          "tokens": 124749,
+          "files": 2,
+          "share": 0.0018
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 73721,
+          "files": 3,
+          "share": 0.0011
+        },
+        {
+          "kind": "svg",
+          "tokens": 3540,
+          "files": 2,
+          "share": 0.0001
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/hugeDeclarationOutputGetsTruncatedWithError.types",
+      "tokens": 2645647,
+      "share": 0.0384,
+      "bytes": 5207103
+    },
+    {
+      "path": "tsc/internal/fourslash/tests/codeFixClassImplementInterfaceNoTruncation_test.go",
+      "tokens": 1191954,
+      "share": 0.0173,
+      "bytes": 4029319
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/fourslash/goToDefinition/reallyLargeFile.baseline.jsonc",
+      "tokens": 1167439,
+      "share": 0.0169,
+      "bytes": 2334927
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/nestedSpreadsAndWidening.types",
+      "tokens": 989977,
+      "share": 0.0144,
+      "bytes": 2523556
+    },
+    {
+      "path": "tsc/internal/fourslash/tests/codeFixClassImplementInterfaceNoTruncationProperties_test.go",
+      "tokens": 761124,
+      "share": 0.011,
+      "bytes": 1501770
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/parsingDeepParenthensizedExpression.types",
+      "tokens": 691319,
+      "share": 0.01,
+      "bytes": 1209120
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/crossProductUnionIntersectionRepeatedPropDeclarationsNoOOM1.types",
+      "tokens": 597431,
+      "share": 0.0087,
+      "bytes": 2003915
+    },
+    {
+      "path": "tsc/testdata/fixtures/compiler/checker.ts",
+      "tokens": 597267,
+      "share": 0.0087,
+      "bytes": 3151774
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/iteratorZip(exactoptionalpropertytypes=false).types",
+      "tokens": 559406,
+      "share": 0.0081,
+      "bytes": 1794654
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/iteratorZip(exactoptionalpropertytypes=true).types",
+      "tokens": 557734,
+      "share": 0.0081,
+      "bytes": 1786750
+    },
+    {
+      "path": "tsc/internal/bundled/libs/lib.dom.d.ts",
+      "tokens": 546802,
+      "share": 0.0079,
+      "bytes": 2399570
+    },
+    {
+      "path": "tsc/testdata/fixtures/lib/dom.generated.d.ts",
+      "tokens": 535804,
+      "share": 0.0078,
+      "bytes": 2348669
+    },
+    {
+      "path": "tsc/internal/fourslash/tests/excessivelyLargeArrayLiteralCompletions_test.go",
+      "tokens": 527722,
+      "share": 0.0077,
+      "bytes": 1144573
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/resolvingClassDeclarationWhenInBaseTypeResolution.symbols",
+      "tokens": 469811,
+      "share": 0.0068,
+      "bytes": 1590726
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/largeControlFlowGraph.types",
+      "tokens": 450069,
+      "share": 0.0065,
+      "bytes": 790299
+    },
+    {
+      "path": "tsc/internal/checker/checker.go",
+      "tokens": 364847,
+      "share": 0.0053,
+      "bytes": 1487472
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/conformance/fixSignatureCaching.types",
+      "tokens": 281844,
+      "share": 0.0041,
+      "bytes": 736880
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/largeControlFlowGraph.symbols",
+      "tokens": 280078,
+      "share": 0.0041,
+      "bytes": 760329
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/excessivelyLargeTupleSpread(checkorder=default).types",
+      "tokens": 279830,
+      "share": 0.0041,
+      "bytes": 331239
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/excessivelyLargeTupleSpread(checkorder=typesfirst).types",
+      "tokens": 279830,
+      "share": 0.0041,
+      "bytes": 331239
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/unionSubtypeReductionErrors.types",
+      "tokens": 277287,
+      "share": 0.004,
+      "bytes": 570035
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/recursiveConditionalCrash3.types",
+      "tokens": 230569,
+      "share": 0.0033,
+      "bytes": 630613
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/mappedTypeRecursiveInference.types",
+      "tokens": 226060,
+      "share": 0.0033,
+      "bytes": 835749
+    },
+    {
+      "path": "tsc/testdata/baselines/reference/compiler/conditionalTypeDiscriminatingLargeUnionRegularTypeFetchingSpeedReasonable.symbols",
+      "tokens": 219614,
+      "share": 0.0032,
+      "bytes": 868611
+    },
+    {
+      "path": "tsc/internal/diagnostics/diagnostics_generated.go",
+      "tokens": 196867,
+      "share": 0.0029,
+      "bytes": 765517,
+      "noise": "generated"
+    }
+  ]
+}

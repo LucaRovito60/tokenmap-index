@@ -1,0 +1,350 @@
+{
+  "summarySchema": 1,
+  "repo": "oven-sh/bun",
+  "category": "runtime",
+  "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+  "stars": 97352,
+  "commit": "611a1b804d1eee5488426ec507623213f8ebb2a3",
+  "scannedAt": "2026-12-18T09:54:35.587Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 104663526,
+    "bytes": 369684843,
+    "files": 104417,
+    "skippedFiles": 757
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 817.6838
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 523.3176
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 104.6635
+    }
+  ],
+  "folders": [
+    {
+      "name": "test",
+      "tokens": 68147225,
+      "files": 93568,
+      "share": 0.6511
+    },
+    {
+      "name": "src",
+      "tokens": 29404262,
+      "files": 7315,
+      "share": 0.2809
+    },
+    {
+      "name": "packages",
+      "tokens": 2061502,
+      "files": 322,
+      "share": 0.0197
+    },
+    {
+      "name": "scripts",
+      "tokens": 1499016,
+      "files": 364,
+      "share": 0.0143
+    },
+    {
+      "name": "docs",
+      "tokens": 1428899,
+      "files": 1431,
+      "share": 0.0137
+    },
+    {
+      "name": "bench",
+      "tokens": 924152,
+      "files": 403,
+      "share": 0.0088
+    },
+    {
+      "name": "tools",
+      "tokens": 833334,
+      "files": 359,
+      "share": 0.008
+    },
+    {
+      "name": "(root files)",
+      "tokens": 88472,
+      "files": 42,
+      "share": 0.0008
+    },
+    {
+      "name": "completions",
+      "tokens": 71128,
+      "files": 4,
+      "share": 0.0007
+    },
+    {
+      "name": "patches",
+      "tokens": 58342,
+      "files": 53,
+      "share": 0.0006
+    },
+    {
+      "name": ".github",
+      "tokens": 37431,
+      "files": 37,
+      "share": 0.0004
+    },
+    {
+      "name": ".buildkite",
+      "tokens": 31366,
+      "files": 10,
+      "share": 0.0003
+    },
+    {
+      "name": ".claude",
+      "tokens": 28149,
+      "files": 18,
+      "share": 0.0003
+    },
+    {
+      "name": "misctools",
+      "tokens": 26978,
+      "files": 10,
+      "share": 0.0003
+    },
+    {
+      "name": "mordant-baseline",
+      "tokens": 11203,
+      "files": 468,
+      "share": 0.0001
+    },
+    {
+      "name": ".vscode",
+      "tokens": 6181,
+      "files": 5,
+      "share": 0.0001
+    },
+    {
+      "name": "dockerhub",
+      "tokens": 5813,
+      "files": 7,
+      "share": 0.0001
+    },
+    {
+      "name": ".cursor",
+      "tokens": 73,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 667,
+      "tokens": 37632560,
+      "share": 0.3596
+    },
+    "noise": {
+      "tokens": 7325474,
+      "files": 2404,
+      "share": 0.07,
+      "kinds": [
+        {
+          "kind": "lockfile",
+          "tokens": 2832576,
+          "files": 183,
+          "share": 0.0271
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 1997883,
+          "files": 909,
+          "share": 0.0191
+        },
+        {
+          "kind": "generated",
+          "tokens": 1297625,
+          "files": 1234,
+          "share": 0.0124
+        },
+        {
+          "kind": "minified",
+          "tokens": 1126057,
+          "files": 41,
+          "share": 0.0108
+        },
+        {
+          "kind": "svg",
+          "tokens": 71333,
+          "files": 37,
+          "share": 0.0007
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "test/cli/check/differential-cases.json",
+      "tokens": 1265093,
+      "share": 0.0121,
+      "bytes": 3668969
+    },
+    {
+      "path": "test/js/node/test/fixtures/snapshot/typescript.js",
+      "tokens": 948038,
+      "share": 0.0091,
+      "bytes": 2322771
+    },
+    {
+      "path": "packages/bun-usockets/certdata.txt",
+      "tokens": 656380,
+      "share": 0.0063,
+      "bytes": 1356175
+    },
+    {
+      "path": "test/cli/check/check.test.ts",
+      "tokens": 651240,
+      "share": 0.0062,
+      "bytes": 2244881
+    },
+    {
+      "path": "test/cli/install/migration/contoso-test/package-lock.json",
+      "tokens": 544960,
+      "share": 0.0052,
+      "bytes": 1388255,
+      "noise": "lockfile"
+    },
+    {
+      "path": "test/expected-durations.json",
+      "tokens": 464802,
+      "share": 0.0044,
+      "bytes": 1292487
+    },
+    {
+      "path": "test/integration/next-pages/test/__snapshots__/next-build.test.ts.snap",
+      "tokens": 458962,
+      "share": 0.0044,
+      "bytes": 1318706,
+      "noise": "snapshot"
+    },
+    {
+      "path": "bench/react-hello-world/react-hello-world.node.js",
+      "tokens": 405220,
+      "share": 0.0039,
+      "bytes": 1506667
+    },
+    {
+      "path": "test/aot/from-source/link/a-formatter-is-told-of-what-was-let-go-on-one-thread-and-on-the-lanes-alike.ir",
+      "tokens": 386431,
+      "share": 0.0037,
+      "bytes": 1148234
+    },
+    {
+      "path": "test/cli/lint/lint.test.ts",
+      "tokens": 337320,
+      "share": 0.0032,
+      "bytes": 1218808
+    },
+    {
+      "path": "test/js/bun/xml/xml-test-suite.test.ts",
+      "tokens": 319353,
+      "share": 0.0031,
+      "bytes": 1001969
+    },
+    {
+      "path": "test/aot/generate/arrays.ts",
+      "tokens": 281295,
+      "share": 0.0027,
+      "bytes": 777488
+    },
+    {
+      "path": "test/cli/format/sort-imports/organize.json",
+      "tokens": 281173,
+      "share": 0.0027,
+      "bytes": 712070
+    },
+    {
+      "path": "test/aot/generate/objects.ts",
+      "tokens": 250503,
+      "share": 0.0024,
+      "bytes": 603081
+    },
+    {
+      "path": "test/js/bun/css/files/bulma.css",
+      "tokens": 243001,
+      "share": 0.0023,
+      "bytes": 763189
+    },
+    {
+      "path": "test/cli/lint/oracle/plugins/oxlint/audit.json",
+      "tokens": 231378,
+      "share": 0.0022,
+      "bytes": 829907
+    },
+    {
+      "path": "test/integration/next-pages/test/__snapshots__/dev-server.test.ts.snap",
+      "tokens": 229497,
+      "share": 0.0022,
+      "bytes": 659409,
+      "noise": "snapshot"
+    },
+    {
+      "path": "test/integration/next-pages/test/__snapshots__/dev-server-ssr-100.test.ts.snap",
+      "tokens": 229492,
+      "share": 0.0022,
+      "bytes": 659389,
+      "noise": "snapshot"
+    },
+    {
+      "path": "test/js/bun/css/files/bulma.min.css",
+      "tokens": 212723,
+      "share": 0.002,
+      "bytes": 674306,
+      "noise": "minified"
+    },
+    {
+      "path": "test/cli/install/migration/npm-arborist/audit-omit/package-lock.json",
+      "tokens": 211494,
+      "share": 0.002,
+      "bytes": 565572,
+      "noise": "lockfile"
+    },
+    {
+      "path": "src/runtime/cli/add_completions.rs",
+      "tokens": 200354,
+      "share": 0.0019,
+      "bytes": 313417,
+      "noise": "generated"
+    },
+    {
+      "path": "test/cli/lint/oracle/plugins/oxlint/projects.ts",
+      "tokens": 194069,
+      "share": 0.0019,
+      "bytes": 624640
+    },
+    {
+      "path": "test/cli/install/bun-install.test.ts",
+      "tokens": 180177,
+      "share": 0.0017,
+      "bytes": 698068
+    },
+    {
+      "path": "test/bun.lock",
+      "tokens": 176099,
+      "share": 0.0017,
+      "bytes": 346888,
+      "noise": "lockfile"
+    },
+    {
+      "path": "test/cli/format/format.test.ts",
+      "tokens": 174551,
+      "share": 0.0017,
+      "bytes": 570339
+    }
+  ]
+}

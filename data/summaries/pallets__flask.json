@@ -1,0 +1,260 @@
+{
+  "summarySchema": 1,
+  "repo": "pallets/flask",
+  "category": "framework",
+  "description": "The Python micro framework for building web applications.",
+  "stars": 73622,
+  "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+  "scannedAt": "2026-12-18T09:53:40.590Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 405088,
+    "bytes": 1447561,
+    "files": 231,
+    "skippedFiles": 5
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 3.1648
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 2.0254
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 0.4051
+    }
+  ],
+  "folders": [
+    {
+      "name": "(root files)",
+      "tokens": 151809,
+      "files": 9,
+      "share": 0.3748
+    },
+    {
+      "name": "docs",
+      "tokens": 109016,
+      "files": 82,
+      "share": 0.2691
+    },
+    {
+      "name": "src",
+      "tokens": 78063,
+      "files": 26,
+      "share": 0.1927
+    },
+    {
+      "name": "tests",
+      "tokens": 52371,
+      "files": 61,
+      "share": 0.1293
+    },
+    {
+      "name": "examples",
+      "tokens": 10968,
+      "files": 42,
+      "share": 0.0271
+    },
+    {
+      "name": ".github",
+      "tokens": 2698,
+      "files": 9,
+      "share": 0.0067
+    },
+    {
+      "name": ".devcontainer",
+      "tokens": 163,
+      "files": 2,
+      "share": 0.0004
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 1,
+      "tokens": 130291,
+      "share": 0.3216
+    },
+    "noise": {
+      "tokens": 136094,
+      "files": 4,
+      "share": 0.336,
+      "kinds": [
+        {
+          "kind": "lockfile",
+          "tokens": 130291,
+          "files": 1,
+          "share": 0.3216
+        },
+        {
+          "kind": "svg",
+          "tokens": 5803,
+          "files": 3,
+          "share": 0.0143
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "uv.lock",
+      "tokens": 130291,
+      "share": 0.3216,
+      "bytes": 279196,
+      "noise": "lockfile"
+    },
+    {
+      "path": "CHANGES.rst",
+      "tokens": 18432,
+      "share": 0.0455,
+      "bytes": 73668
+    },
+    {
+      "path": "src/flask/app.py",
+      "tokens": 14378,
+      "share": 0.0355,
+      "bytes": 67780
+    },
+    {
+      "path": "tests/test_basic.py",
+      "tokens": 13279,
+      "share": 0.0328,
+      "bytes": 54281
+    },
+    {
+      "path": "src/flask/sansio/app.py",
+      "tokens": 8752,
+      "share": 0.0216,
+      "bytes": 39534
+    },
+    {
+      "path": "src/flask/cli.py",
+      "tokens": 8463,
+      "share": 0.0209,
+      "bytes": 36756
+    },
+    {
+      "path": "tests/test_blueprints.py",
+      "tokens": 7681,
+      "share": 0.019,
+      "bytes": 31287
+    },
+    {
+      "path": "docs/quickstart.rst",
+      "tokens": 7077,
+      "share": 0.0175,
+      "bytes": 30055
+    },
+    {
+      "path": "docs/config.rst",
+      "tokens": 6755,
+      "share": 0.0167,
+      "bytes": 29006
+    },
+    {
+      "path": "src/flask/sansio/scaffold.py",
+      "tokens": 6669,
+      "share": 0.0165,
+      "bytes": 30633
+    },
+    {
+      "path": "src/flask/sansio/blueprints.py",
+      "tokens": 5793,
+      "share": 0.0143,
+      "bytes": 27017
+    },
+    {
+      "path": "src/flask/helpers.py",
+      "tokens": 5686,
+      "share": 0.014,
+      "bytes": 24511
+    },
+    {
+      "path": "tests/test_cli.py",
+      "tokens": 4917,
+      "share": 0.0121,
+      "bytes": 20303
+    },
+    {
+      "path": "docs/api.rst",
+      "tokens": 4621,
+      "share": 0.0114,
+      "bytes": 21212
+    },
+    {
+      "path": "docs/tutorial/tests.rst",
+      "tokens": 4258,
+      "share": 0.0105,
+      "bytes": 18268
+    },
+    {
+      "path": "src/flask/ctx.py",
+      "tokens": 4086,
+      "share": 0.0101,
+      "bytes": 18261
+    },
+    {
+      "path": "docs/errorhandling.rst",
+      "tokens": 4054,
+      "share": 0.01,
+      "bytes": 18376
+    },
+    {
+      "path": "docs/cli.rst",
+      "tokens": 3993,
+      "share": 0.0099,
+      "bytes": 16701
+    },
+    {
+      "path": "tests/test_templating.py",
+      "tokens": 3739,
+      "share": 0.0092,
+      "bytes": 15403
+    },
+    {
+      "path": "src/flask/sessions.py",
+      "tokens": 3298,
+      "share": 0.0081,
+      "bytes": 14955
+    },
+    {
+      "path": "docs/_static/flask-name.svg",
+      "tokens": 3040,
+      "share": 0.0075,
+      "bytes": 5311,
+      "noise": "svg"
+    },
+    {
+      "path": "docs/web-security.rst",
+      "tokens": 2974,
+      "share": 0.0073,
+      "bytes": 13085
+    },
+    {
+      "path": "docs/extensiondev.rst",
+      "tokens": 2841,
+      "share": 0.007,
+      "bytes": 12918
+    },
+    {
+      "path": "src/flask/config.py",
+      "tokens": 2841,
+      "share": 0.007,
+      "bytes": 13219
+    },
+    {
+      "path": "docs/tutorial/blog.rst",
+      "tokens": 2743,
+      "share": 0.0068,
+      "bytes": 11388
+    }
+  ]
+}

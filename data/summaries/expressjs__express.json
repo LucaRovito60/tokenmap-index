@@ -1,0 +1,233 @@
+{
+  "summarySchema": 1,
+  "repo": "expressjs/express",
+  "category": "framework",
+  "description": "Fast, unopinionated, minimalist web framework for node.",
+  "stars": 69764,
+  "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+  "scannedAt": "2026-12-18T09:53:21.681Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 192638,
+    "bytes": 726782,
+    "files": 216,
+    "skippedFiles": 0
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 1.505
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 0.9632
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 0.1926
+    }
+  ],
+  "folders": [
+    {
+      "name": "test",
+      "tokens": 112423,
+      "files": 114,
+      "share": 0.5836
+    },
+    {
+      "name": "(root files)",
+      "tokens": 44134,
+      "files": 10,
+      "share": 0.2291
+    },
+    {
+      "name": "lib",
+      "tokens": 16201,
+      "files": 6,
+      "share": 0.0841
+    },
+    {
+      "name": "examples",
+      "tokens": 15823,
+      "files": 80,
+      "share": 0.0821
+    },
+    {
+      "name": ".github",
+      "tokens": 4057,
+      "files": 6,
+      "share": 0.0211
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 1,
+      "tokens": 39472,
+      "share": 0.2049
+    },
+    "noise": {
+      "tokens": 0,
+      "files": 0,
+      "share": 0,
+      "kinds": []
+    }
+  },
+  "files": [
+    {
+      "path": "History.md",
+      "tokens": 39472,
+      "share": 0.2049,
+      "bytes": 121595
+    },
+    {
+      "path": "test/app.router.js",
+      "tokens": 7509,
+      "share": 0.039,
+      "bytes": 29833
+    },
+    {
+      "path": "test/express.urlencoded.js",
+      "tokens": 6610,
+      "share": 0.0343,
+      "bytes": 26741
+    },
+    {
+      "path": "lib/response.js",
+      "tokens": 6552,
+      "share": 0.034,
+      "bytes": 25089
+    },
+    {
+      "path": "test/res.sendFile.js",
+      "tokens": 6232,
+      "share": 0.0324,
+      "bytes": 27108
+    },
+    {
+      "path": "test/express.json.js",
+      "tokens": 6162,
+      "share": 0.032,
+      "bytes": 23675
+    },
+    {
+      "path": "test/express.static.js",
+      "tokens": 5844,
+      "share": 0.0303,
+      "bytes": 23498
+    },
+    {
+      "path": "test/express.text.js",
+      "tokens": 4530,
+      "share": 0.0235,
+      "bytes": 17277
+    },
+    {
+      "path": "test/Router.js",
+      "tokens": 4322,
+      "share": 0.0224,
+      "bytes": 17372
+    },
+    {
+      "path": "test/express.raw.js",
+      "tokens": 4166,
+      "share": 0.0216,
+      "bytes": 16296
+    },
+    {
+      "path": "test/res.send.js",
+      "tokens": 3926,
+      "share": 0.0204,
+      "bytes": 15572
+    },
+    {
+      "path": "test/app.render.js",
+      "tokens": 3864,
+      "share": 0.0201,
+      "bytes": 16932
+    },
+    {
+      "path": "lib/application.js",
+      "tokens": 3555,
+      "share": 0.0185,
+      "bytes": 13953
+    },
+    {
+      "path": "test/app.use.js",
+      "tokens": 3534,
+      "share": 0.0183,
+      "bytes": 12605
+    },
+    {
+      "path": "lib/request.js",
+      "tokens": 3306,
+      "share": 0.0172,
+      "bytes": 12283
+    },
+    {
+      "path": "Readme.md",
+      "tokens": 3029,
+      "share": 0.0157,
+      "bytes": 10375
+    },
+    {
+      "path": "test/res.download.js",
+      "tokens": 2983,
+      "share": 0.0155,
+      "bytes": 13112
+    },
+    {
+      "path": "test/res.jsonp.js",
+      "tokens": 2684,
+      "share": 0.0139,
+      "bytes": 10853
+    },
+    {
+      "path": "test/res.render.js",
+      "tokens": 2370,
+      "share": 0.0123,
+      "bytes": 9738
+    },
+    {
+      "path": "test/res.location.js",
+      "tokens": 1995,
+      "share": 0.0104,
+      "bytes": 8421
+    },
+    {
+      "path": "test/app.param.js",
+      "tokens": 1907,
+      "share": 0.0099,
+      "bytes": 7560
+    },
+    {
+      "path": "test/res.cookie.js",
+      "tokens": 1878,
+      "share": 0.0097,
+      "bytes": 7428
+    },
+    {
+      "path": "test/req.is.js",
+      "tokens": 1696,
+      "share": 0.0088,
+      "bytes": 7020
+    },
+    {
+      "path": "test/res.redirect.js",
+      "tokens": 1566,
+      "share": 0.0081,
+      "bytes": 6121
+    },
+    {
+      "path": "test/Route.js",
+      "tokens": 1545,
+      "share": 0.008,
+      "bytes": 6480
+    }
+  ]
+}

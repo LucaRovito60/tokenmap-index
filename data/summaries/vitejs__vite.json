@@ -1,0 +1,275 @@
+{
+  "summarySchema": 1,
+  "repo": "vitejs/vite",
+  "category": "tooling",
+  "description": "Next generation frontend tooling. It's fast!",
+  "stars": 84539,
+  "commit": "e89f649086e1fe3b5a8fa73185bffafdae01ed41",
+  "scannedAt": "2026-12-18T09:52:44.651Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 2130477,
+    "bytes": 6997256,
+    "files": 2964,
+    "skippedFiles": 95
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 16.6444
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 10.6524
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 2.1305
+    }
+  ],
+  "folders": [
+    {
+      "name": "packages",
+      "tokens": 1123794,
+      "files": 906,
+      "share": 0.5275
+    },
+    {
+      "name": "docs",
+      "tokens": 399462,
+      "files": 116,
+      "share": 0.1875
+    },
+    {
+      "name": "playground",
+      "tokens": 371202,
+      "files": 1891,
+      "share": 0.1742
+    },
+    {
+      "name": "(root files)",
+      "tokens": 215331,
+      "files": 15,
+      "share": 0.1011
+    },
+    {
+      "name": ".github",
+      "tokens": 15501,
+      "files": 24,
+      "share": 0.0073
+    },
+    {
+      "name": "scripts",
+      "tokens": 2653,
+      "files": 8,
+      "share": 0.0012
+    },
+    {
+      "name": "patches",
+      "tokens": 2534,
+      "files": 4,
+      "share": 0.0012
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 9,
+      "tokens": 678437,
+      "share": 0.3184
+    },
+    "noise": {
+      "tokens": 650085,
+      "files": 130,
+      "share": 0.3051,
+      "kinds": [
+        {
+          "kind": "svg",
+          "tokens": 435401,
+          "files": 115,
+          "share": 0.2044
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 202620,
+          "files": 3,
+          "share": 0.0951
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 7292,
+          "files": 7,
+          "share": 0.0034
+        },
+        {
+          "kind": "generated",
+          "tokens": 4772,
+          "files": 5,
+          "share": 0.0022
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "pnpm-lock.yaml",
+      "tokens": 202604,
+      "share": 0.0951,
+      "bytes": 473092,
+      "noise": "lockfile"
+    },
+    {
+      "path": "docs/images/vite-environments.svg",
+      "tokens": 165847,
+      "share": 0.0778,
+      "bytes": 265939,
+      "noise": "svg"
+    },
+    {
+      "path": "packages/vite/CHANGELOG.md",
+      "tokens": 122839,
+      "share": 0.0577,
+      "bytes": 336130
+    },
+    {
+      "path": "packages/create-vite/CHANGELOG.md",
+      "tokens": 55252,
+      "share": 0.0259,
+      "bytes": 149350
+    },
+    {
+      "path": "packages/plugin-legacy/CHANGELOG.md",
+      "tokens": 35930,
+      "share": 0.0169,
+      "bytes": 97674
+    },
+    {
+      "path": "packages/vite/src/node/plugins/css.ts",
+      "tokens": 28579,
+      "share": 0.0134,
+      "bytes": 123379
+    },
+    {
+      "path": "packages/vite/LICENSE.md",
+      "tokens": 24019,
+      "share": 0.0113,
+      "bytes": 110067
+    },
+    {
+      "path": "packages/vite/src/node/config.ts",
+      "tokens": 21955,
+      "share": 0.0103,
+      "bytes": 92564
+    },
+    {
+      "path": "playground/assets/nested/donuts-large.svg",
+      "tokens": 21412,
+      "share": 0.0101,
+      "bytes": 82340,
+      "noise": "svg"
+    },
+    {
+      "path": "packages/vite/src/node/__tests__/build.spec.ts",
+      "tokens": 18745,
+      "share": 0.0088,
+      "bytes": 78061
+    },
+    {
+      "path": "packages/vite/src/node/utils.ts",
+      "tokens": 17139,
+      "share": 0.008,
+      "bytes": 65468
+    },
+    {
+      "path": "packages/vite/src/node/__tests__/config.spec.ts",
+      "tokens": 16798,
+      "share": 0.0079,
+      "bytes": 70774
+    },
+    {
+      "path": "packages/vite/src/node/__tests__/utils.spec.ts",
+      "tokens": 16746,
+      "share": 0.0079,
+      "bytes": 52925
+    },
+    {
+      "path": "packages/vite/src/node/build.ts",
+      "tokens": 15111,
+      "share": 0.0071,
+      "bytes": 62152
+    },
+    {
+      "path": "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+      "tokens": 14158,
+      "share": 0.0066,
+      "bytes": 49591
+    },
+    {
+      "path": "playground/hmr/__tests__/hmr.spec.ts",
+      "tokens": 13857,
+      "share": 0.0065,
+      "bytes": 55546
+    },
+    {
+      "path": "packages/vite/src/node/plugins/html.ts",
+      "tokens": 13308,
+      "share": 0.0062,
+      "bytes": 57836
+    },
+    {
+      "path": "docs/images/vite-3-cold-start.svg",
+      "tokens": 13230,
+      "share": 0.0062,
+      "bytes": 31165,
+      "noise": "svg"
+    },
+    {
+      "path": "packages/vite/src/node/server/index.ts",
+      "tokens": 11256,
+      "share": 0.0053,
+      "bytes": 47948
+    },
+    {
+      "path": "packages/vite/src/node/optimizer/index.ts",
+      "tokens": 11146,
+      "share": 0.0052,
+      "bytes": 46834
+    },
+    {
+      "path": "docs/guide/features.md",
+      "tokens": 10044,
+      "share": 0.0047,
+      "bytes": 41419
+    },
+    {
+      "path": "packages/vite/src/node/server/pluginContainer.ts",
+      "tokens": 9860,
+      "share": 0.0046,
+      "bytes": 41461
+    },
+    {
+      "path": "playground/assets/css/css-url.css",
+      "tokens": 9794,
+      "share": 0.0046,
+      "bytes": 16216
+    },
+    {
+      "path": "playground/assets/index.html",
+      "tokens": 9558,
+      "share": 0.0045,
+      "bytes": 27385
+    },
+    {
+      "path": "docs/images/cultrepo-tv.svg",
+      "tokens": 9380,
+      "share": 0.0044,
+      "bytes": 15672,
+      "noise": "svg"
+    }
+  ]
+}

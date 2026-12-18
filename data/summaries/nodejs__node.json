@@ -1,0 +1,317 @@
+{
+  "summarySchema": 1,
+  "repo": "nodejs/node",
+  "category": "runtime",
+  "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+  "stars": 122581,
+  "commit": "fae5170e23a8fdf9b9aea98fb002dc06cd1fe7be",
+  "scannedAt": "2026-12-18T09:54:15.679Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 224782734,
+    "bytes": 657176393,
+    "files": 56613,
+    "skippedFiles": 886
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 1756.1151
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 1123.9137
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 224.7827
+    }
+  ],
+  "folders": [
+    {
+      "name": "deps",
+      "tokens": 193218949,
+      "files": 40851,
+      "share": 0.8596
+    },
+    {
+      "name": "test",
+      "tokens": 19419818,
+      "files": 13375,
+      "share": 0.0864
+    },
+    {
+      "name": "doc",
+      "tokens": 6220375,
+      "files": 165,
+      "share": 0.0277
+    },
+    {
+      "name": "src",
+      "tokens": 1940291,
+      "files": 501,
+      "share": 0.0086
+    },
+    {
+      "name": "tools",
+      "tokens": 1791660,
+      "files": 420,
+      "share": 0.008
+    },
+    {
+      "name": "lib",
+      "tokens": 1557721,
+      "files": 445,
+      "share": 0.0069
+    },
+    {
+      "name": "benchmark",
+      "tokens": 306002,
+      "files": 694,
+      "share": 0.0014
+    },
+    {
+      "name": "(root files)",
+      "tokens": 222903,
+      "files": 39,
+      "share": 0.001
+    },
+    {
+      "name": ".github",
+      "tokens": 60592,
+      "files": 61,
+      "share": 0.0003
+    },
+    {
+      "name": "typings",
+      "tokens": 41680,
+      "files": 56,
+      "share": 0.0002
+    },
+    {
+      "name": ".configurations",
+      "tokens": 1922,
+      "files": 4,
+      "share": 0
+    },
+    {
+      "name": "android-patches",
+      "tokens": 665,
+      "files": 1,
+      "share": 0
+    },
+    {
+      "name": ".devcontainer",
+      "tokens": 156,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 1543,
+      "tokens": 142507813,
+      "share": 0.634
+    },
+    "noise": {
+      "tokens": 19118603,
+      "files": 694,
+      "share": 0.0851,
+      "kinds": [
+        {
+          "kind": "minified",
+          "tokens": 8361042,
+          "files": 49,
+          "share": 0.0372
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 6114564,
+          "files": 215,
+          "share": 0.0272
+        },
+        {
+          "kind": "generated",
+          "tokens": 3954577,
+          "files": 380,
+          "share": 0.0176
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 646898,
+          "files": 47,
+          "share": 0.0029
+        },
+        {
+          "kind": "svg",
+          "tokens": 41522,
+          "files": 3,
+          "share": 0.0002
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "test/fixtures/postject-copy/node_modules/postject/dist/api.js",
+      "tokens": 2823065,
+      "share": 0.0126,
+      "bytes": 4840137,
+      "noise": "minified"
+    },
+    {
+      "path": "deps/openssl/config/archs/BSD-x86_64/asm/crypto/modes/aes-gcm-avx512.s",
+      "tokens": 2006680,
+      "share": 0.0089,
+      "bytes": 3413141
+    },
+    {
+      "path": "deps/openssl/config/archs/linux-x86_64/asm/crypto/modes/aes-gcm-avx512.s",
+      "tokens": 2006680,
+      "share": 0.0089,
+      "bytes": 3413141
+    },
+    {
+      "path": "deps/openssl/config/archs/solaris64-x86_64-gcc/asm/crypto/modes/aes-gcm-avx512.s",
+      "tokens": 2006680,
+      "share": 0.0089,
+      "bytes": 3413141
+    },
+    {
+      "path": "deps/openssl/config/archs/darwin64-x86_64-cc/asm/crypto/modes/aes-gcm-avx512.s",
+      "tokens": 2006612,
+      "share": 0.0089,
+      "bytes": 3409569
+    },
+    {
+      "path": "deps/amaro/dist/internal.js",
+      "tokens": 1778313,
+      "share": 0.0079,
+      "bytes": 3014618,
+      "noise": "minified"
+    },
+    {
+      "path": "deps/amaro/lib/wasm.js",
+      "tokens": 1777425,
+      "share": 0.0079,
+      "bytes": 3011132,
+      "noise": "minified"
+    },
+    {
+      "path": "deps/openssl/config/archs/VC-WIN64A/asm/crypto/modes/aes-gcm-avx512.asm",
+      "tokens": 1743220,
+      "share": 0.0078,
+      "bytes": 3267244
+    },
+    {
+      "path": "deps/openssl/config/archs/VC-WIN64A/asm_avx2/crypto/modes/aes-gcm-avx512.asm",
+      "tokens": 1743220,
+      "share": 0.0078,
+      "bytes": 3267244
+    },
+    {
+      "path": "deps/simdjson/simdjson.cpp",
+      "tokens": 1011956,
+      "share": 0.0045,
+      "bytes": 3494341,
+      "noise": "generated"
+    },
+    {
+      "path": "deps/v8/third_party/simdutf/simdutf.cpp",
+      "tokens": 965726,
+      "share": 0.0043,
+      "bytes": 2939448,
+      "noise": "generated"
+    },
+    {
+      "path": "deps/perfetto/sdk/perfetto.cc",
+      "tokens": 904694,
+      "share": 0.004,
+      "bytes": 3708769
+    },
+    {
+      "path": "deps/perfetto/perfetto.cc",
+      "tokens": 904179,
+      "share": 0.004,
+      "bytes": 3706874
+    },
+    {
+      "path": "deps/openssl/openssl/crypto/ec/ecp_sm2p256_table.c",
+      "tokens": 870986,
+      "share": 0.0039,
+      "bytes": 1373839
+    },
+    {
+      "path": "deps/openssl/config/archs/linux-elf/asm/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653755,
+      "share": 0.0029,
+      "bytes": 825323
+    },
+    {
+      "path": "deps/openssl/config/archs/linux-elf/asm_avx2/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653755,
+      "share": 0.0029,
+      "bytes": 825323
+    },
+    {
+      "path": "deps/openssl/config/archs/solaris-x86-gcc/asm/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653755,
+      "share": 0.0029,
+      "bytes": 825323
+    },
+    {
+      "path": "deps/openssl/config/archs/solaris-x86-gcc/asm_avx2/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653755,
+      "share": 0.0029,
+      "bytes": 825323
+    },
+    {
+      "path": "deps/openssl/config/archs/BSD-x86/asm/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653352,
+      "share": 0.0029,
+      "bytes": 824304
+    },
+    {
+      "path": "deps/openssl/config/archs/BSD-x86/asm_avx2/crypto/ec/ecp_nistz256-x86.S",
+      "tokens": 653352,
+      "share": 0.0029,
+      "bytes": 824304
+    },
+    {
+      "path": "deps/openssl/config/archs/linux-armv4/asm/crypto/ec/ecp_nistz256-armv4.S",
+      "tokens": 649819,
+      "share": 0.0029,
+      "bytes": 820042
+    },
+    {
+      "path": "deps/openssl/config/archs/linux-armv4/asm_avx2/crypto/ec/ecp_nistz256-armv4.S",
+      "tokens": 649819,
+      "share": 0.0029,
+      "bytes": 820042
+    },
+    {
+      "path": "deps/openssl/config/archs/VC-WIN32/asm/crypto/ec/ecp_nistz256-x86.asm",
+      "tokens": 649583,
+      "share": 0.0029,
+      "bytes": 815645
+    },
+    {
+      "path": "deps/openssl/config/archs/VC-WIN32/asm_avx2/crypto/ec/ecp_nistz256-x86.asm",
+      "tokens": 649583,
+      "share": 0.0029,
+      "bytes": 815645
+    },
+    {
+      "path": "tools/certdata.txt",
+      "tokens": 647995,
+      "share": 0.0029,
+      "bytes": 1338990
+    }
+  ]
+}

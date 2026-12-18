@@ -1,0 +1,278 @@
+{
+  "summarySchema": 1,
+  "repo": "django/django",
+  "category": "framework",
+  "description": "The Web framework for perfectionists with deadlines.",
+  "stars": 90195,
+  "commit": "75c356457b9c742933124e6dc2eb7422135c5c30",
+  "scannedAt": "2026-12-18T09:53:38.593Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 9392081,
+    "bytes": 38081540,
+    "files": 5729,
+    "skippedFiles": 1379
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 73.3756
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 46.9604
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 9.3921
+    }
+  ],
+  "folders": [
+    {
+      "name": "django",
+      "tokens": 4327847,
+      "files": 2463,
+      "share": 0.4608
+    },
+    {
+      "name": "tests",
+      "tokens": 3412349,
+      "files": 2478,
+      "share": 0.3633
+    },
+    {
+      "name": "docs",
+      "tokens": 1567492,
+      "files": 705,
+      "share": 0.1669
+    },
+    {
+      "name": "scripts",
+      "tokens": 31827,
+      "files": 17,
+      "share": 0.0034
+    },
+    {
+      "name": "(root files)",
+      "tokens": 22796,
+      "files": 21,
+      "share": 0.0024
+    },
+    {
+      "name": "js_tests",
+      "tokens": 15127,
+      "files": 12,
+      "share": 0.0016
+    },
+    {
+      "name": ".github",
+      "tokens": 13291,
+      "files": 30,
+      "share": 0.0014
+    },
+    {
+      "name": ".tx",
+      "tokens": 750,
+      "files": 1,
+      "share": 0.0001
+    },
+    {
+      "name": "extras",
+      "tokens": 602,
+      "files": 2,
+      "share": 0.0001
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 38,
+      "tokens": 1715840,
+      "share": 0.1827
+    },
+    "noise": {
+      "tokens": 153669,
+      "files": 42,
+      "share": 0.0164,
+      "kinds": [
+        {
+          "kind": "minified",
+          "tokens": 131513,
+          "files": 4,
+          "share": 0.014
+        },
+        {
+          "kind": "svg",
+          "tokens": 22154,
+          "files": 36,
+          "share": 0.0024
+        },
+        {
+          "kind": "generated",
+          "tokens": 2,
+          "files": 2,
+          "share": 0
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "tests/gis_tests/data/rasters/raster.numpy.txt",
+      "tokens": 340344,
+      "share": 0.0362,
+      "bytes": 709050
+    },
+    {
+      "path": "django/contrib/admin/static/admin/js/vendor/xregexp/xregexp.js",
+      "tokens": 112858,
+      "share": 0.012,
+      "bytes": 325171
+    },
+    {
+      "path": "tests/admin_views/tests.py",
+      "tokens": 88858,
+      "share": 0.0095,
+      "bytes": 405398
+    },
+    {
+      "path": "django/contrib/admin/static/admin/js/vendor/jquery/jquery.js",
+      "tokens": 80528,
+      "share": 0.0086,
+      "bytes": 288757
+    },
+    {
+      "path": "django/contrib/admin/static/admin/js/vendor/xregexp/xregexp.min.js",
+      "tokens": 73065,
+      "share": 0.0078,
+      "bytes": 163184,
+      "noise": "minified"
+    },
+    {
+      "path": "tests/migrations/test_operations.py",
+      "tokens": 62107,
+      "share": 0.0066,
+      "bytes": 306693
+    },
+    {
+      "path": "tests/forms_tests/tests/test_forms.py",
+      "tokens": 56269,
+      "share": 0.006,
+      "bytes": 240061
+    },
+    {
+      "path": "tests/schema/tests.py",
+      "tokens": 51827,
+      "share": 0.0055,
+      "bytes": 252869
+    },
+    {
+      "path": "tests/migrations/test_autodetector.py",
+      "tokens": 45504,
+      "share": 0.0048,
+      "bytes": 220185
+    },
+    {
+      "path": "tests/queries/tests.py",
+      "tokens": 44892,
+      "share": 0.0048,
+      "bytes": 189360
+    },
+    {
+      "path": "django/contrib/admin/static/admin/js/vendor/select2/select2.full.js",
+      "tokens": 44774,
+      "share": 0.0048,
+      "bytes": 173566
+    },
+    {
+      "path": "docs/ref/models/querysets.txt",
+      "tokens": 38486,
+      "share": 0.0041,
+      "bytes": 162477
+    },
+    {
+      "path": "tests/cache/tests.py",
+      "tokens": 31941,
+      "share": 0.0034,
+      "bytes": 139447
+    },
+    {
+      "path": "tests/migrations/test_commands.py",
+      "tokens": 31881,
+      "share": 0.0034,
+      "bytes": 153222
+    },
+    {
+      "path": "docs/ref/settings.txt",
+      "tokens": 31259,
+      "share": 0.0033,
+      "bytes": 132785
+    },
+    {
+      "path": "docs/ref/contrib/admin/index.txt",
+      "tokens": 30816,
+      "share": 0.0033,
+      "bytes": 140812
+    },
+    {
+      "path": "docs/releases/security.txt",
+      "tokens": 30646,
+      "share": 0.0033,
+      "bytes": 85573
+    },
+    {
+      "path": "django/contrib/admin/static/admin/js/vendor/jquery/jquery.min.js",
+      "tokens": 30609,
+      "share": 0.0033,
+      "bytes": 88176,
+      "noise": "minified"
+    },
+    {
+      "path": "tests/model_forms/tests.py",
+      "tokens": 29979,
+      "share": 0.0032,
+      "bytes": 138126
+    },
+    {
+      "path": "tests/admin_scripts/tests.py",
+      "tokens": 28995,
+      "share": 0.0031,
+      "bytes": 138045
+    },
+    {
+      "path": "tests/mail/tests.py",
+      "tokens": 28147,
+      "share": 0.003,
+      "bytes": 133602
+    },
+    {
+      "path": "tests/expressions/tests.py",
+      "tokens": 26369,
+      "share": 0.0028,
+      "bytes": 119195
+    },
+    {
+      "path": "docs/man/django-admin.1",
+      "tokens": 26285,
+      "share": 0.0028,
+      "bytes": 85361
+    },
+    {
+      "path": "django/db/models/sql/query.py",
+      "tokens": 26075,
+      "share": 0.0028,
+      "bytes": 129646
+    },
+    {
+      "path": "tests/model_formsets/tests.py",
+      "tokens": 25420,
+      "share": 0.0027,
+      "bytes": 103619
+    }
+  ]
+}

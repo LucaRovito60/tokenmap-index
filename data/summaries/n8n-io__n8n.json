@@ -1,0 +1,322 @@
+{
+  "summarySchema": 1,
+  "repo": "n8n-io/n8n",
+  "category": "app",
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "stars": 214529,
+  "commit": "0408b8dce8bab9ac0a138330af8cc071dce32bd8",
+  "scannedAt": "2026-12-18T09:54:29.120Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 71174933,
+    "bytes": 257193356,
+    "files": 39535,
+    "skippedFiles": 156
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 556.0542
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 355.8747
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 71.1749
+    }
+  ],
+  "folders": [
+    {
+      "name": "packages",
+      "tokens": 66418314,
+      "files": 38276,
+      "share": 0.9332
+    },
+    {
+      "name": "(root files)",
+      "tokens": 1821979,
+      "files": 43,
+      "share": 0.0256
+    },
+    {
+      "name": ".github",
+      "tokens": 1434970,
+      "files": 292,
+      "share": 0.0202
+    },
+    {
+      "name": "docs",
+      "tokens": 613115,
+      "files": 467,
+      "share": 0.0086
+    },
+    {
+      "name": "scripts",
+      "tokens": 471748,
+      "files": 235,
+      "share": 0.0066
+    },
+    {
+      "name": ".agents",
+      "tokens": 309720,
+      "files": 126,
+      "share": 0.0044
+    },
+    {
+      "name": "docker",
+      "tokens": 43946,
+      "files": 20,
+      "share": 0.0006
+    },
+    {
+      "name": ".devcontainer",
+      "tokens": 31476,
+      "files": 26,
+      "share": 0.0004
+    },
+    {
+      "name": "patches",
+      "tokens": 21276,
+      "files": 31,
+      "share": 0.0003
+    },
+    {
+      "name": ".claude",
+      "tokens": 4390,
+      "files": 10,
+      "share": 0.0001
+    },
+    {
+      "name": "security",
+      "tokens": 2482,
+      "files": 4,
+      "share": 0
+    },
+    {
+      "name": ".opencode",
+      "tokens": 613,
+      "files": 1,
+      "share": 0
+    },
+    {
+      "name": ".githooks",
+      "tokens": 424,
+      "files": 1,
+      "share": 0
+    },
+    {
+      "name": ".vscode",
+      "tokens": 418,
+      "files": 2,
+      "share": 0
+    },
+    {
+      "name": ".claude-plugin",
+      "tokens": 62,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 230,
+      "tokens": 14137544,
+      "share": 0.1986
+    },
+    "noise": {
+      "tokens": 3076407,
+      "files": 1963,
+      "share": 0.0432,
+      "kinds": [
+        {
+          "kind": "svg",
+          "tokens": 1212717,
+          "files": 1313,
+          "share": 0.017
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 918458,
+          "files": 4,
+          "share": 0.0129
+        },
+        {
+          "kind": "generated",
+          "tokens": 512456,
+          "files": 439,
+          "share": 0.0072
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 432776,
+          "files": 207,
+          "share": 0.0061
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "packages/@n8n/ai-utilities/src/utils/tokenizer/o200k_base.json",
+      "tokens": 1454600,
+      "share": 0.0204,
+      "bytes": 2325547
+    },
+    {
+      "path": "CHANGELOG.md",
+      "tokens": 964125,
+      "share": 0.0135,
+      "bytes": 2522159
+    },
+    {
+      "path": ".github/test-metrics/e2e-impact-map.json",
+      "tokens": 892776,
+      "share": 0.0125,
+      "bytes": 2325921
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "tokens": 781859,
+      "share": 0.011,
+      "bytes": 1774809,
+      "noise": "lockfile"
+    },
+    {
+      "path": "packages/@n8n/ai-utilities/src/utils/tokenizer/cl100k_base.json",
+      "tokens": 671156,
+      "share": 0.0094,
+      "bytes": 1090792
+    },
+    {
+      "path": "packages/@n8n/agents/src/__tests__/integration/cassettes/provider-tools/openai-image-generation-provider-tool-can-be-attached-and-does-not-use-hitl-suspension.json",
+      "tokens": 577930,
+      "share": 0.0081,
+      "bytes": 861724
+    },
+    {
+      "path": "packages/@n8n/agents/src/__tests__/fixtures/bulk-vector-fixture.json",
+      "tokens": 327823,
+      "share": 0.0046,
+      "bytes": 583264
+    },
+    {
+      "path": "packages/frontend/@n8n/i18n/src/locales/en.json",
+      "tokens": 270740,
+      "share": 0.0038,
+      "bytes": 1201426
+    },
+    {
+      "path": "packages/frontend/editor-ui/public/static/webhook-icon.svg",
+      "tokens": 232849,
+      "share": 0.0033,
+      "bytes": 364386,
+      "noise": "svg"
+    },
+    {
+      "path": "packages/@n8n/ai-gym-ts/src/providers/linear/__tests__/golden.json",
+      "tokens": 165388,
+      "share": 0.0023,
+      "bytes": 665742
+    },
+    {
+      "path": "packages/@n8n/agents/src/__tests__/integration/cassettes/memory-episodic/keeps-similar-customer-cases-distinct-during-cross-session-recall.json",
+      "tokens": 154578,
+      "share": 0.0022,
+      "bytes": 379608
+    },
+    {
+      "path": "packages/@n8n/agents/src/runtime/__tests__/agent-runtime.test.ts",
+      "tokens": 122886,
+      "share": 0.0017,
+      "bytes": 476109
+    },
+    {
+      "path": "packages/@n8n/utils/src/search/snapshots/toplevel.snapshot.json",
+      "tokens": 119270,
+      "share": 0.0017,
+      "bytes": 349037
+    },
+    {
+      "path": "packages/cli/src/modules/instance-ai/__tests__/instance-ai.adapter.service.test.ts",
+      "tokens": 106630,
+      "share": 0.0015,
+      "bytes": 414085
+    },
+    {
+      "path": "packages/frontend/@n8n/design-system/src/components/N8nIconPicker/emojiData.ts",
+      "tokens": 106261,
+      "share": 0.0015,
+      "bytes": 265691,
+      "noise": "generated"
+    },
+    {
+      "path": "packages/quality/testing/playwright/tests/cli-workflows/credentials.json",
+      "tokens": 103349,
+      "share": 0.0015,
+      "bytes": 170994
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/app/composables/useCanvasOperations.test.ts",
+      "tokens": 103323,
+      "share": 0.0015,
+      "bytes": 399378
+    },
+    {
+      "path": "packages/nodes-base/nodes/UProc/Json/Tools.ts",
+      "tokens": 99143,
+      "share": 0.0014,
+      "bytes": 274317
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/features/agents/__tests__/AgentBuilderView.test.ts",
+      "tokens": 85329,
+      "share": 0.0012,
+      "bytes": 331201
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/features/agents/components/AgentChannelSlackSetupSnapshots.vue",
+      "tokens": 83007,
+      "share": 0.0012,
+      "bytes": 145282
+    },
+    {
+      "path": "packages/@n8n/agents/src/__tests__/integration/cassettes/memory-episodic/recalls-corrected-current-state-without-treating-stale-values-as-current.json",
+      "tokens": 71889,
+      "share": 0.001,
+      "bytes": 190617
+    },
+    {
+      "path": "packages/cli/src/modules/instance-ai/__tests__/instance-ai.service.test.ts",
+      "tokens": 71543,
+      "share": 0.001,
+      "bytes": 278607
+    },
+    {
+      "path": "packages/frontend/@n8n/design-system/src/components/N8nAttachments/Attachment/mono-poof-sprite.svg",
+      "tokens": 70305,
+      "share": 0.001,
+      "bytes": 128648,
+      "noise": "svg"
+    },
+    {
+      "path": "packages/cli/src/modules/promotions.ee/__tests__/promotions-package.integration.test.ts",
+      "tokens": 70041,
+      "share": 0.001,
+      "bytes": 284811
+    },
+    {
+      "path": "packages/cli/src/events/__tests__/telemetry-event-relay.test.ts",
+      "tokens": 68247,
+      "share": 0.001,
+      "bytes": 246823
+    }
+  ]
+}

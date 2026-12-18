@@ -1,0 +1,308 @@
+{
+  "summarySchema": 1,
+  "repo": "denoland/deno",
+  "category": "runtime",
+  "description": "A modern runtime for JavaScript and TypeScript.",
+  "stars": 109147,
+  "commit": "e619bfc68843e4f0b4333622a979e2e9d47ae4b8",
+  "scannedAt": "2026-12-18T09:53:19.793Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 13189575,
+    "bytes": 49335870,
+    "files": 14564,
+    "skippedFiles": 401
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 103.0436
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 65.9479
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 13.1896
+    }
+  ],
+  "folders": [
+    {
+      "name": "tests",
+      "tokens": 3854404,
+      "files": 12306,
+      "share": 0.2922
+    },
+    {
+      "name": "cli",
+      "tokens": 3141588,
+      "files": 507,
+      "share": 0.2382
+    },
+    {
+      "name": "ext",
+      "tokens": 2862447,
+      "files": 748,
+      "share": 0.217
+    },
+    {
+      "name": "libs",
+      "tokens": 2440433,
+      "files": 796,
+      "share": 0.185
+    },
+    {
+      "name": "(root files)",
+      "tokens": 317434,
+      "files": 17,
+      "share": 0.0241
+    },
+    {
+      "name": "runtime",
+      "tokens": 277176,
+      "files": 74,
+      "share": 0.021
+    },
+    {
+      "name": ".github",
+      "tokens": 173445,
+      "files": 32,
+      "share": 0.0132
+    },
+    {
+      "name": "tools",
+      "tokens": 106996,
+      "files": 67,
+      "share": 0.0081
+    },
+    {
+      "name": "doc",
+      "tokens": 9293,
+      "files": 7,
+      "share": 0.0007
+    },
+    {
+      "name": ".claude",
+      "tokens": 5052,
+      "files": 6,
+      "share": 0.0004
+    },
+    {
+      "name": ".cargo",
+      "tokens": 1041,
+      "files": 2,
+      "share": 0.0001
+    },
+    {
+      "name": ".devcontainer",
+      "tokens": 266,
+      "files": 2,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 109,
+      "tokens": 5574817,
+      "share": 0.4227
+    },
+    "noise": {
+      "tokens": 419815,
+      "files": 101,
+      "share": 0.0318,
+      "kinds": [
+        {
+          "kind": "generated",
+          "tokens": 171614,
+          "files": 22,
+          "share": 0.013
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 152113,
+          "files": 61,
+          "share": 0.0115
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 53370,
+          "files": 8,
+          "share": 0.004
+        },
+        {
+          "kind": "minified",
+          "tokens": 39498,
+          "files": 3,
+          "share": 0.003
+        },
+        {
+          "kind": "svg",
+          "tokens": 3220,
+          "files": 7,
+          "share": 0.0002
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "cli/tsc/dts/lib.dom.d.ts",
+      "tokens": 535979,
+      "share": 0.0406,
+      "bytes": 2349590
+    },
+    {
+      "path": "tests/unit_node/crypto/gcmEncryptExtIV256.json",
+      "tokens": 227955,
+      "share": 0.0173,
+      "bytes": 607705
+    },
+    {
+      "path": "libs/eszip/testdata/dotland.json",
+      "tokens": 216693,
+      "share": 0.0164,
+      "bytes": 555384
+    },
+    {
+      "path": "tests/unit_node/crypto/gcmEncryptExtIV128.json",
+      "tokens": 203827,
+      "share": 0.0155,
+      "bytes": 543693
+    },
+    {
+      "path": "cli/tsc/dts/lib.webworker.d.ts",
+      "tokens": 186954,
+      "share": 0.0142,
+      "bytes": 787183
+    },
+    {
+      "path": "Releases.md",
+      "tokens": 181454,
+      "share": 0.0138,
+      "bytes": 672404
+    },
+    {
+      "path": "tests/integration/lsp_tests.rs",
+      "tokens": 172191,
+      "share": 0.0131,
+      "bytes": 627825
+    },
+    {
+      "path": ".github/workflows/ci.generated.yml",
+      "tokens": 118957,
+      "share": 0.009,
+      "bytes": 417299,
+      "noise": "generated"
+    },
+    {
+      "path": "cli/tsc/dts/typescript.d.ts",
+      "tokens": 117500,
+      "share": 0.0089,
+      "bytes": 591830
+    },
+    {
+      "path": "Cargo.lock",
+      "tokens": 110914,
+      "share": 0.0084,
+      "bytes": 293147,
+      "noise": "lockfile"
+    },
+    {
+      "path": "ext/node/ops/llhttp/c/llhttp.c",
+      "tokens": 98639,
+      "share": 0.0075,
+      "bytes": 315859
+    },
+    {
+      "path": "tests/unit_node/testdata/lorem_ipsum_512kb.txt",
+      "tokens": 91982,
+      "share": 0.007,
+      "bytes": 524289
+    },
+    {
+      "path": "libs/npm/resolution/graph.rs",
+      "tokens": 87773,
+      "share": 0.0067,
+      "bytes": 332147
+    },
+    {
+      "path": "runtime/permissions/lib.rs",
+      "tokens": 87615,
+      "share": 0.0066,
+      "bytes": 346932
+    },
+    {
+      "path": "tests/wpt/runner/expectations/url.json",
+      "tokens": 80569,
+      "share": 0.0061,
+      "bytes": 246190
+    },
+    {
+      "path": "cli/tools/desktop.rs",
+      "tokens": 79684,
+      "share": 0.006,
+      "bytes": 294882
+    },
+    {
+      "path": "tests/node_compat/config.jsonc",
+      "tokens": 72685,
+      "share": 0.0055,
+      "bytes": 293137
+    },
+    {
+      "path": "tests/wpt/runner/expectations/WebCryptoAPI.json",
+      "tokens": 71738,
+      "share": 0.0054,
+      "bytes": 247513
+    },
+    {
+      "path": "libs/cli_parser/src/tests_full.rs",
+      "tokens": 65803,
+      "share": 0.005,
+      "bytes": 242039
+    },
+    {
+      "path": "ext/node/ops/tls_wrap.rs",
+      "tokens": 60697,
+      "share": 0.0046,
+      "bytes": 236786
+    },
+    {
+      "path": "ext/web/06_streams.js",
+      "tokens": 59395,
+      "share": 0.0045,
+      "bytes": 253832
+    },
+    {
+      "path": "cli/tsc/dts/lib.deno.ns.d.ts",
+      "tokens": 58678,
+      "share": 0.0044,
+      "bytes": 229839
+    },
+    {
+      "path": "libs/config/workspace/mod.rs",
+      "tokens": 57676,
+      "share": 0.0044,
+      "bytes": 242949
+    },
+    {
+      "path": "cli/lsp/tsc.rs",
+      "tokens": 57355,
+      "share": 0.0043,
+      "bytes": 233552
+    },
+    {
+      "path": "tests/bench/testdata/db.ts",
+      "tokens": 56339,
+      "share": 0.0043,
+      "bytes": 185563
+    }
+  ]
+}

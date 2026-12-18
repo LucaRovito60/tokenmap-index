@@ -1,0 +1,362 @@
+{
+  "summarySchema": 1,
+  "repo": "vercel/next.js",
+  "category": "framework",
+  "description": "The React Framework",
+  "stars": 144084,
+  "commit": "c81ba9aa275914f26ad8b871647410ace8f0d67e",
+  "scannedAt": "2026-12-18T09:53:03.665Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 34838093,
+    "bytes": 136011310,
+    "files": 36312,
+    "skippedFiles": 726
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 272.1726
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 174.1905
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 34.8381
+    }
+  ],
+  "folders": [
+    {
+      "name": "packages",
+      "tokens": 14738739,
+      "files": 4111,
+      "share": 0.4231
+    },
+    {
+      "name": "turbopack",
+      "tokens": 6635293,
+      "files": 5522,
+      "share": 0.1905
+    },
+    {
+      "name": "test",
+      "tokens": 6189601,
+      "files": 19824,
+      "share": 0.1777
+    },
+    {
+      "name": ".github",
+      "tokens": 1821009,
+      "files": 108,
+      "share": 0.0523
+    },
+    {
+      "name": "examples",
+      "tokens": 1521506,
+      "files": 3412,
+      "share": 0.0437
+    },
+    {
+      "name": "docs",
+      "tokens": 848591,
+      "files": 492,
+      "share": 0.0244
+    },
+    {
+      "name": "(root files)",
+      "tokens": 830624,
+      "files": 39,
+      "share": 0.0238
+    },
+    {
+      "name": "crates",
+      "tokens": 767148,
+      "files": 1248,
+      "share": 0.022
+    },
+    {
+      "name": "patches",
+      "tokens": 472698,
+      "files": 14,
+      "share": 0.0136
+    },
+    {
+      "name": "scripts",
+      "tokens": 160747,
+      "files": 103,
+      "share": 0.0046
+    },
+    {
+      "name": "errors",
+      "tokens": 149331,
+      "files": 269,
+      "share": 0.0043
+    },
+    {
+      "name": "bench",
+      "tokens": 144296,
+      "files": 325,
+      "share": 0.0041
+    },
+    {
+      "name": "evals",
+      "tokens": 130660,
+      "files": 550,
+      "share": 0.0038
+    },
+    {
+      "name": "rspack",
+      "tokens": 127671,
+      "files": 25,
+      "share": 0.0037
+    },
+    {
+      "name": ".agents",
+      "tokens": 117504,
+      "files": 56,
+      "share": 0.0034
+    },
+    {
+      "name": "apps",
+      "tokens": 74567,
+      "files": 57,
+      "share": 0.0021
+    },
+    {
+      "name": "skills",
+      "tokens": 41944,
+      "files": 19,
+      "share": 0.0012
+    },
+    {
+      "name": "review",
+      "tokens": 32207,
+      "files": 69,
+      "share": 0.0009
+    },
+    {
+      "name": "contributing",
+      "tokens": 12663,
+      "files": 14,
+      "share": 0.0004
+    },
+    {
+      "name": ".config",
+      "tokens": 11688,
+      "files": 28,
+      "share": 0.0003
+    }
+  ],
+  "foldersOmitted": 10,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 211,
+      "tokens": 19890967,
+      "share": 0.571
+    },
+    "noise": {
+      "tokens": 7534837,
+      "files": 458,
+      "share": 0.2163,
+      "kinds": [
+        {
+          "kind": "minified",
+          "tokens": 5321457,
+          "files": 118,
+          "share": 0.1527
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 1404724,
+          "files": 15,
+          "share": 0.0403
+        },
+        {
+          "kind": "svg",
+          "tokens": 528479,
+          "files": 213,
+          "share": 0.0152
+        },
+        {
+          "kind": "generated",
+          "tokens": 271662,
+          "files": 98,
+          "share": 0.0078
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 8515,
+          "files": 14,
+          "share": 0.0002
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "packages/next/src/compiled/webpack/bundle5.js",
+      "tokens": 775549,
+      "share": 0.0223,
+      "bytes": 2582597,
+      "noise": "minified"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "tokens": 657785,
+      "share": 0.0189,
+      "bytes": 1438421,
+      "noise": "lockfile"
+    },
+    {
+      "path": "turbopack/crates/turbopack-ecmascript/tests/benches/packages-bundle.js",
+      "tokens": 568116,
+      "share": 0.0163,
+      "bytes": 2158740
+    },
+    {
+      "path": "turbopack/crates/turbopack-ecmascript/tests/analyzer/graph/react-dom-production/resolved-effects.snapshot",
+      "tokens": 507818,
+      "share": 0.0146,
+      "bytes": 1557486
+    },
+    {
+      "path": ".github/actions/validate-docs-links/dist/index.js",
+      "tokens": 489468,
+      "share": 0.014,
+      "bytes": 1319314,
+      "noise": "minified"
+    },
+    {
+      "path": "packages/next/src/compiled/babel-packages/packages-bundle.js",
+      "tokens": 463362,
+      "share": 0.0133,
+      "bytes": 1540090,
+      "noise": "minified"
+    },
+    {
+      "path": "patches/@vercel__og@1.0.1.patch",
+      "tokens": 460458,
+      "share": 0.0132,
+      "bytes": 1135576
+    },
+    {
+      "path": "test/rspack-build-tests-manifest.json",
+      "tokens": 388289,
+      "share": 0.0111,
+      "bytes": 1722331
+    },
+    {
+      "path": "packages/next/src/compiled/babel/bundle.js",
+      "tokens": 381434,
+      "share": 0.0109,
+      "bytes": 1364747,
+      "noise": "minified"
+    },
+    {
+      "path": "examples/cms-buttercms/css/fonts/LineIcons.svg",
+      "tokens": 378836,
+      "share": 0.0109,
+      "bytes": 593511,
+      "noise": "svg"
+    },
+    {
+      "path": "turbopack/crates/turbopack-tracing/tests/node-file-trace/pnpm-lock.yaml",
+      "tokens": 359548,
+      "share": 0.0103,
+      "bytes": 762024,
+      "noise": "lockfile"
+    },
+    {
+      "path": "test/rspack-dev-tests-manifest.json",
+      "tokens": 358090,
+      "share": 0.0103,
+      "bytes": 1587569
+    },
+    {
+      "path": ".github/actions/next-integration-stat/dist/index.js",
+      "tokens": 344142,
+      "share": 0.0099,
+      "bytes": 1156183
+    },
+    {
+      "path": ".github/actions/needs-triage/dist/index.js",
+      "tokens": 326935,
+      "share": 0.0094,
+      "bytes": 888268,
+      "noise": "minified"
+    },
+    {
+      "path": "packages/next/src/compiled/@vercel/og/index.node.js",
+      "tokens": 309970,
+      "share": 0.0089,
+      "bytes": 837359
+    },
+    {
+      "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-profiling.development.js",
+      "tokens": 264697,
+      "share": 0.0076,
+      "bytes": 1299293
+    },
+    {
+      "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-unstable_testing.development.js",
+      "tokens": 264685,
+      "share": 0.0076,
+      "bytes": 1298771
+    },
+    {
+      "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-client.development.js",
+      "tokens": 261058,
+      "share": 0.0075,
+      "bytes": 1282226
+    },
+    {
+      "path": "packages/next/src/compiled/@vercel/og/index.edge.js",
+      "tokens": 253392,
+      "share": 0.0073,
+      "bytes": 738910
+    },
+    {
+      "path": "packages/font/src/google/index.ts",
+      "tokens": 249325,
+      "share": 0.0072,
+      "bytes": 871681
+    },
+    {
+      "path": "packages/next/src/compiled/react-dom/cjs/react-dom-profiling.development.js",
+      "tokens": 246420,
+      "share": 0.0071,
+      "bytes": 1203271
+    },
+    {
+      "path": "turbopack/crates/turbopack-ecmascript/tests/benches/app-page-turbo.runtime.prod.js",
+      "tokens": 244654,
+      "share": 0.007,
+      "bytes": 1089700
+    },
+    {
+      "path": "test/e2e/api-support/big.json",
+      "tokens": 244627,
+      "share": 0.007,
+      "bytes": 1191672
+    },
+    {
+      "path": "packages/next/src/compiled/react-dom/cjs/react-dom-client.development.js",
+      "tokens": 242765,
+      "share": 0.007,
+      "bytes": 1186139
+    },
+    {
+      "path": "packages/next/src/compiled/@edge-runtime/primitives/load.js",
+      "tokens": 233830,
+      "share": 0.0067,
+      "bytes": 800754
+    }
+  ]
+}

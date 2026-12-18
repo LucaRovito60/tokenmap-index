@@ -1,0 +1,304 @@
+{
+  "summarySchema": 1,
+  "repo": "facebook/react",
+  "category": "framework",
+  "description": "The library for web and native user interfaces.",
+  "stars": 251498,
+  "commit": "e1dc39a000fdca480a56ed38ea9fbb25c1729037",
+  "scannedAt": "2026-12-18T09:52:46.930Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 10621438,
+    "bytes": 38038023,
+    "files": 7303,
+    "skippedFiles": 47
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 82.98
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 53.1072
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 10.6214
+    }
+  ],
+  "folders": [
+    {
+      "name": "packages",
+      "tokens": 4289961,
+      "files": 2130,
+      "share": 0.4039
+    },
+    {
+      "name": "fixtures",
+      "tokens": 2795092,
+      "files": 559,
+      "share": 0.2632
+    },
+    {
+      "name": "compiler",
+      "tokens": 2631030,
+      "files": 4338,
+      "share": 0.2477
+    },
+    {
+      "name": "(root files)",
+      "tokens": 427954,
+      "files": 27,
+      "share": 0.0403
+    },
+    {
+      "name": "scripts",
+      "tokens": 340340,
+      "files": 196,
+      "share": 0.032
+    },
+    {
+      "name": "flow-typed",
+      "tokens": 100649,
+      "files": 11,
+      "share": 0.0095
+    },
+    {
+      "name": ".github",
+      "tokens": 33629,
+      "files": 32,
+      "share": 0.0032
+    },
+    {
+      "name": ".claude",
+      "tokens": 2656,
+      "files": 9,
+      "share": 0.0003
+    },
+    {
+      "name": ".codesandbox",
+      "tokens": 127,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 74,
+      "tokens": 4763360,
+      "share": 0.4485
+    },
+    "noise": {
+      "tokens": 3106537,
+      "files": 155,
+      "share": 0.2925,
+      "kinds": [
+        {
+          "kind": "lockfile",
+          "tokens": 3032826,
+          "files": 49,
+          "share": 0.2855
+        },
+        {
+          "kind": "generated",
+          "tokens": 50174,
+          "files": 68,
+          "share": 0.0047
+        },
+        {
+          "kind": "svg",
+          "tokens": 11456,
+          "files": 9,
+          "share": 0.0011
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 8347,
+          "files": 19,
+          "share": 0.0008
+        },
+        {
+          "kind": "minified",
+          "tokens": 3734,
+          "files": 10,
+          "share": 0.0004
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "yarn.lock",
+      "tokens": 331010,
+      "share": 0.0312,
+      "bytes": 714181,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
+      "tokens": 231034,
+      "share": 0.0218,
+      "bytes": 713923
+    },
+    {
+      "path": "compiler/yarn.lock",
+      "tokens": 215575,
+      "share": 0.0203,
+      "bytes": 472027,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/view-transition/yarn.lock",
+      "tokens": 213689,
+      "share": 0.0201,
+      "bytes": 459852,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/owner-stacks/yarn.lock",
+      "tokens": 210117,
+      "share": 0.0198,
+      "bytes": 452569,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/flight/yarn.lock",
+      "tokens": 203005,
+      "share": 0.0191,
+      "bytes": 449039,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/dom/yarn.lock",
+      "tokens": 191633,
+      "share": 0.018,
+      "bytes": 401300,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/concurrent/time-slicing/yarn.lock",
+      "tokens": 163681,
+      "share": 0.0154,
+      "bytes": 354548,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/ssr/yarn.lock",
+      "tokens": 128074,
+      "share": 0.0121,
+      "bytes": 281614,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/ssr2/yarn.lock",
+      "tokens": 114331,
+      "share": 0.0108,
+      "bytes": 247824,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/fizz/yarn.lock",
+      "tokens": 111329,
+      "share": 0.0105,
+      "bytes": 241232,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/ssr2/package-lock.json",
+      "tokens": 108606,
+      "share": 0.0102,
+      "bytes": 329195,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/expiration/yarn.lock",
+      "tokens": 99795,
+      "share": 0.0094,
+      "bytes": 235179,
+      "noise": "lockfile"
+    },
+    {
+      "path": "compiler/apps/playground/yarn.lock",
+      "tokens": 98619,
+      "share": 0.0093,
+      "bytes": 209381,
+      "noise": "lockfile"
+    },
+    {
+      "path": "fixtures/attribute-behavior/yarn.lock",
+      "tokens": 98111,
+      "share": 0.0092,
+      "bytes": 231640,
+      "noise": "lockfile"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "tokens": 81114,
+      "share": 0.0076,
+      "bytes": 293193
+    },
+    {
+      "path": "fixtures/fiber-debugger/yarn.lock",
+      "tokens": 80050,
+      "share": 0.0075,
+      "bytes": 190025,
+      "noise": "lockfile"
+    },
+    {
+      "path": "packages/react-devtools-cdt-mcp/fixtures/app/yarn.lock",
+      "tokens": 78785,
+      "share": 0.0074,
+      "bytes": 171649,
+      "noise": "lockfile"
+    },
+    {
+      "path": "packages/react-dom/src/__tests__/ReactDOMFloat-test.js",
+      "tokens": 77171,
+      "share": 0.0073,
+      "bytes": 329072
+    },
+    {
+      "path": "packages/react-dom/src/__tests__/ReactDOMFizzServer-test.js",
+      "tokens": 70045,
+      "share": 0.0066,
+      "bytes": 302950
+    },
+    {
+      "path": "packages/react-server/src/ReactFlightServer.js",
+      "tokens": 68104,
+      "share": 0.0064,
+      "bytes": 293860
+    },
+    {
+      "path": "packages/react-devtools-shared/src/backend/fiber/renderer.js",
+      "tokens": 63411,
+      "share": 0.006,
+      "bytes": 291798
+    },
+    {
+      "path": "packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js",
+      "tokens": 56474,
+      "share": 0.0053,
+      "bytes": 246278
+    },
+    {
+      "path": "compiler/crates/react_compiler_lowering/src/build_hir.rs",
+      "tokens": 55147,
+      "share": 0.0052,
+      "bytes": 322427
+    },
+    {
+      "path": "packages/react-server/src/ReactFizzServer.js",
+      "tokens": 54995,
+      "share": 0.0052,
+      "bytes": 238538
+    }
+  ]
+}

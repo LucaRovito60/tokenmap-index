@@ -1,0 +1,272 @@
+{
+  "summarySchema": 1,
+  "repo": "vuejs/core",
+  "category": "framework",
+  "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
+  "stars": 55237,
+  "commit": "c4718f17f1b168317f326c916419ca26696ffced",
+  "scannedAt": "2026-12-18T09:52:47.111Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 1727534,
+    "bytes": 6423355,
+    "files": 703,
+    "skippedFiles": 2
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 13.4964
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 8.6377
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 1.7275
+    }
+  ],
+  "folders": [
+    {
+      "name": "packages",
+      "tokens": 1301851,
+      "files": 571,
+      "share": 0.7536
+    },
+    {
+      "name": "changelogs",
+      "tokens": 170567,
+      "files": 5,
+      "share": 0.0987
+    },
+    {
+      "name": "(root files)",
+      "tokens": 158572,
+      "files": 21,
+      "share": 0.0918
+    },
+    {
+      "name": "packages-private",
+      "tokens": 54893,
+      "files": 72,
+      "share": 0.0318
+    },
+    {
+      "name": ".github",
+      "tokens": 28414,
+      "files": 18,
+      "share": 0.0164
+    },
+    {
+      "name": "scripts",
+      "tokens": 12904,
+      "files": 12,
+      "share": 0.0075
+    },
+    {
+      "name": ".vscode",
+      "tokens": 324,
+      "files": 3,
+      "share": 0.0002
+    },
+    {
+      "name": ".well-known",
+      "tokens": 9,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 12,
+      "tokens": 498170,
+      "share": 0.2884
+    },
+    "noise": {
+      "tokens": 179739,
+      "files": 36,
+      "share": 0.104,
+      "kinds": [
+        {
+          "kind": "lockfile",
+          "tokens": 91380,
+          "files": 1,
+          "share": 0.0529
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 88216,
+          "files": 34,
+          "share": 0.0511
+        },
+        {
+          "kind": "svg",
+          "tokens": 143,
+          "files": 1,
+          "share": 0.0001
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "pnpm-lock.yaml",
+      "tokens": 91380,
+      "share": 0.0529,
+      "bytes": 197422,
+      "noise": "lockfile"
+    },
+    {
+      "path": "changelogs/CHANGELOG-3.0.md",
+      "tokens": 61040,
+      "share": 0.0353,
+      "bytes": 183061
+    },
+    {
+      "path": "CHANGELOG.md",
+      "tokens": 56468,
+      "share": 0.0327,
+      "bytes": 170923
+    },
+    {
+      "path": "packages/runtime-core/__tests__/components/Suspense.spec.ts",
+      "tokens": 46466,
+      "share": 0.0269,
+      "bytes": 188154
+    },
+    {
+      "path": "packages/runtime-core/__tests__/hydration.spec.ts",
+      "tokens": 42797,
+      "share": 0.0248,
+      "bytes": 173002
+    },
+    {
+      "path": "changelogs/CHANGELOG-3.2.md",
+      "tokens": 40981,
+      "share": 0.0237,
+      "bytes": 121594
+    },
+    {
+      "path": "changelogs/CHANGELOG-3.4.md",
+      "tokens": 32223,
+      "share": 0.0187,
+      "bytes": 96825
+    },
+    {
+      "path": "packages/vue/__tests__/e2e/Transition.spec.ts",
+      "tokens": 30402,
+      "share": 0.0176,
+      "bytes": 140195
+    },
+    {
+      "path": "packages/compiler-core/__tests__/__snapshots__/parse.spec.ts.snap",
+      "tokens": 27715,
+      "share": 0.016,
+      "bytes": 101672,
+      "noise": "snapshot"
+    },
+    {
+      "path": "packages/compiler-core/__tests__/parse.spec.ts",
+      "tokens": 26636,
+      "share": 0.0154,
+      "bytes": 103973
+    },
+    {
+      "path": "changelogs/CHANGELOG-3.3.md",
+      "tokens": 21918,
+      "share": 0.0127,
+      "bytes": 64447
+    },
+    {
+      "path": "packages/runtime-dom/__tests__/customElement.spec.ts",
+      "tokens": 20144,
+      "share": 0.0117,
+      "bytes": 81626
+    },
+    {
+      "path": "packages/runtime-core/src/renderer.ts",
+      "tokens": 18812,
+      "share": 0.0109,
+      "bytes": 78355
+    },
+    {
+      "path": "packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts",
+      "tokens": 17314,
+      "share": 0.01,
+      "bytes": 70592
+    },
+    {
+      "path": "packages/runtime-core/__tests__/components/BaseTransition.spec.ts",
+      "tokens": 16454,
+      "share": 0.0095,
+      "bytes": 65678
+    },
+    {
+      "path": "packages/compiler-sfc/src/script/resolveType.ts",
+      "tokens": 15554,
+      "share": 0.009,
+      "bytes": 66701
+    },
+    {
+      "path": "packages-private/dts-test/defineComponent.test-d.tsx",
+      "tokens": 15160,
+      "share": 0.0088,
+      "bytes": 55342
+    },
+    {
+      "path": "packages/runtime-core/__tests__/apiWatch.spec.ts",
+      "tokens": 14950,
+      "share": 0.0087,
+      "bytes": 56724
+    },
+    {
+      "path": ".github/git-branch-workflow.excalidraw",
+      "tokens": 14418,
+      "share": 0.0083,
+      "bytes": 43203
+    },
+    {
+      "path": "changelogs/CHANGELOG-3.1.md",
+      "tokens": 14405,
+      "share": 0.0083,
+      "bytes": 43065
+    },
+    {
+      "path": "packages/runtime-dom/__tests__/directives/vModel.spec.ts",
+      "tokens": 13524,
+      "share": 0.0078,
+      "bytes": 57611
+    },
+    {
+      "path": "packages/runtime-dom/src/jsx.ts",
+      "tokens": 11999,
+      "share": 0.0069,
+      "bytes": 47894
+    },
+    {
+      "path": "packages/vue/__tests__/e2e/TransitionGroup.spec.ts",
+      "tokens": 11872,
+      "share": 0.0069,
+      "bytes": 48783
+    },
+    {
+      "path": "packages/compiler-sfc/__tests__/compileScript.spec.ts",
+      "tokens": 11408,
+      "share": 0.0066,
+      "bytes": 46153
+    },
+    {
+      "path": "packages/compiler-sfc/src/compileScript.ts",
+      "tokens": 10729,
+      "share": 0.0062,
+      "bytes": 44868
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "summarySchema": 1,
+  "repo": "supabase/supabase",
+  "category": "app",
+  "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+  "stars": 116134,
+  "commit": "b505655a5659ed194130c577a7d1a9fb6cb72d9b",
+  "scannedAt": "2026-12-18T09:57:17.930Z",
+  "toolVersion": "1.1.0",
+  "tokenizer": "o200k_base (via gpt-tokenizer)",
+  "totals": {
+    "tokens": 40483886,
+    "bytes": 122525611,
+    "files": 14108,
+    "skippedFiles": 4591
+  },
+  "contextWindows": [
+    {
+      "label": "128K",
+      "tokens": 128000,
+      "share": 316.2804
+    },
+    {
+      "label": "200K",
+      "tokens": 200000,
+      "share": 202.4194
+    },
+    {
+      "label": "1M",
+      "tokens": 1000000,
+      "share": 40.4839
+    }
+  ],
+  "folders": [
+    {
+      "name": "apps",
+      "tokens": 35594043,
+      "files": 11176,
+      "share": 0.8792
+    },
+    {
+      "name": "packages",
+      "tokens": 1956388,
+      "files": 1064,
+      "share": 0.0483
+    },
+    {
+      "name": "examples",
+      "tokens": 1463178,
+      "files": 1274,
+      "share": 0.0361
+    },
+    {
+      "name": "(root files)",
+      "tokens": 643867,
+      "files": 21,
+      "share": 0.0159
+    },
+    {
+      "name": "i18n",
+      "tokens": 208807,
+      "files": 50,
+      "share": 0.0052
+    },
+    {
+      "name": "docker",
+      "tokens": 188569,
+      "files": 69,
+      "share": 0.0047
+    },
+    {
+      "name": "e2e",
+      "tokens": 182433,
+      "files": 128,
+      "share": 0.0045
+    },
+    {
+      "name": ".agents",
+      "tokens": 115349,
+      "files": 57,
+      "share": 0.0028
+    },
+    {
+      "name": ".github",
+      "tokens": 49054,
+      "files": 67,
+      "share": 0.0012
+    },
+    {
+      "name": "blocks",
+      "tokens": 34967,
+      "files": 117,
+      "share": 0.0009
+    },
+    {
+      "name": "supabase",
+      "tokens": 25143,
+      "files": 63,
+      "share": 0.0006
+    },
+    {
+      "name": "scripts",
+      "tokens": 15717,
+      "files": 13,
+      "share": 0.0004
+    },
+    {
+      "name": "assets",
+      "tokens": 5480,
+      "files": 5,
+      "share": 0.0001
+    },
+    {
+      "name": "patches",
+      "tokens": 402,
+      "files": 1,
+      "share": 0
+    },
+    {
+      "name": ".claude",
+      "tokens": 247,
+      "files": 2,
+      "share": 0
+    },
+    {
+      "name": ".vscode",
+      "tokens": 242,
+      "files": 1,
+      "share": 0
+    }
+  ],
+  "foldersOmitted": 0,
+  "insights": {
+    "largeFiles": {
+      "thresholdTokens": 20000,
+      "count": 179,
+      "tokens": 24161600,
+      "share": 0.5968
+    },
+    "noise": {
+      "tokens": 18867567,
+      "files": 1291,
+      "share": 0.4661,
+      "kinds": [
+        {
+          "kind": "svg",
+          "tokens": 15617873,
+          "files": 1258,
+          "share": 0.3858
+        },
+        {
+          "kind": "minified",
+          "tokens": 1698810,
+          "files": 16,
+          "share": 0.042
+        },
+        {
+          "kind": "lockfile",
+          "tokens": 775313,
+          "files": 12,
+          "share": 0.0192
+        },
+        {
+          "kind": "snapshot",
+          "tokens": 769528,
+          "files": 3,
+          "share": 0.019
+        },
+        {
+          "kind": "generated",
+          "tokens": 6043,
+          "files": 2,
+          "share": 0.0001
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "apps/www/public/images/launchweek/13/ticket/Murecho_Regular.json",
+      "tokens": 1728280,
+      "share": 0.0427,
+      "bytes": 3328631
+    },
+    {
+      "path": "apps/studio/public/monaco-editor/vs/editor/editor.main.js",
+      "tokens": 1092007,
+      "share": 0.027,
+      "bytes": 3766654,
+      "noise": "minified"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/seven/day0/ai-images/ai-image-03.svg",
+      "tokens": 1050576,
+      "share": 0.026,
+      "bytes": 1542917,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-light.svg",
+      "tokens": 1038032,
+      "share": 0.0256,
+      "bytes": 1556871,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-light-mobile.svg",
+      "tokens": 1036190,
+      "share": 0.0256,
+      "bytes": 1553101,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-dark.svg",
+      "tokens": 1025628,
+      "share": 0.0253,
+      "bytes": 1540574,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-dark-mobile.svg",
+      "tokens": 1020607,
+      "share": 0.0252,
+      "bytes": 1529822,
+      "noise": "svg"
+    },
+    {
+      "path": "examples/ai/face_similarity.ipynb",
+      "tokens": 801282,
+      "share": 0.0198,
+      "bytes": 1204384
+    },
+    {
+      "path": "apps/docs/scripts/__snapshots__/build-reference-content.v2.json",
+      "tokens": 691771,
+      "share": 0.0171,
+      "bytes": 4680902,
+      "noise": "snapshot"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "tokens": 623498,
+      "share": 0.0154,
+      "bytes": 1362345,
+      "noise": "lockfile"
+    },
+    {
+      "path": "apps/docs/spec/enrichments/tsdoc_v1/combined.json",
+      "tokens": 342066,
+      "share": 0.0084,
+      "bytes": 2603296
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/Arial_Regular.json",
+      "tokens": 315481,
+      "share": 0.0078,
+      "bytes": 616055
+    },
+    {
+      "path": "apps/studio/public/json/worldmap.json",
+      "tokens": 308922,
+      "share": 0.0076,
+      "bytes": 725678
+    },
+    {
+      "path": "apps/www/public/images/launchweek/13/ticket/SourceCodePro_Regular.json",
+      "tokens": 301427,
+      "share": 0.0074,
+      "bytes": 599687
+    },
+    {
+      "path": "apps/studio/public/img/eastwood-fatal-error.svg",
+      "tokens": 300456,
+      "share": 0.0074,
+      "bytes": 469022,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/product/vector/vector-tools-dark.svg",
+      "tokens": 294593,
+      "share": 0.0073,
+      "bytes": 453084,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/product/vector/vector-tools-light.svg",
+      "tokens": 294582,
+      "share": 0.0073,
+      "bytes": 452976,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/product/vector/vector-tools-light-mobile.svg",
+      "tokens": 294523,
+      "share": 0.0073,
+      "bytes": 452939,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/product/vector/vector-tools-dark-mobile.svg",
+      "tokens": 294520,
+      "share": 0.0073,
+      "bytes": 452950,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d5/day-5-dark.svg",
+      "tokens": 273067,
+      "share": 0.0067,
+      "bytes": 462651,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d5/day-5-light.svg",
+      "tokens": 272182,
+      "share": 0.0067,
+      "bytes": 460920,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/8/day5/compliant.svg",
+      "tokens": 267739,
+      "share": 0.0066,
+      "bytes": 700260,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/8/day5/compliant-mobile.svg",
+      "tokens": 262437,
+      "share": 0.0065,
+      "bytes": 701364,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/fonts/source-code-pro/SourceCodePro-Regular.svg",
+      "tokens": 252657,
+      "share": 0.0062,
+      "bytes": 401501,
+      "noise": "svg"
+    },
+    {
+      "path": "apps/www/public/images/launchweek/14/releases/d5/day-5-dark-mobile.svg",
+      "tokens": 247456,
+      "share": 0.0061,
+      "bytes": 424275,
+      "noise": "svg"
+    }
+  ]
+}
