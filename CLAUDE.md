@@ -26,7 +26,7 @@ A static site that ranks popular open-source repositories by estimated token wei
 - **Neutral tone.** This is a measurement, not a ranking of quality. No "worst repos", no shaming copy. A large repo is not a bad repo.
 - **One failing repo must not break the run.** Log it, keep the previous summary, continue.
 - No client-side framework. Sorting and filtering the table is plain TypeScript.
-- Never read, edit or commit anything inside `_claude/`. It is private and gitignored.
+- `_claude/` is private and gitignored: read it (`ROADMAP.md` sets the milestones and their checks), but never edit or commit it.
 
 ## Summary file (committed)
 
