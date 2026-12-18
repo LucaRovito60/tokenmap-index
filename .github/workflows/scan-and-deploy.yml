@@ -1,0 +1,76 @@
+name: Scan and deploy
+
+on:
+  schedule:
+    # Every Monday at 05:17 UTC (off the hour, when GitHub's scheduler is less busy).
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/summaries/**'
+      - '**.md'
+
+permissions:
+  contents: write # commit the refreshed summaries
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  scan-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test
+
+      # Treemaps are not committed, so every deploy rescans every repo.
+      # One failing repo keeps its previous summary and does not fail the job.
+      - name: Scan repositories
+        run: npm run scan:all -- --concurrency 3 --timeout 20
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # The weekly data commit also keeps the repo active, so GitHub does not
+      # disable this scheduled workflow after 60 days without activity.
+      - name: Commit changed summaries
+        run: |
+          git add data/summaries
+          if git diff --cached --quiet; then
+            echo "No summary changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(data): scan $(date -u +%Y-%m-%d)"
+            git pull --rebase --quiet && git push
+          fi
+
+      - uses: actions/configure-pages@v6
+
+      - run: npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: scan-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
