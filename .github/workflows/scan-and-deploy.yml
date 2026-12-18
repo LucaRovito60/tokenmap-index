@@ -10,6 +10,7 @@ on:
     paths-ignore:
       - 'data/summaries/**'
       - '**.md'
+      - 'docs/**'
 
 permissions:
   contents: write # commit the refreshed summaries
