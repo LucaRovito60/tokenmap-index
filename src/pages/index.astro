@@ -1,0 +1,242 @@
+---
+import Base from '../layouts/Base.astro';
+import CopyField from '../components/CopyField.astro';
+import { categoryLabels, href, latestScan, median, repoPagePath, summaries, window200k } from '../lib/summaries.ts';
+import { formatDate, formatInt, formatShare, formatTokens, formatWindows } from '../lib/format.ts';
+import type { Category } from '../lib/types.ts';
+
+const total = summaries.reduce((n, s) => n + s.totals.tokens, 0);
+const noiseTotal = summaries.reduce((n, s) => n + s.insights.noise.tokens, 0);
+const medianNoise = median(summaries.map((s) => s.insights.noise.share));
+const maxTokens = summaries[0]?.totals.tokens ?? 1;
+const last = latestScan(summaries);
+const tokenizer = summaries[0]?.tokenizer ?? 'o200k_base';
+const categories = [...new Set(summaries.map((s) => s.category).filter(Boolean))] as Category[];
+
+const title = 'TokenMap Index: how many tokens popular repos weigh';
+const description = `Estimated token counts for ${summaries.length} popular open-source repositories, and how much of each is lockfiles and generated files. Measured with repo-tokenmap, updated weekly.`;
+---
+<Base title={title} description={description}>
+  <section class="pt-10 pb-12 sm:pt-16">
+    <p class="mb-4 text-sm font-medium uppercase tracking-[0.14em] text-accent">Updated weekly · {summaries.length} repositories</p>
+    <h1 class="max-w-3xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-6xl">
+      How many tokens do popular repos weigh?
+    </h1>
+    <p class="mt-5 max-w-2xl text-lg text-muted">
+      AI coding agents read code through a limited context window. This index measures well-known open-source
+      repositories in estimated tokens, and shows how much of that weight is lockfiles and generated files an agent rarely needs.
+    </p>
+
+    <dl class="mt-10 grid max-w-3xl grid-cols-1 gap-3 sm:grid-cols-3">
+      <div class="card p-4">
+        <dt class="text-sm text-muted">Combined</dt>
+        <dd class="num mt-1 text-2xl font-semibold">~{formatTokens(total)}</dd>
+      </div>
+      <div class="card p-4">
+        <dt class="text-sm text-muted">In lockfiles &amp; generated files</dt>
+        <dd class="num mt-1 text-2xl font-semibold">~{formatTokens(noiseTotal)}</dd>
+      </div>
+      <div class="card p-4">
+        <dt class="text-sm text-muted">Median noise share</dt>
+        <dd class="num mt-1 text-2xl font-semibold">{formatShare(medianNoise)}</dd>
+      </div>
+    </dl>
+
+    <div class="mt-10 max-w-xl">
+      <p class="mb-2 text-sm text-muted">Measure your own repo, locally, in seconds:</p>
+      <CopyField value="npx repo-tokenmap" label="npx repo-tokenmap" prompt />
+    </div>
+  </section>
+
+  <section id="index" aria-labelledby="index-title" class="scroll-mt-6">
+    <div class="mb-4 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <h2 id="index-title" class="text-2xl font-semibold tracking-tight">The index</h2>
+        <p class="mt-1 text-sm text-faint">
+          Estimated with {tokenizer}{last && <> · last scan {formatDate(last)}</>}. Click a column to sort.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <div role="group" aria-label="Filter by category" class="flex flex-wrap gap-1.5">
+          <button type="button" class="chip" data-cat="" aria-pressed="true">All</button>
+          {categories.map((c) => (
+            <button type="button" class="chip" data-cat={c} aria-pressed="false">{categoryLabels[c]}</button>
+          ))}
+        </div>
+        <label class="sr-only" for="q">Search repositories</label>
+        <input
+          id="q"
+          type="search"
+          placeholder="Search…"
+          autocomplete="off"
+          class="w-40 rounded-lg border border-line bg-bg-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-accent"
+        />
+      </div>
+    </div>
+
+    <div class="card overflow-x-auto">
+      <table id="board" class="w-full min-w-[820px] border-collapse text-sm">
+        <caption class="sr-only">Repositories by estimated tokens</caption>
+        <thead>
+          <tr class="border-b border-line text-left text-xs uppercase tracking-wider text-faint">
+            <th scope="col" class="w-10 px-4 py-3 font-medium">#</th>
+            <th scope="col" class="px-2 py-3 font-medium" aria-sort="none"><button type="button" class="sort" data-key="repo" data-type="text">Repository</button></th>
+            <th scope="col" class="px-2 py-3 font-medium" aria-sort="descending"><button type="button" class="sort" data-key="tokens">Est. tokens</button></th>
+            <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="files">Files</button></th>
+            <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="noise">Noise</button></th>
+            <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="windows" title="How many 200K-token context windows the whole repo fills">200K windows</button></th>
+            <th scope="col" class="px-4 py-3 font-medium">Heaviest file</th>
+          </tr>
+        </thead>
+        <tbody>
+          {summaries.map((s, i) => {
+            const top = s.files[0];
+            const w = window200k(s);
+            return (
+              <tr
+                class="border-b border-line/60 last:border-0 hover:bg-white/[0.025]"
+                data-repo={s.repo.toLowerCase()}
+                data-cat={s.category ?? ''}
+                data-tokens={s.totals.tokens}
+                data-files={s.totals.files}
+                data-noise={s.insights.noise.share}
+                data-windows={w ? s.totals.tokens / w.tokens : 0}
+                data-search={`${s.repo} ${s.description ?? ''}`.toLowerCase()}
+              >
+                <td class="rank num px-4 py-3 text-faint">{i + 1}</td>
+                <td class="max-w-[300px] px-2 py-3">
+                  <a href={href(repoPagePath(s.repo))} class="font-medium hover:text-accent">{s.repo}</a>
+                  <div class="flex items-center gap-2 text-xs text-faint">
+                    {s.category && <span>{categoryLabels[s.category]}</span>}
+                    {s.description && <span class="truncate">{s.description}</span>}
+                  </div>
+                </td>
+                <td class="px-2 py-3">
+                  <div class="flex items-center gap-3">
+                    <span class="num w-16 shrink-0 font-semibold">~{formatTokens(s.totals.tokens)}</span>
+                    <span class="relative hidden h-1.5 w-28 overflow-hidden rounded-full bg-white/[0.06] md:block" aria-hidden="true">
+                      <span class="absolute inset-y-0 left-0 rounded-full bg-accent-strong" style={`width:${Math.max(2, (s.totals.tokens / maxTokens) * 100)}%`}></span>
+                      <span class="absolute inset-y-0 rounded-full bg-noise" style={`left:${(s.totals.tokens - s.insights.noise.tokens) / maxTokens * 100}%;width:${(s.insights.noise.tokens / maxTokens) * 100}%`}></span>
+                    </span>
+                  </div>
+                </td>
+                <td class="num px-2 py-3 text-right text-muted">{formatInt(s.totals.files)}</td>
+                <td class="num px-2 py-3 text-right">{formatShare(s.insights.noise.share)}</td>
+                <td class="num px-2 py-3 text-right text-muted">{w ? formatWindows(s.totals.tokens, w.tokens) : '–'}</td>
+                <td class="max-w-[240px] px-4 py-3">
+                  {top && (
+                    <div class="truncate num text-xs" title={top.path}>
+                      {top.path}
+                      <span class="text-faint"> · ~{formatTokens(top.tokens)}</span>
+                    </div>
+                  )}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p id="empty" class="hidden px-4 py-8 text-center text-sm text-muted">No repository matches.</p>
+    </div>
+    <p class="mt-3 flex items-center gap-4 text-xs text-faint">
+      <span class="flex items-center gap-1.5"><span class="inline-block h-1.5 w-4 rounded-full bg-accent-strong"></span> tokens</span>
+      <span class="flex items-center gap-1.5"><span class="inline-block h-1.5 w-4 rounded-full bg-noise"></span> lockfiles, SVGs and other noise</span>
+    </p>
+  </section>
+
+  <section id="method" aria-labelledby="method-title" class="mt-20 grid scroll-mt-6 gap-8 md:grid-cols-[1fr_1.4fr]">
+    <div>
+      <h2 id="method-title" class="text-2xl font-semibold tracking-tight">How the numbers are made</h2>
+      <p class="mt-3 text-muted">A measurement, not a grade. Big projects are big for good reasons.</p>
+    </div>
+    <ol class="space-y-4 text-muted">
+      <li class="card p-4">
+        <strong class="text-text">Shallow clone.</strong> Once a week a GitHub Action clones each repository's default branch at its latest commit.
+      </li>
+      <li class="card p-4">
+        <strong class="text-text">Count with repo-tokenmap.</strong>
+        <a class="link" href="https://github.com/LucaRovito60/repo-tokenmap">repo-tokenmap</a> reads every text file the repo's
+        <code class="num text-sm">.gitignore</code> keeps, and estimates tokens with the <span class="num text-sm">{tokenizer}</span> tokenizer.
+        Binary files are skipped. Other models' tokenizers count differently, so treat every figure as an estimate (hence the "~").
+      </li>
+      <li class="card p-4">
+        <strong class="text-text">Flag the noise.</strong> Lockfiles, SVG images and similar files are counted but tagged as noise:
+        they are part of the repo, but rarely what an agent needs to read.
+      </li>
+      <li class="card p-4">
+        <strong class="text-text">Publish.</strong> Each repo page shows the scan date, the exact commit and the tool version, so every number can be reproduced with
+        <code class="num text-sm">npx repo-tokenmap</code>.
+      </li>
+    </ol>
+  </section>
+</Base>
+
+<style>
+  @reference "../styles/global.css";
+  .chip {
+    @apply rounded-full border border-line px-3 py-1 text-xs font-medium text-muted hover:text-text;
+  }
+  .chip[aria-pressed='true'] {
+    @apply border-accent bg-accent/10 text-text;
+  }
+  .sort {
+    @apply uppercase tracking-wider hover:text-text;
+  }
+  th[aria-sort='ascending'] .sort::after { content: ' ↑'; }
+  th[aria-sort='descending'] .sort::after { content: ' ↓'; }
+  th[aria-sort='ascending'] .sort,
+  th[aria-sort='descending'] .sort { @apply text-text; }
+</style>
+
+<script>
+  const table = document.querySelector<HTMLTableElement>('#board')!;
+  const tbody = table.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const search = document.querySelector<HTMLInputElement>('#q')!;
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.chip'));
+  const empty = document.querySelector<HTMLElement>('#empty')!;
+  let category = '';
+
+  function sortBy(btn: HTMLButtonElement) {
+    const th = btn.closest('th')!;
+    const key = btn.dataset.key!;
+    const isText = btn.dataset.type === 'text';
+    const current = th.getAttribute('aria-sort');
+    // Numbers start high-to-low, text starts A-Z; a second click flips.
+    const dir = current === 'none' || !current ? (isText ? 'ascending' : 'descending') : current === 'ascending' ? 'descending' : 'ascending';
+    for (const other of table.querySelectorAll('th[aria-sort]')) other.setAttribute('aria-sort', 'none');
+    th.setAttribute('aria-sort', dir);
+    const sign = dir === 'ascending' ? 1 : -1;
+    rows.sort((a, b) => {
+      const x = a.dataset[key] ?? '';
+      const y = b.dataset[key] ?? '';
+      return sign * (isText ? x.localeCompare(y) : Number(x) - Number(y));
+    });
+    for (const r of rows) tbody.append(r);
+    renumber();
+  }
+
+  function renumber() {
+    let n = 0;
+    for (const r of rows) if (!r.hidden) r.querySelector('.rank')!.textContent = String(++n);
+    empty.classList.toggle('hidden', n > 0);
+  }
+
+  function filter() {
+    const q = search.value.trim().toLowerCase();
+    for (const r of rows) {
+      r.hidden = (category !== '' && r.dataset.cat !== category) || (q !== '' && !r.dataset.search!.includes(q));
+    }
+    renumber();
+  }
+
+  for (const btn of table.querySelectorAll<HTMLButtonElement>('.sort')) btn.addEventListener('click', () => sortBy(btn));
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      category = chip.dataset.cat ?? '';
+      for (const c of chips) c.setAttribute('aria-pressed', String(c === chip));
+      filter();
+    });
+  }
+  search.addEventListener('input', filter);
+</script>

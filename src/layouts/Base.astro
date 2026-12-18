@@ -1,0 +1,63 @@
+---
+import '../styles/global.css';
+import { href } from '../lib/summaries.ts';
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const TOOL_URL = 'https://github.com/LucaRovito60/repo-tokenmap';
+const SOURCE_URL = 'https://github.com/LucaRovito60/tokenmap-index';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#07090e" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body class="text-text">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 card px-3 py-2">Skip to content</a>
+    <header class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
+      <a href={href('/')} class="flex items-center gap-2.5 font-semibold tracking-tight no-underline">
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <rect x="1" y="1" width="12" height="20" rx="2.5" fill="#5b8def" />
+          <rect x="14" y="1" width="7" height="11" rx="2" fill="#8ab4ff" />
+          <rect x="14" y="13" width="7" height="8" rx="2" fill="#fbbf24" />
+        </svg>
+        TokenMap Index
+      </a>
+      <nav aria-label="Main" class="flex items-center gap-5 text-sm text-muted">
+        <a href={href('/#index')} class="hover:text-text">Index</a>
+        <a href={href('/#method')} class="hover:text-text">Method</a>
+        <a href={TOOL_URL} class="hover:text-text">repo-tokenmap <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="main" class="mx-auto max-w-6xl px-5 pb-20">
+      <slot />
+    </main>
+    <footer class="border-t border-line">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-faint sm:flex-row sm:justify-between">
+        <p>
+          Numbers by <a class="link" href={TOOL_URL}>repo-tokenmap</a>. All figures are estimates; a large repo is not a bad repo.
+        </p>
+        <p>
+          <a class="link" href={SOURCE_URL}>Source</a> ·
+          <a class="link" href={`${SOURCE_URL}/blob/main/repos.config.ts`}>Suggest a repo</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+---
+/** A read-only code snippet with a copy button. */
+interface Props {
+  value: string;
+  label: string;
+  prompt?: boolean;
+}
+const { value, label, prompt = false } = Astro.props;
+---
+<div class="copy-field card flex items-center gap-3 py-2 pl-4 pr-2">
+  <code class="num min-w-0 flex-1 overflow-x-auto whitespace-nowrap text-sm" aria-label={label}>
+    {prompt && <span class="select-none text-faint" aria-hidden="true">$ </span>}{value}
+  </code>
+  <button
+    type="button"
+    class="copy-btn shrink-0 rounded-lg border border-line px-3 py-1.5 text-xs font-medium text-muted hover:border-accent hover:text-text"
+    data-copy={value}
+    aria-label={`Copy: ${label}`}
+  >Copy</button>
+</div>
+
+<script>
+  for (const btn of document.querySelectorAll<HTMLButtonElement>('.copy-btn')) {
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy ?? '');
+        btn.textContent = 'Copied';
+      } catch {
+        btn.textContent = 'Press Ctrl+C';
+      }
+      setTimeout(() => (btn.textContent = 'Copy'), 1600);
+    });
+  }
+</script>
