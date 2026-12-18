@@ -75,17 +75,18 @@ const description = `Estimated token counts for ${summaries.length} popular open
     </div>
 
     <div class="card overflow-x-auto">
-      <table id="board" class="w-full min-w-[820px] border-collapse text-sm">
+      <table id="board" class="w-full border-collapse text-sm md:min-w-[900px]">
         <caption class="sr-only">Repositories by estimated tokens</caption>
         <thead>
           <tr class="border-b border-line text-left text-xs uppercase tracking-wider text-faint">
-            <th scope="col" class="w-10 px-4 py-3 font-medium">#</th>
+            <th scope="col" class="w-8 py-3 pl-3 pr-1 font-medium sm:w-10 sm:px-4">#</th>
             <th scope="col" class="px-2 py-3 font-medium" aria-sort="none"><button type="button" class="sort" data-key="repo" data-type="text">Repository</button></th>
             <th scope="col" class="px-2 py-3 font-medium" aria-sort="descending"><button type="button" class="sort" data-key="tokens">Est. tokens</button></th>
-            <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="files">Files</button></th>
+            <th scope="col" class="hidden px-2 py-3 text-right font-medium md:table-cell" aria-sort="none"><button type="button" class="sort" data-key="files">Files</button></th>
             <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="noise">Noise</button></th>
-            <th scope="col" class="px-2 py-3 text-right font-medium" aria-sort="none"><button type="button" class="sort" data-key="windows" title="How many 200K-token context windows the whole repo fills">200K windows</button></th>
-            <th scope="col" class="px-4 py-3 font-medium">Heaviest file</th>
+            <th scope="col" class="hidden px-2 py-3 text-right font-medium md:table-cell" aria-sort="none"><button type="button" class="sort" data-key="large" title="Files over ~20K tokens each">Large files</button></th>
+            <th scope="col" class="hidden px-2 py-3 text-right font-medium lg:table-cell" aria-sort="none"><button type="button" class="sort" data-key="windows" title="How many 200K-token context windows the whole repo fills">200K windows</button></th>
+            <th scope="col" class="hidden px-4 py-3 font-medium lg:table-cell">Heaviest file</th>
           </tr>
         </thead>
         <tbody>
@@ -100,30 +101,32 @@ const description = `Estimated token counts for ${summaries.length} popular open
                 data-tokens={s.totals.tokens}
                 data-files={s.totals.files}
                 data-noise={s.insights.noise.share}
+                data-large={s.insights.largeFiles.count}
                 data-windows={w ? s.totals.tokens / w.tokens : 0}
                 data-search={`${s.repo} ${s.description ?? ''}`.toLowerCase()}
               >
-                <td class="rank num px-4 py-3 text-faint">{i + 1}</td>
-                <td class="max-w-[300px] px-2 py-3">
+                <td class="rank num py-3 pl-3 pr-1 text-faint sm:px-4">{i + 1}</td>
+                <td class="max-w-[160px] px-2 py-3 sm:max-w-[300px]">
                   <a href={href(repoPagePath(s.repo))} class="font-medium hover:text-accent">{s.repo}</a>
-                  <div class="flex items-center gap-2 text-xs text-faint">
+                  <div class="flex min-w-0 items-center gap-2 text-xs text-faint">
                     {s.category && <span>{categoryLabels[s.category]}</span>}
                     {s.description && <span class="truncate">{s.description}</span>}
                   </div>
                 </td>
                 <td class="px-2 py-3">
                   <div class="flex items-center gap-3">
-                    <span class="num w-16 shrink-0 font-semibold">~{formatTokens(s.totals.tokens)}</span>
+                    <span class="num shrink-0 font-semibold md:w-16">~{formatTokens(s.totals.tokens)}</span>
                     <span class="relative hidden h-1.5 w-28 overflow-hidden rounded-full bg-white/[0.06] md:block" aria-hidden="true">
                       <span class="absolute inset-y-0 left-0 rounded-full bg-accent-strong" style={`width:${Math.max(2, (s.totals.tokens / maxTokens) * 100)}%`}></span>
                       <span class="absolute inset-y-0 rounded-full bg-noise" style={`left:${(s.totals.tokens - s.insights.noise.tokens) / maxTokens * 100}%;width:${(s.insights.noise.tokens / maxTokens) * 100}%`}></span>
                     </span>
                   </div>
                 </td>
-                <td class="num px-2 py-3 text-right text-muted">{formatInt(s.totals.files)}</td>
+                <td class="num hidden px-2 py-3 text-right text-muted md:table-cell">{formatInt(s.totals.files)}</td>
                 <td class="num px-2 py-3 text-right">{formatShare(s.insights.noise.share)}</td>
-                <td class="num px-2 py-3 text-right text-muted">{w ? formatWindows(s.totals.tokens, w.tokens) : '–'}</td>
-                <td class="max-w-[240px] px-4 py-3">
+                <td class="num hidden px-2 py-3 text-right text-muted md:table-cell" title={`~${formatTokens(s.insights.largeFiles.tokens)} in files over ~${formatTokens(s.insights.largeFiles.thresholdTokens)} tokens`}>{formatInt(s.insights.largeFiles.count)}</td>
+                <td class="num hidden px-2 py-3 text-right text-muted lg:table-cell">{w ? formatWindows(s.totals.tokens, w.tokens) : '–'}</td>
+                <td class="hidden max-w-[240px] px-4 py-3 lg:table-cell">
                   {top && (
                     <div class="truncate num text-xs" title={top.path}>
                       {top.path}

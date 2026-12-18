@@ -166,7 +166,7 @@ const description = `${s.repo} weighs about ${formatTokens(s.totals.tokens)} tok
     <div class="card p-5">
       <h2 id="badge-title" class="text-lg font-semibold tracking-tight">README badge</h2>
       <p class="mt-1 text-sm text-muted">Updated with every weekly scan.</p>
-      <img src={badgeSrc} alt={`Estimated tokens: ~${formatTokens(s.totals.tokens)}`} class="my-4 h-5" />
+      <img src={badgeSrc} alt={`Estimated tokens: ~${formatTokens(s.totals.tokens)}, ${formatShare(s.insights.noise.share)} noise`} class="my-4 h-5" />
       <CopyField value={badgeMd} label="Badge Markdown" />
     </div>
     <div class="card p-5">
