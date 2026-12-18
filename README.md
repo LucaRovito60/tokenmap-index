@@ -2,7 +2,7 @@
 
 > How many tokens do popular open-source repos weigh, and how much of that is noise?
 
-<!-- TODO: screenshot of the leaderboard -->
+![The TokenMap Index leaderboard](./docs/leaderboard.png)
 
 **Live:** https://lucarovito60.github.io/tokenmap-index/
 
@@ -13,6 +13,8 @@ A weekly scan of popular repositories with [repo-tokenmap](https://github.com/Lu
 AI coding agents work inside a limited context window. This index shows, with real numbers, where the weight sits in the codebases many of us work on, and how much of it is files an agent rarely needs to read.
 
 ## Add the badge to your README
+
+[![Estimated tokens](https://lucarovito60.github.io/tokenmap-index/badges/facebook__react.svg)](https://lucarovito60.github.io/tokenmap-index/repo/facebook/react/) ← the badge for `facebook/react`.
 
 If your repository is in the index, its page has a ready-made snippet:
 
