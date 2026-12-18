@@ -1,0 +1,30 @@
+{
+  "name": "tokenmap-index",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/assets.ts && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "scan": "node scripts/scan.ts",
+    "scan:all": "node scripts/scan.ts --all",
+    "assets": "node scripts/assets.ts",
+    "test": "node --test 'scripts/**/*.test.ts' 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "repo-tokenmap": "1.1.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
