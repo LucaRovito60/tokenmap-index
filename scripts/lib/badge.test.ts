@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import { renderBadge, renderTokenBadge } from './badge.ts';
 
 test('token badge shows an estimate with ~', () => {
-  const svg = renderTokenBadge(405088);
+  const svg = renderTokenBadge(10_621_438, 0.2912);
   assert.match(svg, /^<svg /);
-  assert.ok(svg.includes('aria-label="tokens: ~405K"'));
-  assert.ok(svg.includes('>~405K</text>'));
+  assert.ok(svg.includes('aria-label="tokens: ~10.6M · 29% noise"'));
+  assert.ok(svg.includes('>~10.6M · 29% noise</text>'));
 });
 
 test('escapes text', () => {

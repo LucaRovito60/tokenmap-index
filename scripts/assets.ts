@@ -16,6 +16,6 @@ await mkdir(BADGES, { recursive: true });
 const names = (await readdir(SUMMARIES)).filter((f) => f.endsWith('.json'));
 for (const name of names) {
   const s = JSON.parse(await readFile(join(SUMMARIES, name), 'utf8')) as Summary;
-  await writeFile(join(BADGES, `${repoSlug(s.repo)}.svg`), renderTokenBadge(s.totals.tokens));
+  await writeFile(join(BADGES, `${repoSlug(s.repo)}.svg`), renderTokenBadge(s.totals.tokens, s.insights.noise.share));
 }
 console.log(`${names.length} badges written to public/badges/`);

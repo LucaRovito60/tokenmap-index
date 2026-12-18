@@ -2,7 +2,7 @@
  * Static README badge, shields.io "flat" look. Pure: returns the SVG string.
  * One neutral colour for every repo: the badge reports a size, not a grade.
  */
-import { formatTokens } from '../../src/lib/format.ts';
+import { formatShare, formatTokens } from '../../src/lib/format.ts';
 
 const LABEL_BG = '#555';
 const VALUE_BG = '#3b6fd8';
@@ -13,10 +13,10 @@ const PAD = 6;
 function textWidth(s: string): number {
   let w = 0;
   for (const ch of s) {
-    if ('iljI.,:;|!\''.includes(ch)) w += 3.2;
+    if ('iljI.,:;|!·\''.includes(ch)) w += 3.2;
     else if ('frt '.includes(ch)) w += 4.4;
     else if ('mwMW'.includes(ch)) w += 10;
-    else if (/[A-Z~]/.test(ch)) w += 7.6;
+    else if (/[A-Z~%]/.test(ch)) w += 7.6;
     else w += 6.8;
   }
   return Math.ceil(w);
@@ -44,7 +44,7 @@ export function renderBadge(label: string, value: string): string {
 `;
 }
 
-/** The badge for an indexed repo: "tokens | ~405K". */
-export function renderTokenBadge(tokens: number): string {
-  return renderBadge('tokens', '~' + formatTokens(tokens));
+/** The badge for an indexed repo: "tokens | ~10.6M · 29% noise". */
+export function renderTokenBadge(tokens: number, noiseShare: number): string {
+  return renderBadge('tokens', `~${formatTokens(tokens)} · ${formatShare(noiseShare)} noise`);
 }

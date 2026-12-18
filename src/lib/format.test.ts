@@ -9,7 +9,8 @@ test('formatTokens', () => {
   assert.equal(formatTokens(405_088), '405K');
   assert.equal(formatTokens(999_600), '1M');
   assert.equal(formatTokens(1_234_567), '1.2M');
-  assert.equal(formatTokens(34_400_000), '34M');
+  assert.equal(formatTokens(34_400_000), '34.4M');
+  assert.equal(formatTokens(224_782_734), '225M');
   assert.equal(formatTokens(1_500_000_000), '1.5B');
   assert.equal(formatTokens(-1), '?');
 });

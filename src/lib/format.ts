@@ -1,12 +1,12 @@
 /** Display helpers shared by the site and the badge generator. Pure. */
 
-/** Compact token count: 950, 9.8K, 405K, 1.2M, 34M. No "~": callers add it. */
+/** Compact token count: 950, 9.8K, 405K, 1.2M, 34.8M, 225M. No "~": callers add it. */
 export function formatTokens(n: number): string {
   if (!Number.isFinite(n) || n < 0) return '?';
   if (n < 1000) return String(Math.round(n));
   if (n < 10_000) return trimZero((n / 1000).toFixed(1)) + 'K';
   if (n < 999_500) return Math.round(n / 1000) + 'K';
-  if (n < 9_950_000) return trimZero((n / 1_000_000).toFixed(1)) + 'M';
+  if (n < 99_950_000) return trimZero((n / 1_000_000).toFixed(1)) + 'M';
   if (n < 999_500_000) return Math.round(n / 1_000_000) + 'M';
   return trimZero((n / 1_000_000_000).toFixed(1)) + 'B';
 }
