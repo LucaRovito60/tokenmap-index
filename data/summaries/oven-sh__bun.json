@@ -5,7 +5,7 @@
   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
   "stars": 97352,
   "commit": "611a1b804d1eee5488426ec507623213f8ebb2a3",
-  "scannedAt": "2026-12-18T09:54:35.587Z",
+  "scannedAt": "2026-12-18T10:23:31.302Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

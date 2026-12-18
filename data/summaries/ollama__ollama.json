@@ -3,9 +3,9 @@
   "repo": "ollama/ollama",
   "category": "ai",
   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-  "stars": 190574,
+  "stars": 190578,
   "commit": "f15458bf676886a48e2d8792f8cf6735fae19794",
-  "scannedAt": "2026-12-18T09:54:33.081Z",
+  "scannedAt": "2026-12-18T10:23:24.296Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

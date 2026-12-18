@@ -3,9 +3,9 @@
   "repo": "withastro/astro",
   "category": "framework",
   "description": "The web framework for content-driven websites.",
-  "stars": 64674,
+  "stars": 64676,
   "commit": "a2fe33ea970a36739d191a2d16859bb914dbb0ab",
-  "scannedAt": "2026-12-18T09:52:57.163Z",
+  "scannedAt": "2026-12-18T10:21:49.246Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

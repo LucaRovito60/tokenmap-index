@@ -4,38 +4,38 @@
   "category": "app",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
   "stars": 214529,
-  "commit": "0408b8dce8bab9ac0a138330af8cc071dce32bd8",
-  "scannedAt": "2026-12-18T09:54:29.120Z",
+  "commit": "ba6a3e1ba1a70a1bc6c030b8c48078f58fb2e075",
+  "scannedAt": "2026-12-18T10:23:37.335Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 71174933,
-    "bytes": 257193356,
-    "files": 39535,
+    "tokens": 71196652,
+    "bytes": 257278749,
+    "files": 39541,
     "skippedFiles": 156
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 556.0542
+      "share": 556.2238
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 355.8747
+      "share": 355.9833
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 71.1749
+      "share": 71.1967
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 66418314,
-      "files": 38276,
+      "tokens": 66440033,
+      "files": 38282,
       "share": 0.9332
     },
     {
@@ -128,7 +128,7 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 230,
-      "tokens": 14137544,
+      "tokens": 14138010,
       "share": 0.1986
     },
     "noise": {
@@ -209,9 +209,9 @@
     },
     {
       "path": "packages/frontend/@n8n/i18n/src/locales/en.json",
-      "tokens": 270740,
+      "tokens": 270869,
       "share": 0.0038,
-      "bytes": 1201426
+      "bytes": 1202064
     },
     {
       "path": "packages/frontend/editor-ui/public/static/webhook-icon.svg",

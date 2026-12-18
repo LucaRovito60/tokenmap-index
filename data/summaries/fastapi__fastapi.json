@@ -3,9 +3,9 @@
   "repo": "fastapi/fastapi",
   "category": "framework",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-  "stars": 105520,
+  "stars": 105521,
   "commit": "be154114d8e42cb8700f6da5e674581ee45acca0",
-  "scannedAt": "2026-12-18T09:53:29.000Z",
+  "scannedAt": "2026-12-18T10:22:43.912Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

@@ -3,39 +3,39 @@
   "repo": "supabase/supabase",
   "category": "app",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 116134,
-  "commit": "b505655a5659ed194130c577a7d1a9fb6cb72d9b",
-  "scannedAt": "2026-12-18T09:57:17.930Z",
+  "stars": 116135,
+  "commit": "d531bddca9bf94020f361c7e5df5428baa159087",
+  "scannedAt": "2026-12-18T10:23:57.877Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 40483886,
-    "bytes": 122525611,
-    "files": 14108,
+    "tokens": 40493066,
+    "bytes": 122562512,
+    "files": 14112,
     "skippedFiles": 4591
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 316.2804
+      "share": 316.3521
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 202.4194
+      "share": 202.4653
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 40.4839
+      "share": 40.4931
     }
   ],
   "folders": [
     {
       "name": "apps",
-      "tokens": 35594043,
-      "files": 11176,
+      "tokens": 35603223,
+      "files": 11180,
       "share": 0.8792
     },
     {
@@ -135,18 +135,18 @@
       "thresholdTokens": 20000,
       "count": 179,
       "tokens": 24161600,
-      "share": 0.5968
+      "share": 0.5967
     },
     "noise": {
       "tokens": 18867567,
       "files": 1291,
-      "share": 0.4661,
+      "share": 0.4659,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 15617873,
           "files": 1258,
-          "share": 0.3858
+          "share": 0.3857
         },
         {
           "kind": "minified",
@@ -158,7 +158,7 @@
           "kind": "lockfile",
           "tokens": 775313,
           "files": 12,
-          "share": 0.0192
+          "share": 0.0191
         },
         {
           "kind": "snapshot",
@@ -192,7 +192,7 @@
     {
       "path": "apps/www/public/images/launchweek/seven/day0/ai-images/ai-image-03.svg",
       "tokens": 1050576,
-      "share": 0.026,
+      "share": 0.0259,
       "bytes": 1542917,
       "noise": "svg"
     },

@@ -3,27 +3,27 @@
   "repo": "microsoft/vscode",
   "category": "app",
   "description": "Visual Studio Code",
-  "stars": 194519,
-  "commit": "d5c0d29ddcf885c8d50f0d82f65affc041da088e",
-  "scannedAt": "2026-12-18T09:55:25.026Z",
+  "stars": 194520,
+  "commit": "b05673b16512cf47b88fa90e78d87aa645ad1de3",
+  "scannedAt": "2026-12-18T10:24:17.057Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 81681773,
-    "bytes": 317637407,
-    "files": 21391,
-    "skippedFiles": 340
+    "tokens": 81681803,
+    "bytes": 317637716,
+    "files": 21389,
+    "skippedFiles": 342
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 638.1389
+      "share": 638.1391
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 408.4089
+      "share": 408.409
     },
     {
       "label": "1M",
@@ -34,14 +34,14 @@
   "folders": [
     {
       "name": "src",
-      "tokens": 56187242,
+      "tokens": 56187390,
       "files": 14004,
       "share": 0.6879
     },
     {
       "name": "extensions",
-      "tokens": 21476442,
-      "files": 5895,
+      "tokens": 21476324,
+      "files": 5893,
       "share": 0.2629
     },
     {
@@ -134,7 +134,7 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 565,
-      "tokens": 32590535,
+      "tokens": 32590683,
       "share": 0.399
     },
     "noise": {
@@ -246,9 +246,9 @@
     },
     {
       "path": "src/vs/sessions/contrib/sessions/test/browser/sessionsList.test.ts",
-      "tokens": 262230,
+      "tokens": 262320,
       "share": 0.0032,
-      "bytes": 1101939
+      "bytes": 1102282
     },
     {
       "path": "extensions/latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",

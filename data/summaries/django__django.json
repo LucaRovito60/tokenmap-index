@@ -3,9 +3,9 @@
   "repo": "django/django",
   "category": "framework",
   "description": "The Web framework for perfectionists with deadlines.",
-  "stars": 90195,
+  "stars": 90196,
   "commit": "75c356457b9c742933124e6dc2eb7422135c5c30",
-  "scannedAt": "2026-12-18T09:53:38.593Z",
+  "scannedAt": "2026-12-18T10:22:52.597Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

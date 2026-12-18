@@ -3,9 +3,9 @@
   "repo": "sveltejs/svelte",
   "category": "framework",
   "description": "web development for the rest of us",
-  "stars": 90226,
+  "stars": 90227,
   "commit": "9fb5f5cdd172c4d09b66ec42612de39803faea01",
-  "scannedAt": "2026-12-18T09:52:51.633Z",
+  "scannedAt": "2026-12-18T10:21:45.530Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
