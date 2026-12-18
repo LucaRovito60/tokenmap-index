@@ -177,8 +177,8 @@ const description = `${s.repo} weighs about ${formatTokens(s.totals.tokens)} tok
   </section>
 
   <p class="mt-10 text-xs text-faint">
-    Scanned {formatDate(s.scannedAt)} at commit
-    <a class="link num" href={`${gh}/commit/${s.commit}`}>{s.commit.slice(0, 7)}</a>
+    Scanned {formatDate(s.scannedAt)} at commit{' '}
+    <a class="link num" href={`${gh}/commit/${s.commit}`}>{s.commit.slice(0, 7)}</a>{' '}
     with repo-tokenmap {s.toolVersion}, tokenizer {s.tokenizer}. All figures are estimates.
   </p>
 </Base>
