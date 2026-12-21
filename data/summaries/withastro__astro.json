@@ -3,58 +3,58 @@
   "repo": "withastro/astro",
   "category": "framework",
   "description": "The web framework for content-driven websites.",
-  "stars": 64676,
-  "commit": "a2fe33ea970a36739d191a2d16859bb914dbb0ab",
-  "scannedAt": "2026-12-18T10:26:31.137Z",
+  "stars": 64776,
+  "commit": "a41bed2d5dc202a17f3b8766083438bf0ee01e44",
+  "scannedAt": "2026-12-21T12:58:57.921Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 4793701,
-    "bytes": 16577290,
-    "files": 7466,
-    "skippedFiles": 223
+    "tokens": 4810147,
+    "bytes": 16641893,
+    "files": 7504,
+    "skippedFiles": 232
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 37.4508
+      "share": 37.5793
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 23.9685
+      "share": 24.0507
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 4.7937
+      "share": 4.8101
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 4044719,
-      "files": 6825,
-      "share": 0.8438
+      "tokens": 4060471,
+      "files": 6850,
+      "share": 0.8441
     },
     {
       "name": "(root files)",
-      "tokens": 413972,
+      "tokens": 414080,
       "files": 23,
-      "share": 0.0864
+      "share": 0.0861
     },
     {
       "name": ".github",
       "tokens": 116002,
       "files": 55,
-      "share": 0.0242
+      "share": 0.0241
     },
     {
       "name": "examples",
       "tokens": 99973,
       "files": 378,
-      "share": 0.0209
+      "share": 0.0208
     },
     {
       "name": ".agents",
@@ -88,9 +88,9 @@
     },
     {
       "name": ".changeset",
-      "tokens": 2105,
-      "files": 25,
-      "share": 0.0004
+      "tokens": 2691,
+      "files": 38,
+      "share": 0.0006
     },
     {
       "name": "configs",
@@ -122,24 +122,24 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 22,
-      "tokens": 1478806,
-      "share": 0.3085
+      "tokens": 1479416,
+      "share": 0.3076
     },
     "noise": {
-      "tokens": 563277,
-      "files": 103,
-      "share": 0.1175,
+      "tokens": 563817,
+      "files": 104,
+      "share": 0.1172,
       "kinds": [
         {
           "kind": "lockfile",
-          "tokens": 389710,
+          "tokens": 389807,
           "files": 1,
-          "share": 0.0813
+          "share": 0.081
         },
         {
           "kind": "svg",
-          "tokens": 140626,
-          "files": 76,
+          "tokens": 141069,
+          "files": 77,
           "share": 0.0293
         },
         {
@@ -152,7 +152,7 @@
           "kind": "minified",
           "tokens": 6004,
           "files": 1,
-          "share": 0.0013
+          "share": 0.0012
         }
       ]
     }
@@ -160,33 +160,33 @@
   "files": [
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 389710,
-      "share": 0.0813,
-      "bytes": 925486,
+      "tokens": 389807,
+      "share": 0.081,
+      "bytes": 925916,
       "noise": "lockfile"
     },
     {
       "path": "packages/astro/CHANGELOG-v5.md",
       "tokens": 122197,
-      "share": 0.0255,
+      "share": 0.0254,
       "bytes": 429714
     },
     {
       "path": "packages/astro/CHANGELOG-v4.md",
       "tokens": 104007,
-      "share": 0.0217,
+      "share": 0.0216,
       "bytes": 330623
     },
     {
       "path": "packages/astro/CHANGELOG-v6.md",
       "tokens": 92592,
-      "share": 0.0193,
+      "share": 0.0192,
       "bytes": 314201
     },
     {
       "path": "packages/integrations/cloudflare/CHANGELOG.md",
       "tokens": 86083,
-      "share": 0.018,
+      "share": 0.0179,
       "bytes": 265159
     },
     {
@@ -198,7 +198,7 @@
     {
       "path": "packages/astro/CHANGELOG-v2.md",
       "tokens": 61165,
-      "share": 0.0128,
+      "share": 0.0127,
       "bytes": 188172
     },
     {
@@ -210,7 +210,7 @@
     {
       "path": "packages/integrations/netlify/CHANGELOG.md",
       "tokens": 50663,
-      "share": 0.0106,
+      "share": 0.0105,
       "bytes": 148623
     },
     {
@@ -234,13 +234,13 @@
     {
       "path": "packages/markdown/remark/CHANGELOG.md",
       "tokens": 42993,
-      "share": 0.009,
+      "share": 0.0089,
       "bytes": 124476
     },
     {
       "path": "packages/astro/src/types/public/config.ts",
       "tokens": 36205,
-      "share": 0.0076,
+      "share": 0.0075,
       "bytes": 137445
     },
     {
@@ -280,16 +280,16 @@
       "bytes": 107823
     },
     {
+      "path": "packages/astro/e2e/view-transitions.test.ts",
+      "tokens": 22032,
+      "share": 0.0046,
+      "bytes": 83151
+    },
+    {
       "path": "packages/integrations/react/CHANGELOG.md",
       "tokens": 21914,
       "share": 0.0046,
       "bytes": 68214
-    },
-    {
-      "path": "packages/astro/e2e/view-transitions.test.ts",
-      "tokens": 21519,
-      "share": 0.0045,
-      "bytes": 81048
     },
     {
       "path": "packages/create-astro/CHANGELOG.md",

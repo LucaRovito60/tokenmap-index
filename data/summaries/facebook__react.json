@@ -3,52 +3,52 @@
   "repo": "facebook/react",
   "category": "framework",
   "description": "The library for web and native user interfaces.",
-  "stars": 251499,
-  "commit": "e1dc39a000fdca480a56ed38ea9fbb25c1729037",
-  "scannedAt": "2026-12-18T10:26:23.829Z",
+  "stars": 251535,
+  "commit": "b8346a23d1f3d2d9343c87efcae3bd9421cd3047",
+  "scannedAt": "2026-12-21T12:58:50.624Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 10621438,
-    "bytes": 38038023,
-    "files": 7303,
+    "tokens": 10630245,
+    "bytes": 38078387,
+    "files": 7305,
     "skippedFiles": 47
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 82.98
+      "share": 83.0488
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 53.1072
+      "share": 53.1512
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 10.6214
+      "share": 10.6302
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 4289961,
-      "files": 2130,
-      "share": 0.4039
+      "tokens": 4298451,
+      "files": 2132,
+      "share": 0.4044
     },
     {
       "name": "fixtures",
       "tokens": 2795092,
       "files": 559,
-      "share": 0.2632
+      "share": 0.2629
     },
     {
       "name": "compiler",
       "tokens": 2631030,
       "files": 4338,
-      "share": 0.2477
+      "share": 0.2475
     },
     {
       "name": "(root files)",
@@ -58,7 +58,7 @@
     },
     {
       "name": "scripts",
-      "tokens": 340340,
+      "tokens": 340657,
       "files": 196,
       "share": 0.032
     },
@@ -78,7 +78,7 @@
       "name": ".claude",
       "tokens": 2656,
       "files": 9,
-      "share": 0.0003
+      "share": 0.0002
     },
     {
       "name": ".codesandbox",
@@ -92,19 +92,19 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 74,
-      "tokens": 4763360,
-      "share": 0.4485
+      "tokens": 4766127,
+      "share": 0.4484
     },
     "noise": {
       "tokens": 3106537,
       "files": 155,
-      "share": 0.2925,
+      "share": 0.2922,
       "kinds": [
         {
           "kind": "lockfile",
           "tokens": 3032826,
           "files": 49,
-          "share": 0.2855
+          "share": 0.2853
         },
         {
           "kind": "generated",
@@ -137,14 +137,14 @@
     {
       "path": "yarn.lock",
       "tokens": 331010,
-      "share": 0.0312,
+      "share": 0.0311,
       "bytes": 714181,
       "noise": "lockfile"
     },
     {
       "path": "fixtures/attribute-behavior/AttributeTableSnapshot.md",
       "tokens": 231034,
-      "share": 0.0218,
+      "share": 0.0217,
       "bytes": 713923
     },
     {
@@ -192,7 +192,7 @@
     {
       "path": "fixtures/ssr/yarn.lock",
       "tokens": 128074,
-      "share": 0.0121,
+      "share": 0.012,
       "bytes": 281614,
       "noise": "lockfile"
     },

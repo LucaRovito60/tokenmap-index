@@ -3,80 +3,80 @@
   "repo": "vercel/next.js",
   "category": "framework",
   "description": "The React Framework",
-  "stars": 144084,
-  "commit": "c81ba9aa275914f26ad8b871647410ace8f0d67e",
-  "scannedAt": "2026-12-18T10:26:41.844Z",
+  "stars": 144095,
+  "commit": "bd02ac6828eae4869bfb14425901515afc2173e9",
+  "scannedAt": "2026-12-21T12:59:12.136Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 34838093,
-    "bytes": 136011310,
-    "files": 36312,
-    "skippedFiles": 726
+    "tokens": 34904003,
+    "bytes": 136270499,
+    "files": 36533,
+    "skippedFiles": 727
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 272.1726
+      "share": 272.6875
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 174.1905
+      "share": 174.52
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 34.8381
+      "share": 34.904
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 14738739,
-      "files": 4111,
-      "share": 0.4231
+      "tokens": 14753876,
+      "files": 4116,
+      "share": 0.4227
     },
     {
       "name": "turbopack",
-      "tokens": 6635293,
-      "files": 5522,
-      "share": 0.1905
+      "tokens": 6672068,
+      "files": 5709,
+      "share": 0.1912
     },
     {
       "name": "test",
-      "tokens": 6189601,
-      "files": 19824,
-      "share": 0.1777
+      "tokens": 6195206,
+      "files": 19845,
+      "share": 0.1775
     },
     {
       "name": ".github",
-      "tokens": 1821009,
+      "tokens": 1817831,
       "files": 108,
-      "share": 0.0523
+      "share": 0.0521
     },
     {
       "name": "examples",
-      "tokens": 1521506,
-      "files": 3412,
-      "share": 0.0437
+      "tokens": 1521542,
+      "files": 3413,
+      "share": 0.0436
     },
     {
       "name": "docs",
-      "tokens": 848591,
+      "tokens": 849420,
       "files": 492,
-      "share": 0.0244
+      "share": 0.0243
     },
     {
       "name": "(root files)",
-      "tokens": 830624,
+      "tokens": 834682,
       "files": 39,
-      "share": 0.0238
+      "share": 0.0239
     },
     {
       "name": "crates",
-      "tokens": 767148,
+      "tokens": 767582,
       "files": 1248,
       "share": 0.022
     },
@@ -84,17 +84,17 @@
       "name": "patches",
       "tokens": 472698,
       "files": 14,
-      "share": 0.0136
+      "share": 0.0135
     },
     {
       "name": "scripts",
-      "tokens": 160747,
-      "files": 103,
-      "share": 0.0046
+      "tokens": 166987,
+      "files": 109,
+      "share": 0.0048
     },
     {
       "name": "errors",
-      "tokens": 149331,
+      "tokens": 149282,
       "files": 269,
       "share": 0.0043
     },
@@ -108,7 +108,7 @@
       "name": "evals",
       "tokens": 130660,
       "files": 550,
-      "share": 0.0038
+      "share": 0.0037
     },
     {
       "name": "rspack",
@@ -124,13 +124,13 @@
     },
     {
       "name": "apps",
-      "tokens": 74567,
-      "files": 57,
+      "tokens": 74631,
+      "files": 58,
       "share": 0.0021
     },
     {
       "name": "skills",
-      "tokens": 41944,
+      "tokens": 41903,
       "files": 19,
       "share": 0.0012
     },
@@ -157,38 +157,38 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 211,
-      "tokens": 19890967,
-      "share": 0.571
+      "count": 212,
+      "tokens": 19918624,
+      "share": 0.5707
     },
     "noise": {
-      "tokens": 7534837,
-      "files": 458,
-      "share": 0.2163,
+      "tokens": 7537205,
+      "files": 468,
+      "share": 0.2159,
       "kinds": [
         {
           "kind": "minified",
           "tokens": 5321457,
           "files": 118,
-          "share": 0.1527
+          "share": 0.1525
         },
         {
           "kind": "lockfile",
           "tokens": 1404724,
           "files": 15,
-          "share": 0.0403
+          "share": 0.0402
         },
         {
           "kind": "svg",
           "tokens": 528479,
           "files": 213,
-          "share": 0.0152
+          "share": 0.0151
         },
         {
           "kind": "generated",
-          "tokens": 271662,
-          "files": 98,
-          "share": 0.0078
+          "tokens": 274030,
+          "files": 108,
+          "share": 0.0079
         },
         {
           "kind": "snapshot",
@@ -203,14 +203,14 @@
     {
       "path": "packages/next/src/compiled/webpack/bundle5.js",
       "tokens": 775549,
-      "share": 0.0223,
+      "share": 0.0222,
       "bytes": 2582597,
       "noise": "minified"
     },
     {
       "path": "pnpm-lock.yaml",
       "tokens": 657785,
-      "share": 0.0189,
+      "share": 0.0188,
       "bytes": 1438421,
       "noise": "lockfile"
     },
@@ -223,7 +223,7 @@
     {
       "path": "turbopack/crates/turbopack-ecmascript/tests/analyzer/graph/react-dom-production/resolved-effects.snapshot",
       "tokens": 507818,
-      "share": 0.0146,
+      "share": 0.0145,
       "bytes": 1557486
     },
     {
@@ -325,7 +325,7 @@
     {
       "path": "packages/font/src/google/index.ts",
       "tokens": 249325,
-      "share": 0.0072,
+      "share": 0.0071,
       "bytes": 871681
     },
     {

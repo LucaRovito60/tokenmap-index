@@ -3,14 +3,14 @@
   "repo": "vuejs/core",
   "category": "framework",
   "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-  "stars": 55241,
-  "commit": "c4718f17f1b168317f326c916419ca26696ffced",
-  "scannedAt": "2026-12-18T10:26:21.814Z",
+  "stars": 55313,
+  "commit": "ea9e52cae8bf2cff3ea2c0163df772100d487ecd",
+  "scannedAt": "2026-12-21T12:58:46.787Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 1727534,
-    "bytes": 6423355,
+    "tokens": 1727673,
+    "bytes": 6423942,
     "files": 703,
     "skippedFiles": 2
   },
@@ -18,25 +18,25 @@
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 13.4964
+      "share": 13.4974
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 8.6377
+      "share": 8.6384
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 1.7275
+      "share": 1.7277
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 1301851,
+      "tokens": 1301887,
       "files": 571,
-      "share": 0.7536
+      "share": 0.7535
     },
     {
       "name": "changelogs",
@@ -52,15 +52,15 @@
     },
     {
       "name": "packages-private",
-      "tokens": 54893,
+      "tokens": 54950,
       "files": 72,
       "share": 0.0318
     },
     {
       "name": ".github",
-      "tokens": 28414,
+      "tokens": 28460,
       "files": 18,
-      "share": 0.0164
+      "share": 0.0165
     },
     {
       "name": "scripts",
@@ -87,7 +87,7 @@
       "thresholdTokens": 20000,
       "count": 12,
       "tokens": 498170,
-      "share": 0.2884
+      "share": 0.2883
     },
     "noise": {
       "tokens": 179739,
@@ -246,9 +246,9 @@
     },
     {
       "path": "packages/runtime-dom/src/jsx.ts",
-      "tokens": 11999,
-      "share": 0.0069,
-      "bytes": 47894
+      "tokens": 12035,
+      "share": 0.007,
+      "bytes": 48053
     },
     {
       "path": "packages/vue/__tests__/e2e/TransitionGroup.spec.ts",

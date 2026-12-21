@@ -3,9 +3,9 @@
   "repo": "denoland/deno",
   "category": "runtime",
   "description": "A modern runtime for JavaScript and TypeScript.",
-  "stars": 109147,
+  "stars": 109146,
   "commit": "e619bfc68843e4f0b4333622a979e2e9d47ae4b8",
-  "scannedAt": "2026-12-18T10:26:54.599Z",
+  "scannedAt": "2026-12-21T12:59:25.698Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

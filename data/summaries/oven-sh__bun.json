@@ -3,64 +3,64 @@
   "repo": "oven-sh/bun",
   "category": "runtime",
   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-  "stars": 97352,
-  "commit": "611a1b804d1eee5488426ec507623213f8ebb2a3",
-  "scannedAt": "2026-12-18T10:27:50.157Z",
+  "stars": 97510,
+  "commit": "00feebc7061abdae77a031a121d8e2faaf31297a",
+  "scannedAt": "2026-12-21T13:00:40.031Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 104663526,
-    "bytes": 369684843,
-    "files": 104417,
+    "tokens": 104904695,
+    "bytes": 370633134,
+    "files": 104459,
     "skippedFiles": 757
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 817.6838
+      "share": 819.5679
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 523.3176
+      "share": 524.5235
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 104.6635
+      "share": 104.9047
     }
   ],
   "folders": [
     {
       "name": "test",
-      "tokens": 68147225,
-      "files": 93568,
+      "tokens": 68305214,
+      "files": 93605,
       "share": 0.6511
     },
     {
       "name": "src",
-      "tokens": 29404262,
-      "files": 7315,
-      "share": 0.2809
+      "tokens": 29484514,
+      "files": 7320,
+      "share": 0.2811
     },
     {
       "name": "packages",
-      "tokens": 2061502,
+      "tokens": 2062084,
       "files": 322,
       "share": 0.0197
     },
     {
       "name": "scripts",
-      "tokens": 1499016,
+      "tokens": 1499254,
       "files": 364,
       "share": 0.0143
     },
     {
       "name": "docs",
-      "tokens": 1428899,
+      "tokens": 1431012,
       "files": 1431,
-      "share": 0.0137
+      "share": 0.0136
     },
     {
       "name": "bench",
@@ -72,11 +72,11 @@
       "name": "tools",
       "tokens": 833334,
       "files": 359,
-      "share": 0.008
+      "share": 0.0079
     },
     {
       "name": "(root files)",
-      "tokens": 88472,
+      "tokens": 88467,
       "files": 42,
       "share": 0.0008
     },
@@ -145,30 +145,30 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 667,
-      "tokens": 37632560,
-      "share": 0.3596
+      "count": 671,
+      "tokens": 37794839,
+      "share": 0.3603
     },
     "noise": {
-      "tokens": 7325474,
+      "tokens": 7326362,
       "files": 2404,
-      "share": 0.07,
+      "share": 0.0698,
       "kinds": [
         {
           "kind": "lockfile",
-          "tokens": 2832576,
+          "tokens": 2832571,
           "files": 183,
-          "share": 0.0271
+          "share": 0.027
         },
         {
           "kind": "snapshot",
           "tokens": 1997883,
           "files": 909,
-          "share": 0.0191
+          "share": 0.019
         },
         {
           "kind": "generated",
-          "tokens": 1297625,
+          "tokens": 1298518,
           "files": 1234,
           "share": 0.0124
         },
@@ -176,7 +176,7 @@
           "kind": "minified",
           "tokens": 1126057,
           "files": 41,
-          "share": 0.0108
+          "share": 0.0107
         },
         {
           "kind": "svg",
@@ -197,7 +197,7 @@
     {
       "path": "test/js/node/test/fixtures/snapshot/typescript.js",
       "tokens": 948038,
-      "share": 0.0091,
+      "share": 0.009,
       "bytes": 2322771
     },
     {
@@ -221,9 +221,9 @@
     },
     {
       "path": "test/expected-durations.json",
-      "tokens": 464802,
+      "tokens": 465116,
       "share": 0.0044,
-      "bytes": 1292487
+      "bytes": 1293376
     },
     {
       "path": "test/integration/next-pages/test/__snapshots__/next-build.test.ts.snap",
@@ -246,14 +246,14 @@
     },
     {
       "path": "test/cli/lint/lint.test.ts",
-      "tokens": 337320,
+      "tokens": 340275,
       "share": 0.0032,
-      "bytes": 1218808
+      "bytes": 1230009
     },
     {
       "path": "test/js/bun/xml/xml-test-suite.test.ts",
       "tokens": 319353,
-      "share": 0.0031,
+      "share": 0.003,
       "bytes": 1001969
     },
     {
@@ -323,9 +323,9 @@
     },
     {
       "path": "test/cli/lint/oracle/plugins/oxlint/projects.ts",
-      "tokens": 194069,
+      "tokens": 195376,
       "share": 0.0019,
-      "bytes": 624640
+      "bytes": 629614
     },
     {
       "path": "test/cli/install/bun-install.test.ts",

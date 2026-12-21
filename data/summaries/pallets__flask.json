@@ -3,9 +3,9 @@
   "repo": "pallets/flask",
   "category": "framework",
   "description": "The Python micro framework for building web applications.",
-  "stars": 73623,
+  "stars": 73685,
   "commit": "49943b5a94413a530761350f04e896f76e8d620e",
-  "scannedAt": "2026-12-18T10:27:24.968Z",
+  "scannedAt": "2026-12-21T13:00:01.318Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

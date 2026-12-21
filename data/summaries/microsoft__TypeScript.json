@@ -3,44 +3,44 @@
   "repo": "microsoft/TypeScript",
   "category": "tooling",
   "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-  "stars": 112082,
-  "commit": "936387e23bdb49cda89ab1bd81b8e04b2a7eb077",
-  "scannedAt": "2026-12-18T10:27:02.321Z",
+  "stars": 112120,
+  "commit": "fa381208a351c8293d38ea796aed80374e92b87a",
+  "scannedAt": "2026-12-21T12:59:35.040Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 68923913,
-    "bytes": 230383947,
-    "files": 70159,
+    "tokens": 68924819,
+    "bytes": 230387573,
+    "files": 70160,
     "skippedFiles": 28
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 538.4681
+      "share": 538.4751
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 344.6196
+      "share": 344.6241
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 68.9239
+      "share": 68.9248
     }
   ],
   "folders": [
     {
       "name": "tsc",
-      "tokens": 67435316,
-      "files": 69679,
+      "tokens": 67436012,
+      "files": 69680,
       "share": 0.9784
     },
     {
       "name": "packages",
-      "tokens": 1009254,
+      "tokens": 1009464,
       "files": 299,
       "share": 0.0146
     },
@@ -86,17 +86,17 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 300,
-      "tokens": 28162774,
+      "tokens": 28163005,
       "share": 0.4086
     },
     "noise": {
-      "tokens": 3457306,
+      "tokens": 3457409,
       "files": 314,
       "share": 0.0502,
       "kinds": [
         {
           "kind": "generated",
-          "tokens": 3255296,
+          "tokens": 3255399,
           "files": 307,
           "share": 0.0472
         },

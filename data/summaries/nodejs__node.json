@@ -3,86 +3,86 @@
   "repo": "nodejs/node",
   "category": "runtime",
   "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-  "stars": 122580,
-  "commit": "fae5170e23a8fdf9b9aea98fb002dc06cd1fe7be",
-  "scannedAt": "2026-12-18T10:27:36.871Z",
+  "stars": 122655,
+  "commit": "86c68e6449cefc7038cb7a33f9cab3d87de0dcd9",
+  "scannedAt": "2026-12-21T13:00:24.417Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 224782734,
-    "bytes": 657176393,
-    "files": 56613,
-    "skippedFiles": 886
+    "tokens": 225951277,
+    "bytes": 661360467,
+    "files": 57225,
+    "skippedFiles": 892
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 1756.1151
+      "share": 1765.2444
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 1123.9137
+      "share": 1129.7564
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 224.7827
+      "share": 225.9513
     }
   ],
   "folders": [
     {
       "name": "deps",
-      "tokens": 193218949,
-      "files": 40851,
-      "share": 0.8596
+      "tokens": 194521489,
+      "files": 41520,
+      "share": 0.8609
     },
     {
       "name": "test",
-      "tokens": 19419818,
-      "files": 13375,
-      "share": 0.0864
+      "tokens": 19432601,
+      "files": 13386,
+      "share": 0.086
     },
     {
       "name": "doc",
-      "tokens": 6220375,
+      "tokens": 6221550,
       "files": 165,
-      "share": 0.0277
+      "share": 0.0275
     },
     {
       "name": "src",
-      "tokens": 1940291,
+      "tokens": 1940384,
       "files": 501,
       "share": 0.0086
     },
     {
       "name": "tools",
-      "tokens": 1791660,
-      "files": 420,
-      "share": 0.008
+      "tokens": 1641212,
+      "files": 350,
+      "share": 0.0073
     },
     {
       "name": "lib",
-      "tokens": 1557721,
+      "tokens": 1559137,
       "files": 445,
       "share": 0.0069
     },
     {
       "name": "benchmark",
-      "tokens": 306002,
-      "files": 694,
+      "tokens": 306915,
+      "files": 696,
       "share": 0.0014
     },
     {
       "name": "(root files)",
-      "tokens": 222903,
+      "tokens": 222911,
       "files": 39,
       "share": 0.001
     },
     {
       "name": ".github",
-      "tokens": 60592,
+      "tokens": 60655,
       "files": 61,
       "share": 0.0003
     },
@@ -115,36 +115,36 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 1543,
-      "tokens": 142507813,
-      "share": 0.634
+      "count": 1549,
+      "tokens": 143151503,
+      "share": 0.6336
     },
     "noise": {
-      "tokens": 19118603,
-      "files": 694,
-      "share": 0.0851,
+      "tokens": 19702263,
+      "files": 707,
+      "share": 0.0872,
       "kinds": [
         {
           "kind": "minified",
           "tokens": 8361042,
           "files": 49,
-          "share": 0.0372
+          "share": 0.037
         },
         {
           "kind": "snapshot",
           "tokens": 6114564,
           "files": 215,
-          "share": 0.0272
+          "share": 0.0271
         },
         {
           "kind": "generated",
-          "tokens": 3954577,
-          "files": 380,
-          "share": 0.0176
+          "tokens": 4537501,
+          "files": 393,
+          "share": 0.0201
         },
         {
           "kind": "lockfile",
-          "tokens": 646898,
+          "tokens": 647634,
           "files": 47,
           "share": 0.0029
         },
@@ -161,7 +161,7 @@
     {
       "path": "test/fixtures/postject-copy/node_modules/postject/dist/api.js",
       "tokens": 2823065,
-      "share": 0.0126,
+      "share": 0.0125,
       "bytes": 4840137,
       "noise": "minified"
     },
@@ -206,13 +206,13 @@
     {
       "path": "deps/openssl/config/archs/VC-WIN64A/asm/crypto/modes/aes-gcm-avx512.asm",
       "tokens": 1743220,
-      "share": 0.0078,
+      "share": 0.0077,
       "bytes": 3267244
     },
     {
       "path": "deps/openssl/config/archs/VC-WIN64A/asm_avx2/crypto/modes/aes-gcm-avx512.asm",
       "tokens": 1743220,
-      "share": 0.0078,
+      "share": 0.0077,
       "bytes": 3267244
     },
     {

@@ -3,58 +3,58 @@
   "repo": "langchain-ai/langchain",
   "category": "ai",
   "description": "The agent engineering platform.",
-  "stars": 150937,
-  "commit": "b2b14f505549c08bef5f5ea5bf08cdf15acbec5b",
-  "scannedAt": "2026-12-18T10:27:45.309Z",
+  "stars": 151023,
+  "commit": "e6a683b7326f4403254f879779ee017f4bbd8790",
+  "scannedAt": "2026-12-21T13:00:33.443Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 9557565,
-    "bytes": 29324826,
-    "files": 3052,
+    "tokens": 11158957,
+    "bytes": 32720577,
+    "files": 3055,
     "skippedFiles": 143
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 74.6685
+      "share": 87.1794
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 47.7878
+      "share": 55.7948
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 9.5576
+      "share": 11.159
     }
   ],
   "folders": [
     {
       "name": "libs",
-      "tokens": 9466854,
-      "files": 2988,
-      "share": 0.9905
+      "tokens": 11066087,
+      "files": 2989,
+      "share": 0.9917
     },
     {
       "name": ".github",
-      "tokens": 78253,
-      "files": 47,
-      "share": 0.0082
+      "tokens": 80412,
+      "files": 49,
+      "share": 0.0072
     },
     {
       "name": "(root files)",
       "tokens": 10288,
       "files": 11,
-      "share": 0.0011
+      "share": 0.0009
     },
     {
       "name": ".devcontainer",
       "tokens": 1450,
       "files": 3,
-      "share": 0.0002
+      "share": 0.0001
     },
     {
       "name": ".vscode",
@@ -74,31 +74,31 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 44,
-      "tokens": 6574688,
-      "share": 0.6879
+      "tokens": 8168426,
+      "share": 0.732
     },
     "noise": {
-      "tokens": 6039883,
+      "tokens": 7635126,
       "files": 60,
-      "share": 0.6319,
+      "share": 0.6842,
       "kinds": [
         {
           "kind": "lockfile",
-          "tokens": 5759203,
+          "tokens": 7351534,
           "files": 22,
-          "share": 0.6026
+          "share": 0.6588
         },
         {
           "kind": "generated",
-          "tokens": 146286,
+          "tokens": 149198,
           "files": 10,
-          "share": 0.0153
+          "share": 0.0134
         },
         {
           "kind": "snapshot",
           "tokens": 130154,
           "files": 26,
-          "share": 0.0136
+          "share": 0.0117
         },
         {
           "kind": "svg",
@@ -112,177 +112,177 @@
   "files": [
     {
       "path": "libs/langchain/uv.lock",
-      "tokens": 635264,
-      "share": 0.0665,
-      "bytes": 1356524,
+      "tokens": 639152,
+      "share": 0.0573,
+      "bytes": 1366949,
       "noise": "lockfile"
     },
     {
       "path": "libs/langchain_v1/uv.lock",
       "tokens": 552711,
-      "share": 0.0578,
+      "share": 0.0495,
       "bytes": 1179734,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/huggingface/uv.lock",
+      "tokens": 508187,
+      "share": 0.0455,
+      "bytes": 1079672,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/chroma/uv.lock",
+      "tokens": 472878,
+      "share": 0.0424,
+      "bytes": 1000047,
       "noise": "lockfile"
     },
     {
       "path": "libs/text-splitters/uv.lock",
       "tokens": 469163,
-      "share": 0.0491,
+      "share": 0.042,
       "bytes": 999241,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/openai/uv.lock",
+      "tokens": 440086,
+      "share": 0.0394,
+      "bytes": 932470,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/xai/uv.lock",
+      "tokens": 373112,
+      "share": 0.0334,
+      "bytes": 789682,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/fireworks/uv.lock",
+      "tokens": 360270,
+      "share": 0.0323,
+      "bytes": 763576,
       "noise": "lockfile"
     },
     {
       "path": "libs/core/uv.lock",
       "tokens": 352682,
-      "share": 0.0369,
+      "share": 0.0316,
       "bytes": 752081,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/openai/uv.lock",
-      "tokens": 333006,
-      "share": 0.0348,
-      "bytes": 707196,
+      "path": "libs/partners/qdrant/uv.lock",
+      "tokens": 306854,
+      "share": 0.0275,
+      "bytes": 650755,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/huggingface/uv.lock",
-      "tokens": 323780,
-      "share": 0.0339,
-      "bytes": 691239,
+      "path": "libs/partners/nomic/uv.lock",
+      "tokens": 283720,
+      "share": 0.0254,
+      "bytes": 603132,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/chroma/uv.lock",
-      "tokens": 264123,
-      "share": 0.0276,
-      "bytes": 562091,
+      "path": "libs/partners/deepseek/uv.lock",
+      "tokens": 271337,
+      "share": 0.0243,
+      "bytes": 576334,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/xai/uv.lock",
-      "tokens": 253902,
-      "share": 0.0266,
-      "bytes": 538576,
+      "path": "libs/partners/perplexity/uv.lock",
+      "tokens": 262205,
+      "share": 0.0235,
+      "bytes": 557023,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/fireworks/uv.lock",
-      "tokens": 244751,
-      "share": 0.0256,
-      "bytes": 520569,
+      "path": "libs/partners/anthropic/uv.lock",
+      "tokens": 259313,
+      "share": 0.0232,
+      "bytes": 552448,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/exa/uv.lock",
+      "tokens": 246871,
+      "share": 0.0221,
+      "bytes": 524678,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/typesafe/uv.lock",
+      "tokens": 238888,
+      "share": 0.0214,
+      "bytes": 508810,
+      "noise": "lockfile"
+    },
+    {
+      "path": "libs/partners/mistralai/uv.lock",
+      "tokens": 237228,
+      "share": 0.0213,
+      "bytes": 504259,
       "noise": "lockfile"
     },
     {
       "path": "libs/model-profiles/uv.lock",
       "tokens": 230717,
-      "share": 0.0241,
+      "share": 0.0207,
       "bytes": 492120,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/typesafe/uv.lock",
-      "tokens": 216129,
-      "share": 0.0226,
-      "bytes": 460577,
+      "path": "libs/partners/groq/uv.lock",
+      "tokens": 229395,
+      "share": 0.0206,
+      "bytes": 487637,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/qdrant/uv.lock",
-      "tokens": 210903,
-      "share": 0.0221,
-      "bytes": 448771,
+      "path": "libs/partners/openrouter/uv.lock",
+      "tokens": 229365,
+      "share": 0.0206,
+      "bytes": 487606,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/nomic/uv.lock",
-      "tokens": 194169,
-      "share": 0.0203,
-      "bytes": 413364,
+      "path": "libs/partners/ollama/uv.lock",
+      "tokens": 197687,
+      "share": 0.0177,
+      "bytes": 420813,
       "noise": "lockfile"
     },
     {
       "path": "libs/standard-tests/uv.lock",
       "tokens": 189713,
-      "share": 0.0198,
+      "share": 0.017,
       "bytes": 403650,
       "noise": "lockfile"
     },
     {
-      "path": "libs/partners/deepseek/uv.lock",
-      "tokens": 184755,
-      "share": 0.0193,
-      "bytes": 393495,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/perplexity/uv.lock",
-      "tokens": 180701,
-      "share": 0.0189,
-      "bytes": 385104,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/anthropic/uv.lock",
-      "tokens": 178002,
-      "share": 0.0186,
-      "bytes": 381044,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/exa/uv.lock",
-      "tokens": 157967,
-      "share": 0.0165,
-      "bytes": 336988,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/openrouter/uv.lock",
-      "tokens": 157125,
-      "share": 0.0164,
-      "bytes": 335211,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/mistralai/uv.lock",
-      "tokens": 152920,
-      "share": 0.016,
-      "bytes": 326425,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/groq/uv.lock",
-      "tokens": 148243,
-      "share": 0.0155,
-      "bytes": 316301,
-      "noise": "lockfile"
-    },
-    {
-      "path": "libs/partners/ollama/uv.lock",
-      "tokens": 128477,
-      "share": 0.0134,
-      "bytes": 274571,
-      "noise": "lockfile"
-    },
-    {
       "path": "libs/partners/openrouter/langchain_openrouter/data/_profiles.py",
-      "tokens": 77395,
-      "share": 0.0081,
-      "bytes": 304838,
+      "tokens": 78592,
+      "share": 0.007,
+      "bytes": 309551,
       "noise": "generated"
     },
     {
       "path": "libs/core/tests/unit_tests/runnables/__snapshots__/test_runnable.ambr",
       "tokens": 74601,
-      "share": 0.0078,
+      "share": 0.0067,
       "bytes": 381262,
       "noise": "snapshot"
     },
     {
       "path": "libs/partners/anthropic/tests/unit_tests/test_chat_models.py",
-      "tokens": 60963,
-      "share": 0.0064,
-      "bytes": 258104
+      "tokens": 60843,
+      "share": 0.0055,
+      "bytes": 257804
     }
   ]
 }

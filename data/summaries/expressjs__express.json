@@ -3,9 +3,9 @@
   "repo": "expressjs/express",
   "category": "framework",
   "description": "Fast, unopinionated, minimalist web framework for node.",
-  "stars": 69763,
+  "stars": 69792,
   "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
-  "scannedAt": "2026-12-18T10:27:07.955Z",
+  "scannedAt": "2026-12-21T12:59:40.723Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

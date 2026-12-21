@@ -3,58 +3,58 @@
   "repo": "microsoft/vscode",
   "category": "app",
   "description": "Visual Studio Code",
-  "stars": 194520,
-  "commit": "1ae90cd3f819fdba47abaf7a371d59d381219af8",
-  "scannedAt": "2026-12-18T10:28:29.540Z",
+  "stars": 194615,
+  "commit": "5752945b2d8eb4caadb1b01aa3dfd02858643701",
+  "scannedAt": "2026-12-21T13:01:20.869Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 81682410,
-    "bytes": 317640238,
-    "files": 21389,
+    "tokens": 81793828,
+    "bytes": 318109364,
+    "files": 21399,
     "skippedFiles": 342
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 638.1438
+      "share": 639.0143
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 408.4121
+      "share": 408.9691
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 81.6824
+      "share": 81.7938
     }
   ],
   "folders": [
     {
       "name": "src",
-      "tokens": 56187997,
-      "files": 14004,
-      "share": 0.6879
+      "tokens": 56290715,
+      "files": 14011,
+      "share": 0.6882
     },
     {
       "name": "extensions",
-      "tokens": 21476324,
-      "files": 5893,
-      "share": 0.2629
+      "tokens": 21480657,
+      "files": 5894,
+      "share": 0.2626
     },
     {
       "name": "build",
-      "tokens": 1283968,
+      "tokens": 1284610,
       "files": 591,
       "share": 0.0157
     },
     {
       "name": ".github",
-      "tokens": 598364,
-      "files": 221,
-      "share": 0.0073
+      "tokens": 604476,
+      "files": 223,
+      "share": 0.0074
     },
     {
       "name": "(root files)",
@@ -64,13 +64,13 @@
     },
     {
       "name": "cli",
-      "tokens": 448782,
+      "tokens": 446626,
       "files": 93,
       "share": 0.0055
     },
     {
       "name": "test",
-      "tokens": 422634,
+      "tokens": 422640,
       "files": 222,
       "share": 0.0052
     },
@@ -100,7 +100,7 @@
     },
     {
       "name": ".vscode",
-      "tokens": 76607,
+      "tokens": 76370,
       "files": 48,
       "share": 0.0009
     },
@@ -133,14 +133,14 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 565,
-      "tokens": 32590713,
-      "share": 0.399
+      "count": 566,
+      "tokens": 32626840,
+      "share": 0.3989
     },
     "noise": {
-      "tokens": 3566611,
+      "tokens": 3564632,
       "files": 977,
-      "share": 0.0437,
+      "share": 0.0436,
       "kinds": [
         {
           "kind": "svg",
@@ -156,15 +156,15 @@
         },
         {
           "kind": "lockfile",
-          "tokens": 537366,
+          "tokens": 535381,
           "files": 9,
-          "share": 0.0066
+          "share": 0.0065
         },
         {
           "kind": "generated",
-          "tokens": 273737,
+          "tokens": 273743,
           "files": 15,
-          "share": 0.0034
+          "share": 0.0033
         },
         {
           "kind": "minified",
@@ -179,13 +179,13 @@
     {
       "path": "extensions/copilot/src/platform/tokenizer/node/o200k_base.tiktoken",
       "tokens": 2209602,
-      "share": 0.0271,
+      "share": 0.027,
       "bytes": 3613922
     },
     {
       "path": "extensions/copilot/src/platform/tokenizer/node/cl100k_base.tiktoken",
       "tokens": 1057980,
-      "share": 0.013,
+      "share": 0.0129,
       "bytes": 1681126
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "path": "src/vs/workbench/contrib/chat/test/browser/agentSessions/agentHostChatContribution.test.ts",
-      "tokens": 389241,
+      "tokens": 389283,
       "share": 0.0048,
-      "bytes": 1592821
+      "bytes": 1592977
     },
     {
       "path": "extensions/vscode-colorize-tests/test/colorize-results/test_scss.json",
@@ -228,7 +228,7 @@
     {
       "path": "src/vs/workbench/api/test/browser/extHostDocumentData.test.perf-data.ts",
       "tokens": 347382,
-      "share": 0.0043,
+      "share": 0.0042,
       "bytes": 1377561
     },
     {
@@ -246,21 +246,21 @@
     },
     {
       "path": "src/vs/sessions/contrib/sessions/test/browser/sessionsList.test.ts",
-      "tokens": 262320,
+      "tokens": 263907,
       "share": 0.0032,
-      "bytes": 1102282
+      "bytes": 1108877
+    },
+    {
+      "path": "src/vs/workbench/contrib/chat/test/browser/widget/chatListRenderer.test.ts",
+      "tokens": 242326,
+      "share": 0.003,
+      "bytes": 1027032
     },
     {
       "path": "extensions/latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",
       "tokens": 241513,
       "share": 0.003,
       "bytes": 684590
-    },
-    {
-      "path": "src/vs/workbench/contrib/chat/test/browser/widget/chatListRenderer.test.ts",
-      "tokens": 240754,
-      "share": 0.0029,
-      "bytes": 1020346
     },
     {
       "path": "extensions/cpp/syntaxes/cpp.tmLanguage.json",

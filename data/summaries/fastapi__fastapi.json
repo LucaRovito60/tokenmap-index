@@ -3,14 +3,14 @@
   "repo": "fastapi/fastapi",
   "category": "framework",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-  "stars": 105521,
-  "commit": "be154114d8e42cb8700f6da5e674581ee45acca0",
-  "scannedAt": "2026-12-18T10:27:14.935Z",
+  "stars": 105608,
+  "commit": "a667b69cae38ac7bfb8cf63c6d1ab4fa06967afe",
+  "scannedAt": "2026-12-21T12:59:49.642Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 8380772,
-    "bytes": 25360465,
+    "tokens": 8381102,
+    "bytes": 25362120,
     "files": 3114,
     "skippedFiles": 191
   },
@@ -18,30 +18,30 @@
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 65.4748
+      "share": 65.4774
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 41.9039
+      "share": 41.9055
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 8.3808
+      "share": 8.3811
     }
   ],
   "folders": [
     {
       "name": "docs",
-      "tokens": 7047400,
+      "tokens": 7047571,
       "files": 1785,
       "share": 0.8409
     },
     {
       "name": "tests",
-      "tokens": 649099,
-      "files": 663,
+      "tokens": 649378,
+      "files": 664,
       "share": 0.0775
     },
     {
@@ -52,7 +52,7 @@
     },
     {
       "name": "fastapi",
-      "tokens": 185858,
+      "tokens": 185894,
       "files": 66,
       "share": 0.0222
     },
@@ -70,8 +70,8 @@
     },
     {
       "name": ".github",
-      "tokens": 16743,
-      "files": 28,
+      "tokens": 16587,
+      "files": 27,
       "share": 0.002
     }
   ],
@@ -80,19 +80,19 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 32,
-      "tokens": 4521414,
+      "tokens": 4521621,
       "share": 0.5395
     },
     "noise": {
-      "tokens": 4331003,
+      "tokens": 4330905,
       "files": 58,
-      "share": 0.5168,
+      "share": 0.5167,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 3958755,
           "files": 56,
-          "share": 0.4724
+          "share": 0.4723
         },
         {
           "kind": "lockfile",
@@ -102,9 +102,9 @@
         },
         {
           "kind": "generated",
-          "tokens": 3019,
+          "tokens": 2921,
           "files": 1,
-          "share": 0.0004
+          "share": 0.0003
         }
       ]
     }
@@ -161,9 +161,9 @@
     },
     {
       "path": "docs/en/docs/release-notes.md",
-      "tokens": 235458,
+      "tokens": 235629,
       "share": 0.0281,
-      "bytes": 749199
+      "bytes": 749735
     },
     {
       "path": "docs/en/docs/img/sponsors/jina.svg",
@@ -237,9 +237,9 @@
     },
     {
       "path": "fastapi/routing.py",
-      "tokens": 53730,
+      "tokens": 53766,
       "share": 0.0064,
-      "bytes": 280343
+      "bytes": 280509
     },
     {
       "path": "docs/en/docs/img/sponsors/doist.svg",

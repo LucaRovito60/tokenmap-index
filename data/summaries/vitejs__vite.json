@@ -3,62 +3,62 @@
   "repo": "vitejs/vite",
   "category": "tooling",
   "description": "Next generation frontend tooling. It's fast!",
-  "stars": 84539,
-  "commit": "e89f649086e1fe3b5a8fa73185bffafdae01ed41",
-  "scannedAt": "2026-12-18T10:26:19.740Z",
+  "stars": 84604,
+  "commit": "52ae00d49dfed4435783c44792503f85e5b84f6a",
+  "scannedAt": "2026-12-21T12:58:44.483Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 2130477,
-    "bytes": 6997256,
-    "files": 2964,
-    "skippedFiles": 95
+    "tokens": 2134970,
+    "bytes": 7011751,
+    "files": 2970,
+    "skippedFiles": 96
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 16.6444
+      "share": 16.6795
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 10.6524
+      "share": 10.6749
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 2.1305
+      "share": 2.135
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 1123794,
-      "files": 906,
-      "share": 0.5275
+      "tokens": 1127946,
+      "files": 911,
+      "share": 0.5283
     },
     {
       "name": "docs",
-      "tokens": 399462,
+      "tokens": 399458,
       "files": 116,
-      "share": 0.1875
+      "share": 0.1871
     },
     {
       "name": "playground",
-      "tokens": 371202,
-      "files": 1891,
-      "share": 0.1742
+      "tokens": 371414,
+      "files": 1892,
+      "share": 0.174
     },
     {
       "name": "(root files)",
-      "tokens": 215331,
+      "tokens": 215459,
       "files": 15,
-      "share": 0.1011
+      "share": 0.1009
     },
     {
       "name": ".github",
-      "tokens": 15501,
+      "tokens": 15506,
       "files": 24,
       "share": 0.0073
     },
@@ -79,30 +79,30 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 9,
-      "tokens": 678437,
-      "share": 0.3184
+      "count": 10,
+      "tokens": 701187,
+      "share": 0.3284
     },
     "noise": {
-      "tokens": 650085,
+      "tokens": 650248,
       "files": 130,
-      "share": 0.3051,
+      "share": 0.3046,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 435401,
           "files": 115,
-          "share": 0.2044
+          "share": 0.2039
         },
         {
           "kind": "lockfile",
-          "tokens": 202620,
+          "tokens": 202729,
           "files": 3,
-          "share": 0.0951
+          "share": 0.095
         },
         {
           "kind": "snapshot",
-          "tokens": 7292,
+          "tokens": 7346,
           "files": 7,
           "share": 0.0034
         },
@@ -118,47 +118,47 @@
   "files": [
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 202604,
-      "share": 0.0951,
-      "bytes": 473092,
+      "tokens": 202713,
+      "share": 0.0949,
+      "bytes": 473951,
       "noise": "lockfile"
     },
     {
       "path": "docs/images/vite-environments.svg",
       "tokens": 165847,
-      "share": 0.0778,
+      "share": 0.0777,
       "bytes": 265939,
       "noise": "svg"
     },
     {
       "path": "packages/vite/CHANGELOG.md",
-      "tokens": 122839,
-      "share": 0.0577,
-      "bytes": 336130
+      "tokens": 124327,
+      "share": 0.0582,
+      "bytes": 340336
     },
     {
       "path": "packages/create-vite/CHANGELOG.md",
-      "tokens": 55252,
-      "share": 0.0259,
-      "bytes": 149350
+      "tokens": 55612,
+      "share": 0.026,
+      "bytes": 150309
     },
     {
       "path": "packages/plugin-legacy/CHANGELOG.md",
-      "tokens": 35930,
-      "share": 0.0169,
-      "bytes": 97674
+      "tokens": 36347,
+      "share": 0.017,
+      "bytes": 98817
     },
     {
       "path": "packages/vite/src/node/plugins/css.ts",
-      "tokens": 28579,
-      "share": 0.0134,
-      "bytes": 123379
+      "tokens": 28745,
+      "share": 0.0135,
+      "bytes": 123901
     },
     {
       "path": "packages/vite/LICENSE.md",
       "tokens": 24019,
       "share": 0.0113,
-      "bytes": 110067
+      "bytes": 110070
     },
     {
       "path": "packages/vite/src/node/config.ts",
@@ -169,15 +169,15 @@
     {
       "path": "playground/assets/nested/donuts-large.svg",
       "tokens": 21412,
-      "share": 0.0101,
+      "share": 0.01,
       "bytes": 82340,
       "noise": "svg"
     },
     {
       "path": "packages/vite/src/node/__tests__/build.spec.ts",
-      "tokens": 18745,
-      "share": 0.0088,
-      "bytes": 78061
+      "tokens": 20210,
+      "share": 0.0095,
+      "bytes": 83553
     },
     {
       "path": "packages/vite/src/node/utils.ts",
@@ -194,14 +194,14 @@
     {
       "path": "packages/vite/src/node/__tests__/utils.spec.ts",
       "tokens": 16746,
-      "share": 0.0079,
+      "share": 0.0078,
       "bytes": 52925
     },
     {
       "path": "packages/vite/src/node/build.ts",
-      "tokens": 15111,
-      "share": 0.0071,
-      "bytes": 62152
+      "tokens": 15588,
+      "share": 0.0073,
+      "bytes": 63782
     },
     {
       "path": "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",

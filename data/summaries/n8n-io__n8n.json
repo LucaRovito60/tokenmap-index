@@ -3,74 +3,74 @@
   "repo": "n8n-io/n8n",
   "category": "app",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 214530,
-  "commit": "ba6a3e1ba1a70a1bc6c030b8c48078f58fb2e075",
-  "scannedAt": "2026-12-18T10:28:03.651Z",
+  "stars": 214835,
+  "commit": "57d52fd3f58e47c1de779f798276f26c9a95f862",
+  "scannedAt": "2026-12-21T13:00:51.567Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 71196652,
-    "bytes": 257278749,
-    "files": 39541,
-    "skippedFiles": 156
+    "tokens": 71708608,
+    "bytes": 259262284,
+    "files": 39779,
+    "skippedFiles": 157
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 556.2238
+      "share": 560.2235
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 355.9833
+      "share": 358.543
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 71.1967
+      "share": 71.7086
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 66440033,
-      "files": 38282,
-      "share": 0.9332
+      "tokens": 66964244,
+      "files": 38502,
+      "share": 0.9338
     },
     {
       "name": "(root files)",
-      "tokens": 1821979,
+      "tokens": 1779632,
       "files": 43,
-      "share": 0.0256
+      "share": 0.0248
     },
     {
       "name": ".github",
-      "tokens": 1434970,
-      "files": 292,
-      "share": 0.0202
+      "tokens": 1439617,
+      "files": 299,
+      "share": 0.0201
     },
     {
       "name": "docs",
-      "tokens": 613115,
+      "tokens": 613842,
       "files": 467,
       "share": 0.0086
     },
     {
       "name": "scripts",
-      "tokens": 471748,
-      "files": 235,
-      "share": 0.0066
+      "tokens": 489116,
+      "files": 243,
+      "share": 0.0068
     },
     {
       "name": ".agents",
-      "tokens": 309720,
-      "files": 126,
+      "tokens": 316373,
+      "files": 129,
       "share": 0.0044
     },
     {
       "name": "docker",
-      "tokens": 43946,
+      "tokens": 44273,
       "files": 20,
       "share": 0.0006
     },
@@ -82,7 +82,7 @@
     },
     {
       "name": "patches",
-      "tokens": 21276,
+      "tokens": 21646,
       "files": 31,
       "share": 0.0003
     },
@@ -127,38 +127,38 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 230,
-      "tokens": 14138010,
-      "share": 0.1986
+      "count": 235,
+      "tokens": 14256718,
+      "share": 0.1988
     },
     "noise": {
-      "tokens": 3076407,
+      "tokens": 3043221,
       "files": 1963,
-      "share": 0.0432,
+      "share": 0.0424,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 1212717,
           "files": 1313,
-          "share": 0.017
+          "share": 0.0169
         },
         {
           "kind": "lockfile",
-          "tokens": 918458,
+          "tokens": 875547,
           "files": 4,
-          "share": 0.0129
+          "share": 0.0122
         },
         {
           "kind": "generated",
-          "tokens": 512456,
+          "tokens": 522177,
           "files": 439,
-          "share": 0.0072
+          "share": 0.0073
         },
         {
           "kind": "snapshot",
-          "tokens": 432776,
+          "tokens": 432780,
           "files": 207,
-          "share": 0.0061
+          "share": 0.006
         }
       ]
     }
@@ -167,26 +167,26 @@
     {
       "path": "packages/@n8n/ai-utilities/src/utils/tokenizer/o200k_base.json",
       "tokens": 1454600,
-      "share": 0.0204,
+      "share": 0.0203,
       "bytes": 2325547
     },
     {
       "path": "CHANGELOG.md",
       "tokens": 964125,
-      "share": 0.0135,
+      "share": 0.0134,
       "bytes": 2522159
     },
     {
       "path": ".github/test-metrics/e2e-impact-map.json",
-      "tokens": 892776,
-      "share": 0.0125,
-      "bytes": 2325921
+      "tokens": 915136,
+      "share": 0.0128,
+      "bytes": 2380703
     },
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 781859,
-      "share": 0.011,
-      "bytes": 1774809,
+      "tokens": 738648,
+      "share": 0.0103,
+      "bytes": 1678012,
       "noise": "lockfile"
     },
     {
@@ -209,14 +209,14 @@
     },
     {
       "path": "packages/frontend/@n8n/i18n/src/locales/en.json",
-      "tokens": 270869,
+      "tokens": 274506,
       "share": 0.0038,
-      "bytes": 1202064
+      "bytes": 1218024
     },
     {
       "path": "packages/frontend/editor-ui/public/static/webhook-icon.svg",
       "tokens": 232849,
-      "share": 0.0033,
+      "share": 0.0032,
       "bytes": 364386,
       "noise": "svg"
     },
@@ -246,9 +246,9 @@
     },
     {
       "path": "packages/cli/src/modules/instance-ai/__tests__/instance-ai.adapter.service.test.ts",
-      "tokens": 106630,
+      "tokens": 107278,
       "share": 0.0015,
-      "bytes": 414085
+      "bytes": 416525
     },
     {
       "path": "packages/frontend/@n8n/design-system/src/components/N8nIconPicker/emojiData.ts",
@@ -258,16 +258,16 @@
       "noise": "generated"
     },
     {
-      "path": "packages/quality/testing/playwright/tests/cli-workflows/credentials.json",
-      "tokens": 103349,
-      "share": 0.0015,
-      "bytes": 170994
+      "path": "packages/frontend/editor-ui/src/app/composables/useCanvasOperations.test.ts",
+      "tokens": 103357,
+      "share": 0.0014,
+      "bytes": 399586
     },
     {
-      "path": "packages/frontend/editor-ui/src/app/composables/useCanvasOperations.test.ts",
-      "tokens": 103323,
-      "share": 0.0015,
-      "bytes": 399378
+      "path": "packages/quality/testing/playwright/tests/cli-workflows/credentials.json",
+      "tokens": 103349,
+      "share": 0.0014,
+      "bytes": 170994
     },
     {
       "path": "packages/nodes-base/nodes/UProc/Json/Tools.ts",
@@ -277,9 +277,9 @@
     },
     {
       "path": "packages/frontend/editor-ui/src/features/agents/__tests__/AgentBuilderView.test.ts",
-      "tokens": 85329,
+      "tokens": 86084,
       "share": 0.0012,
-      "bytes": 331201
+      "bytes": 334138
     },
     {
       "path": "packages/frontend/editor-ui/src/features/agents/components/AgentChannelSlackSetupSnapshots.vue",
@@ -288,16 +288,22 @@
       "bytes": 145282
     },
     {
+      "path": "packages/cli/src/modules/instance-ai/__tests__/instance-ai.service.test.ts",
+      "tokens": 71969,
+      "share": 0.001,
+      "bytes": 280189
+    },
+    {
       "path": "packages/@n8n/agents/src/__tests__/integration/cassettes/memory-episodic/recalls-corrected-current-state-without-treating-stale-values-as-current.json",
       "tokens": 71889,
       "share": 0.001,
       "bytes": 190617
     },
     {
-      "path": "packages/cli/src/modules/instance-ai/__tests__/instance-ai.service.test.ts",
-      "tokens": 71543,
+      "path": "packages/cli/src/modules/promotions.ee/__tests__/promotions-package.integration.test.ts",
+      "tokens": 70988,
       "share": 0.001,
-      "bytes": 278607
+      "bytes": 288711
     },
     {
       "path": "packages/frontend/@n8n/design-system/src/components/N8nAttachments/Attachment/mono-poof-sprite.svg",
@@ -307,16 +313,10 @@
       "noise": "svg"
     },
     {
-      "path": "packages/cli/src/modules/promotions.ee/__tests__/promotions-package.integration.test.ts",
-      "tokens": 70041,
-      "share": 0.001,
-      "bytes": 284811
-    },
-    {
       "path": "packages/cli/src/events/__tests__/telemetry-event-relay.test.ts",
-      "tokens": 68247,
+      "tokens": 68345,
       "share": 0.001,
-      "bytes": 246823
+      "bytes": 247155
     }
   ]
 }

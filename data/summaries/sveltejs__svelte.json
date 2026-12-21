@@ -3,64 +3,64 @@
   "repo": "sveltejs/svelte",
   "category": "framework",
   "description": "web development for the rest of us",
-  "stars": 90227,
-  "commit": "9fb5f5cdd172c4d09b66ec42612de39803faea01",
-  "scannedAt": "2026-12-18T10:26:28.322Z",
+  "stars": 90303,
+  "commit": "584a29234358b678e9672ba4693873c11a43484a",
+  "scannedAt": "2026-12-21T12:58:53.754Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 2453186,
-    "bytes": 8502353,
-    "files": 10698,
+    "tokens": 2485263,
+    "bytes": 8622219,
+    "files": 10795,
     "skippedFiles": 3
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 19.1655
+      "share": 19.4161
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 12.2659
+      "share": 12.4263
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 2.4532
+      "share": 2.4853
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 2211164,
-      "files": 10459,
-      "share": 0.9013
+      "tokens": 2242784,
+      "files": 10589,
+      "share": 0.9024
     },
     {
       "name": "documentation",
-      "tokens": 116616,
+      "tokens": 117896,
       "files": 111,
-      "share": 0.0475
+      "share": 0.0474
     },
     {
       "name": "(root files)",
       "tokens": 80606,
       "files": 18,
-      "share": 0.0329
+      "share": 0.0324
     },
     {
       "name": "benchmarking",
       "tokens": 23389,
       "files": 33,
-      "share": 0.0095
+      "share": 0.0094
     },
     {
       "name": "playgrounds",
       "tokens": 12191,
       "files": 16,
-      "share": 0.005
+      "share": 0.0049
     },
     {
       "name": ".github",
@@ -75,16 +75,16 @@
       "share": 0.0011
     },
     {
-      "name": ".changeset",
-      "tokens": 1161,
-      "files": 41,
-      "share": 0.0005
-    },
-    {
       "name": ".agents",
       "tokens": 550,
       "files": 1,
       "share": 0.0002
+    },
+    {
+      "name": ".changeset",
+      "tokens": 338,
+      "files": 8,
+      "share": 0.0001
     },
     {
       "name": ".vscode",
@@ -104,25 +104,25 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 8,
-      "tokens": 333105,
-      "share": 0.1358
+      "tokens": 336843,
+      "share": 0.1355
     },
     "noise": {
-      "tokens": 138029,
+      "tokens": 140398,
       "files": 22,
-      "share": 0.0563,
+      "share": 0.0565,
       "kinds": [
         {
           "kind": "lockfile",
           "tokens": 71262,
           "files": 1,
-          "share": 0.029
+          "share": 0.0287
         },
         {
           "kind": "generated",
-          "tokens": 66767,
+          "tokens": 69136,
           "files": 21,
-          "share": 0.0272
+          "share": 0.0278
         }
       ]
     }
@@ -130,108 +130,121 @@
   "files": [
     {
       "path": "packages/svelte/CHANGELOG.md",
-      "tokens": 82516,
-      "share": 0.0336,
-      "bytes": 290604
+      "tokens": 85026,
+      "share": 0.0342,
+      "bytes": 300078
     },
     {
       "path": "pnpm-lock.yaml",
       "tokens": 71262,
-      "share": 0.029,
+      "share": 0.0287,
       "bytes": 151366,
       "noise": "lockfile"
     },
     {
       "path": "packages/svelte/CHANGELOG-pre-5.md",
       "tokens": 51509,
-      "share": 0.021,
+      "share": 0.0207,
       "bytes": 182633
     },
     {
       "path": "packages/svelte/types/index.d.ts",
-      "tokens": 36519,
-      "share": 0.0149,
-      "bytes": 140867
+      "tokens": 36683,
+      "share": 0.0148,
+      "bytes": 141499
     },
     {
       "path": "packages/svelte/tests/signals/test.ts",
-      "tokens": 25251,
-      "share": 0.0103,
-      "bytes": 87519
+      "tokens": 26329,
+      "share": 0.0106,
+      "bytes": 91494
     },
     {
       "path": "packages/svelte/elements.d.ts",
       "tokens": 23776,
-      "share": 0.0097,
+      "share": 0.0096,
       "bytes": 94250
     },
     {
       "path": "packages/svelte/src/compiler/phases/1-parse/utils/entities.js",
       "tokens": 22003,
-      "share": 0.009,
+      "share": 0.0089,
       "bytes": 42065
     },
     {
       "path": "packages/svelte/src/internal/client/reactivity/batch.js",
-      "tokens": 20269,
-      "share": 0.0083,
-      "bytes": 76973
+      "tokens": 20255,
+      "share": 0.0082,
+      "bytes": 76975
     },
     {
       "path": "packages/svelte/src/compiler/errors.js",
-      "tokens": 19669,
+      "tokens": 19887,
       "share": 0.008,
-      "bytes": 76979,
+      "bytes": 77817,
       "noise": "generated"
     },
     {
       "path": "packages/svelte/src/compiler/migrate/index.js",
-      "tokens": 18090,
-      "share": 0.0074,
-      "bytes": 67493
+      "tokens": 18113,
+      "share": 0.0073,
+      "bytes": 67608
     },
     {
       "path": "packages/svelte/tests/validator/samples/a11y-role-supports-aria-props/warnings.json",
       "tokens": 17482,
-      "share": 0.0071,
+      "share": 0.007,
       "bytes": 45081
     },
     {
       "path": "packages/svelte/src/internal/client/runtime.js",
-      "tokens": 16785,
-      "share": 0.0068,
-      "bytes": 64806
+      "tokens": 16569,
+      "share": 0.0067,
+      "bytes": 63925
     },
     {
       "path": "packages/svelte/src/compiler/phases/2-analyze/index.js",
-      "tokens": 11635,
+      "tokens": 12763,
+      "share": 0.0051,
+      "bytes": 49867
+    },
+    {
+      "path": "packages/svelte/src/compiler/warnings.js",
+      "tokens": 11623,
       "share": 0.0047,
-      "bytes": 45461
+      "bytes": 44382,
+      "noise": "generated"
     },
     {
       "path": "documentation/docs/07-misc/07-v5-migration-guide.md",
       "tokens": 11271,
-      "share": 0.0046,
+      "share": 0.0045,
       "bytes": 46480
     },
     {
       "path": "packages/svelte/src/compiler/phases/scope.js",
-      "tokens": 11137,
+      "tokens": 11244,
       "share": 0.0045,
-      "bytes": 42165
-    },
-    {
-      "path": "packages/svelte/src/compiler/warnings.js",
-      "tokens": 10693,
-      "share": 0.0044,
-      "bytes": 40821,
-      "noise": "generated"
+      "bytes": 42610
     },
     {
       "path": "packages/svelte/src/compiler/phases/2-analyze/css/css-prune.js",
       "tokens": 9262,
-      "share": 0.0038,
+      "share": 0.0037,
       "bytes": 35732
+    },
+    {
+      "path": "documentation/docs/98-reference/.generated/compile-warnings.md",
+      "tokens": 9027,
+      "share": 0.0036,
+      "bytes": 36522,
+      "noise": "generated"
+    },
+    {
+      "path": "packages/svelte/scripts/generate-browser-support.ts",
+      "tokens": 8181,
+      "share": 0.0033,
+      "bytes": 31750
     },
     {
       "path": "packages/svelte/src/compiler/print/index.js",
@@ -240,29 +253,16 @@
       "bytes": 31643
     },
     {
-      "path": "packages/svelte/scripts/generate-browser-support.ts",
-      "tokens": 8124,
-      "share": 0.0033,
-      "bytes": 31570
-    },
-    {
-      "path": "documentation/docs/98-reference/.generated/compile-warnings.md",
-      "tokens": 8087,
-      "share": 0.0033,
-      "bytes": 32622,
-      "noise": "generated"
+      "path": "packages/svelte/src/compiler/phases/2-analyze/visitors/shared/a11y/index.js",
+      "tokens": 7972,
+      "share": 0.0032,
+      "bytes": 30917
     },
     {
       "path": "packages/svelte/tests/parser-legacy/samples/javascript-comments/output.json",
       "tokens": 7918,
       "share": 0.0032,
       "bytes": 22354
-    },
-    {
-      "path": "packages/svelte/src/compiler/phases/2-analyze/visitors/shared/a11y/index.js",
-      "tokens": 7611,
-      "share": 0.0031,
-      "bytes": 29358
     },
     {
       "path": "packages/svelte/tests/parser-modern/samples/each-block-object-pattern/output.json",

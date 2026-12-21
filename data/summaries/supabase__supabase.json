@@ -3,87 +3,87 @@
   "repo": "supabase/supabase",
   "category": "app",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 116135,
-  "commit": "d531bddca9bf94020f361c7e5df5428baa159087",
-  "scannedAt": "2026-12-18T10:28:23.616Z",
+  "stars": 116261,
+  "commit": "cec393746422f7249ab186153e3cc0edf6f19e0f",
+  "scannedAt": "2026-12-21T13:01:23.511Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 40493066,
-    "bytes": 122562512,
-    "files": 14112,
-    "skippedFiles": 4591
+    "tokens": 40640412,
+    "bytes": 123302808,
+    "files": 14106,
+    "skippedFiles": 4597
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 316.3521
+      "share": 317.5032
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 202.4653
+      "share": 203.2021
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 40.4931
+      "share": 40.6404
     }
   ],
   "folders": [
     {
       "name": "apps",
-      "tokens": 35603223,
-      "files": 11180,
-      "share": 0.8792
+      "tokens": 35786820,
+      "files": 11174,
+      "share": 0.8806
     },
     {
       "name": "packages",
-      "tokens": 1956388,
+      "tokens": 1916402,
       "files": 1064,
-      "share": 0.0483
+      "share": 0.0472
     },
     {
       "name": "examples",
       "tokens": 1463178,
       "files": 1274,
-      "share": 0.0361
+      "share": 0.036
     },
     {
       "name": "(root files)",
-      "tokens": 643867,
+      "tokens": 643403,
       "files": 21,
-      "share": 0.0159
+      "share": 0.0158
     },
     {
       "name": "i18n",
-      "tokens": 208807,
+      "tokens": 208934,
       "files": 50,
-      "share": 0.0052
+      "share": 0.0051
     },
     {
       "name": "docker",
-      "tokens": 188569,
-      "files": 69,
-      "share": 0.0047
+      "tokens": 193636,
+      "files": 71,
+      "share": 0.0048
     },
     {
       "name": "e2e",
-      "tokens": 182433,
-      "files": 128,
+      "tokens": 184402,
+      "files": 129,
       "share": 0.0045
     },
     {
       "name": ".agents",
-      "tokens": 115349,
+      "tokens": 115083,
       "files": 57,
       "share": 0.0028
     },
     {
       "name": ".github",
-      "tokens": 49054,
-      "files": 67,
+      "tokens": 48562,
+      "files": 66,
       "share": 0.0012
     },
     {
@@ -100,9 +100,9 @@
     },
     {
       "name": "scripts",
-      "tokens": 15717,
-      "files": 13,
-      "share": 0.0004
+      "tokens": 13511,
+      "files": 11,
+      "share": 0.0003
     },
     {
       "name": "assets",
@@ -133,30 +133,30 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 179,
-      "tokens": 24161600,
-      "share": 0.5967
+      "count": 178,
+      "tokens": 24253995,
+      "share": 0.5968
     },
     "noise": {
-      "tokens": 18867567,
+      "tokens": 18867235,
       "files": 1291,
-      "share": 0.4659,
+      "share": 0.4642,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 15617873,
           "files": 1258,
-          "share": 0.3857
+          "share": 0.3843
         },
         {
           "kind": "minified",
           "tokens": 1698810,
           "files": 16,
-          "share": 0.042
+          "share": 0.0418
         },
         {
           "kind": "lockfile",
-          "tokens": 775313,
+          "tokens": 774866,
           "files": 12,
           "share": 0.0191
         },
@@ -164,13 +164,13 @@
           "kind": "snapshot",
           "tokens": 769528,
           "files": 3,
-          "share": 0.019
+          "share": 0.0189
         },
         {
           "kind": "generated",
-          "tokens": 6043,
+          "tokens": 6158,
           "files": 2,
-          "share": 0.0001
+          "share": 0.0002
         }
       ]
     }
@@ -179,13 +179,13 @@
     {
       "path": "apps/www/public/images/launchweek/13/ticket/Murecho_Regular.json",
       "tokens": 1728280,
-      "share": 0.0427,
+      "share": 0.0425,
       "bytes": 3328631
     },
     {
       "path": "apps/studio/public/monaco-editor/vs/editor/editor.main.js",
       "tokens": 1092007,
-      "share": 0.027,
+      "share": 0.0269,
       "bytes": 3766654,
       "noise": "minified"
     },
@@ -199,49 +199,49 @@
     {
       "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-light.svg",
       "tokens": 1038032,
-      "share": 0.0256,
+      "share": 0.0255,
       "bytes": 1556871,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-light-mobile.svg",
       "tokens": 1036190,
-      "share": 0.0256,
+      "share": 0.0255,
       "bytes": 1553101,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-dark.svg",
       "tokens": 1025628,
-      "share": 0.0253,
+      "share": 0.0252,
       "bytes": 1540574,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/launchweek/14/releases/d2/day-2-dark-mobile.svg",
       "tokens": 1020607,
-      "share": 0.0252,
+      "share": 0.0251,
       "bytes": 1529822,
       "noise": "svg"
     },
     {
       "path": "examples/ai/face_similarity.ipynb",
       "tokens": 801282,
-      "share": 0.0198,
+      "share": 0.0197,
       "bytes": 1204384
     },
     {
       "path": "apps/docs/scripts/__snapshots__/build-reference-content.v2.json",
       "tokens": 691771,
-      "share": 0.0171,
+      "share": 0.017,
       "bytes": 4680902,
       "noise": "snapshot"
     },
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 623498,
-      "share": 0.0154,
-      "bytes": 1362345,
+      "tokens": 623051,
+      "share": 0.0153,
+      "bytes": 1361983,
       "noise": "lockfile"
     },
     {
@@ -278,28 +278,28 @@
     {
       "path": "apps/www/public/images/product/vector/vector-tools-dark.svg",
       "tokens": 294593,
-      "share": 0.0073,
+      "share": 0.0072,
       "bytes": 453084,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/product/vector/vector-tools-light.svg",
       "tokens": 294582,
-      "share": 0.0073,
+      "share": 0.0072,
       "bytes": 452976,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/product/vector/vector-tools-light-mobile.svg",
       "tokens": 294523,
-      "share": 0.0073,
+      "share": 0.0072,
       "bytes": 452939,
       "noise": "svg"
     },
     {
       "path": "apps/www/public/images/product/vector/vector-tools-dark-mobile.svg",
       "tokens": 294520,
-      "share": 0.0073,
+      "share": 0.0072,
       "bytes": 452950,
       "noise": "svg"
     },
