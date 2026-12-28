@@ -3,32 +3,32 @@
   "repo": "microsoft/TypeScript",
   "category": "tooling",
   "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-  "stars": 112120,
-  "commit": "fa381208a351c8293d38ea796aed80374e92b87a",
-  "scannedAt": "2026-12-21T12:59:35.040Z",
+  "stars": 112247,
+  "commit": "89f33179f4362995cc4a9d523e49493f52127b31",
+  "scannedAt": "2026-12-28T14:18:11.132Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 68924819,
-    "bytes": 230387573,
-    "files": 70160,
+    "tokens": 68925622,
+    "bytes": 230391632,
+    "files": 70161,
     "skippedFiles": 28
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 538.4751
+      "share": 538.4814
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 344.6241
+      "share": 344.6281
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 68.9248
+      "share": 68.9256
     }
   ],
   "folders": [
@@ -40,9 +40,9 @@
     },
     {
       "name": "packages",
-      "tokens": 1009464,
-      "files": 299,
-      "share": 0.0146
+      "tokens": 1010267,
+      "files": 300,
+      "share": 0.0147
     },
     {
       "name": "tools",

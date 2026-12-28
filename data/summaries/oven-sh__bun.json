@@ -3,80 +3,80 @@
   "repo": "oven-sh/bun",
   "category": "runtime",
   "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-  "stars": 97510,
-  "commit": "00feebc7061abdae77a031a121d8e2faaf31297a",
-  "scannedAt": "2026-12-21T13:00:40.031Z",
+  "stars": 97613,
+  "commit": "43ab102b1ac9af5b20e06553111791dacedea711",
+  "scannedAt": "2026-12-28T14:19:35.379Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 104904695,
-    "bytes": 370633134,
-    "files": 104459,
+    "tokens": 104880075,
+    "bytes": 370401215,
+    "files": 104264,
     "skippedFiles": 757
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 819.5679
+      "share": 819.3756
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 524.5235
+      "share": 524.4004
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 104.9047
+      "share": 104.8801
     }
   ],
   "folders": [
     {
       "name": "test",
-      "tokens": 68305214,
-      "files": 93605,
-      "share": 0.6511
+      "tokens": 68368920,
+      "files": 93611,
+      "share": 0.6519
     },
     {
       "name": "src",
-      "tokens": 29484514,
-      "files": 7320,
-      "share": 0.2811
+      "tokens": 29379648,
+      "files": 7119,
+      "share": 0.2801
     },
     {
       "name": "packages",
-      "tokens": 2062084,
+      "tokens": 2062363,
       "files": 322,
       "share": 0.0197
     },
     {
       "name": "scripts",
-      "tokens": 1499254,
-      "files": 364,
-      "share": 0.0143
+      "tokens": 1510738,
+      "files": 366,
+      "share": 0.0144
     },
     {
       "name": "docs",
-      "tokens": 1431012,
+      "tokens": 1431037,
       "files": 1431,
       "share": 0.0136
     },
     {
       "name": "bench",
-      "tokens": 924152,
+      "tokens": 925400,
       "files": 403,
       "share": 0.0088
     },
     {
       "name": "tools",
-      "tokens": 833334,
+      "tokens": 836888,
       "files": 359,
-      "share": 0.0079
+      "share": 0.008
     },
     {
       "name": "(root files)",
-      "tokens": 88467,
+      "tokens": 88515,
       "files": 42,
       "share": 0.0008
     },
@@ -106,7 +106,7 @@
     },
     {
       "name": ".claude",
-      "tokens": 28149,
+      "tokens": 28141,
       "files": 18,
       "share": 0.0003
     },
@@ -118,13 +118,13 @@
     },
     {
       "name": "mordant-baseline",
-      "tokens": 11203,
-      "files": 468,
+      "tokens": 11155,
+      "files": 466,
       "share": 0.0001
     },
     {
       "name": ".vscode",
-      "tokens": 6181,
+      "tokens": 6139,
       "files": 5,
       "share": 0.0001
     },
@@ -146,17 +146,17 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 671,
-      "tokens": 37794839,
-      "share": 0.3603
+      "tokens": 37865160,
+      "share": 0.361
     },
     "noise": {
-      "tokens": 7326362,
-      "files": 2404,
-      "share": 0.0698,
+      "tokens": 7277779,
+      "files": 2346,
+      "share": 0.0694,
       "kinds": [
         {
           "kind": "lockfile",
-          "tokens": 2832571,
+          "tokens": 2832628,
           "files": 183,
           "share": 0.027
         },
@@ -168,9 +168,9 @@
         },
         {
           "kind": "generated",
-          "tokens": 1298518,
-          "files": 1234,
-          "share": 0.0124
+          "tokens": 1249878,
+          "files": 1176,
+          "share": 0.0119
         },
         {
           "kind": "minified",
@@ -201,16 +201,16 @@
       "bytes": 2322771
     },
     {
+      "path": "test/cli/check/check.test.ts",
+      "tokens": 656940,
+      "share": 0.0063,
+      "bytes": 2263736
+    },
+    {
       "path": "packages/bun-usockets/certdata.txt",
       "tokens": 656380,
       "share": 0.0063,
       "bytes": 1356175
-    },
-    {
-      "path": "test/cli/check/check.test.ts",
-      "tokens": 651240,
-      "share": 0.0062,
-      "bytes": 2244881
     },
     {
       "path": "test/cli/install/migration/contoso-test/package-lock.json",
@@ -221,9 +221,9 @@
     },
     {
       "path": "test/expected-durations.json",
-      "tokens": 465116,
+      "tokens": 465143,
       "share": 0.0044,
-      "bytes": 1293376
+      "bytes": 1293443
     },
     {
       "path": "test/integration/next-pages/test/__snapshots__/next-build.test.ts.snap",

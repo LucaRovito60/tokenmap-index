@@ -3,46 +3,46 @@
   "repo": "supabase/supabase",
   "category": "app",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 116261,
-  "commit": "cec393746422f7249ab186153e3cc0edf6f19e0f",
-  "scannedAt": "2026-12-21T13:01:23.511Z",
+  "stars": 116549,
+  "commit": "c5c763d0938b4e370d245255da7cdee2e56ecd0b",
+  "scannedAt": "2026-12-28T14:20:07.558Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 40640412,
-    "bytes": 123302808,
-    "files": 14106,
-    "skippedFiles": 4597
+    "tokens": 40696949,
+    "bytes": 123580694,
+    "files": 14129,
+    "skippedFiles": 4598
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 317.5032
+      "share": 317.9449
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 203.2021
+      "share": 203.4847
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 40.6404
+      "share": 40.6969
     }
   ],
   "folders": [
     {
       "name": "apps",
-      "tokens": 35786820,
-      "files": 11174,
-      "share": 0.8806
+      "tokens": 35849438,
+      "files": 11203,
+      "share": 0.8809
     },
     {
       "name": "packages",
-      "tokens": 1916402,
-      "files": 1064,
-      "share": 0.0472
+      "tokens": 1914950,
+      "files": 1056,
+      "share": 0.0471
     },
     {
       "name": "examples",
@@ -52,9 +52,9 @@
     },
     {
       "name": "(root files)",
-      "tokens": 643403,
-      "files": 21,
-      "share": 0.0158
+      "tokens": 628129,
+      "files": 22,
+      "share": 0.0154
     },
     {
       "name": "i18n",
@@ -64,9 +64,9 @@
     },
     {
       "name": "docker",
-      "tokens": 193636,
+      "tokens": 197965,
       "files": 71,
-      "share": 0.0048
+      "share": 0.0049
     },
     {
       "name": "e2e",
@@ -76,19 +76,19 @@
     },
     {
       "name": ".agents",
-      "tokens": 115083,
+      "tokens": 115412,
       "files": 57,
       "share": 0.0028
     },
     {
       "name": ".github",
-      "tokens": 48562,
+      "tokens": 48851,
       "files": 66,
       "share": 0.0012
     },
     {
       "name": "blocks",
-      "tokens": 34967,
+      "tokens": 34959,
       "files": 117,
       "share": 0.0009
     },
@@ -105,16 +105,16 @@
       "share": 0.0003
     },
     {
+      "name": "patches",
+      "tokens": 6108,
+      "files": 2,
+      "share": 0.0002
+    },
+    {
       "name": "assets",
       "tokens": 5480,
       "files": 5,
       "share": 0.0001
-    },
-    {
-      "name": "patches",
-      "tokens": 402,
-      "files": 1,
-      "share": 0
     },
     {
       "name": ".claude",
@@ -134,31 +134,25 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 178,
-      "tokens": 24253995,
-      "share": 0.5968
+      "tokens": 24245857,
+      "share": 0.5958
     },
     "noise": {
-      "tokens": 18867235,
+      "tokens": 18848613,
       "files": 1291,
-      "share": 0.4642,
+      "share": 0.4631,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 15617873,
           "files": 1258,
-          "share": 0.3843
+          "share": 0.3838
         },
         {
           "kind": "minified",
           "tokens": 1698810,
           "files": 16,
-          "share": 0.0418
-        },
-        {
-          "kind": "lockfile",
-          "tokens": 774866,
-          "files": 12,
-          "share": 0.0191
+          "share": 0.0417
         },
         {
           "kind": "snapshot",
@@ -167,8 +161,14 @@
           "share": 0.0189
         },
         {
+          "kind": "lockfile",
+          "tokens": 756225,
+          "files": 12,
+          "share": 0.0186
+        },
+        {
           "kind": "generated",
-          "tokens": 6158,
+          "tokens": 6177,
           "files": 2,
           "share": 0.0002
         }
@@ -185,14 +185,14 @@
     {
       "path": "apps/studio/public/monaco-editor/vs/editor/editor.main.js",
       "tokens": 1092007,
-      "share": 0.0269,
+      "share": 0.0268,
       "bytes": 3766654,
       "noise": "minified"
     },
     {
       "path": "apps/www/public/images/launchweek/seven/day0/ai-images/ai-image-03.svg",
       "tokens": 1050576,
-      "share": 0.0259,
+      "share": 0.0258,
       "bytes": 1542917,
       "noise": "svg"
     },
@@ -239,9 +239,9 @@
     },
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 623051,
-      "share": 0.0153,
-      "bytes": 1361983,
+      "tokens": 604410,
+      "share": 0.0149,
+      "bytes": 1318506,
       "noise": "lockfile"
     },
     {
@@ -327,7 +327,7 @@
     {
       "path": "apps/www/public/images/launchweek/8/day5/compliant-mobile.svg",
       "tokens": 262437,
-      "share": 0.0065,
+      "share": 0.0064,
       "bytes": 701364,
       "noise": "svg"
     },

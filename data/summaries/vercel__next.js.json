@@ -3,112 +3,112 @@
   "repo": "vercel/next.js",
   "category": "framework",
   "description": "The React Framework",
-  "stars": 144095,
-  "commit": "bd02ac6828eae4869bfb14425901515afc2173e9",
-  "scannedAt": "2026-12-21T12:59:12.136Z",
+  "stars": 144156,
+  "commit": "d3e92c6005d918ad8f0f5e57cc6b29cbe4b086d0",
+  "scannedAt": "2026-12-28T14:17:42.111Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 34904003,
-    "bytes": 136270499,
-    "files": 36533,
+    "tokens": 34371440,
+    "bytes": 134054611,
+    "files": 36928,
     "skippedFiles": 727
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 272.6875
+      "share": 268.5269
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 174.52
+      "share": 171.8572
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 34.904
+      "share": 34.3714
     }
   ],
   "folders": [
     {
       "name": "packages",
-      "tokens": 14753876,
-      "files": 4116,
-      "share": 0.4227
+      "tokens": 14009460,
+      "files": 4106,
+      "share": 0.4076
     },
     {
       "name": "turbopack",
-      "tokens": 6672068,
-      "files": 5709,
-      "share": 0.1912
+      "tokens": 6704726,
+      "files": 5735,
+      "share": 0.1951
     },
     {
       "name": "test",
-      "tokens": 6195206,
-      "files": 19845,
-      "share": 0.1775
+      "tokens": 6290782,
+      "files": 20205,
+      "share": 0.183
     },
     {
       "name": ".github",
-      "tokens": 1817831,
-      "files": 108,
-      "share": 0.0521
+      "tokens": 1819727,
+      "files": 110,
+      "share": 0.0529
     },
     {
       "name": "examples",
       "tokens": 1521542,
       "files": 3413,
-      "share": 0.0436
-    },
-    {
-      "name": "docs",
-      "tokens": 849420,
-      "files": 492,
-      "share": 0.0243
+      "share": 0.0443
     },
     {
       "name": "(root files)",
-      "tokens": 834682,
+      "tokens": 882628,
       "files": 39,
-      "share": 0.0239
+      "share": 0.0257
+    },
+    {
+      "name": "docs",
+      "tokens": 853428,
+      "files": 492,
+      "share": 0.0248
     },
     {
       "name": "crates",
-      "tokens": 767582,
-      "files": 1248,
-      "share": 0.022
+      "tokens": 773408,
+      "files": 1250,
+      "share": 0.0225
     },
     {
       "name": "patches",
       "tokens": 472698,
       "files": 14,
-      "share": 0.0135
+      "share": 0.0138
     },
     {
       "name": "scripts",
-      "tokens": 166987,
-      "files": 109,
-      "share": 0.0048
+      "tokens": 187801,
+      "files": 122,
+      "share": 0.0055
     },
     {
       "name": "errors",
-      "tokens": 149282,
+      "tokens": 149856,
       "files": 269,
-      "share": 0.0043
+      "share": 0.0044
     },
     {
       "name": "bench",
-      "tokens": 144296,
+      "tokens": 144310,
       "files": 325,
-      "share": 0.0041
+      "share": 0.0042
     },
     {
       "name": "evals",
       "tokens": 130660,
       "files": 550,
-      "share": 0.0037
+      "share": 0.0038
     },
     {
       "name": "rspack",
@@ -118,7 +118,7 @@
     },
     {
       "name": ".agents",
-      "tokens": 117504,
+      "tokens": 117752,
       "files": 56,
       "share": 0.0034
     },
@@ -126,23 +126,23 @@
       "name": "apps",
       "tokens": 74631,
       "files": 58,
-      "share": 0.0021
+      "share": 0.0022
     },
     {
       "name": "skills",
-      "tokens": 41903,
+      "tokens": 41984,
       "files": 19,
       "share": 0.0012
     },
     {
       "name": "review",
-      "tokens": 32207,
+      "tokens": 32567,
       "files": 69,
       "share": 0.0009
     },
     {
       "name": "contributing",
-      "tokens": 12663,
+      "tokens": 12717,
       "files": 14,
       "share": 0.0004
     },
@@ -153,42 +153,42 @@
       "share": 0.0003
     }
   ],
-  "foldersOmitted": 10,
+  "foldersOmitted": 11,
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 212,
-      "tokens": 19918624,
-      "share": 0.5707
+      "count": 207,
+      "tokens": 19144420,
+      "share": 0.557
     },
     "noise": {
-      "tokens": 7537205,
-      "files": 468,
-      "share": 0.2159,
+      "tokens": 7228840,
+      "files": 463,
+      "share": 0.2103,
       "kinds": [
         {
           "kind": "minified",
-          "tokens": 5321457,
-          "files": 118,
-          "share": 0.1525
+          "tokens": 5007875,
+          "files": 112,
+          "share": 0.1457
         },
         {
           "kind": "lockfile",
-          "tokens": 1404724,
+          "tokens": 1403460,
           "files": 15,
-          "share": 0.0402
+          "share": 0.0408
         },
         {
           "kind": "svg",
-          "tokens": 528479,
-          "files": 213,
-          "share": 0.0151
+          "tokens": 528502,
+          "files": 214,
+          "share": 0.0154
         },
         {
           "kind": "generated",
-          "tokens": 274030,
+          "tokens": 280488,
           "files": 108,
-          "share": 0.0079
+          "share": 0.0082
         },
         {
           "kind": "snapshot",
@@ -203,160 +203,160 @@
     {
       "path": "packages/next/src/compiled/webpack/bundle5.js",
       "tokens": 775549,
-      "share": 0.0222,
+      "share": 0.0226,
       "bytes": 2582597,
       "noise": "minified"
     },
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 657785,
-      "share": 0.0188,
-      "bytes": 1438421,
+      "tokens": 656513,
+      "share": 0.0191,
+      "bytes": 1435596,
       "noise": "lockfile"
     },
     {
       "path": "turbopack/crates/turbopack-ecmascript/tests/benches/packages-bundle.js",
       "tokens": 568116,
-      "share": 0.0163,
+      "share": 0.0165,
       "bytes": 2158740
     },
     {
       "path": "turbopack/crates/turbopack-ecmascript/tests/analyzer/graph/react-dom-production/resolved-effects.snapshot",
       "tokens": 507818,
-      "share": 0.0145,
+      "share": 0.0148,
       "bytes": 1557486
     },
     {
       "path": ".github/actions/validate-docs-links/dist/index.js",
       "tokens": 489468,
-      "share": 0.014,
+      "share": 0.0142,
       "bytes": 1319314,
       "noise": "minified"
     },
     {
       "path": "packages/next/src/compiled/babel-packages/packages-bundle.js",
       "tokens": 463362,
-      "share": 0.0133,
+      "share": 0.0135,
       "bytes": 1540090,
       "noise": "minified"
     },
     {
       "path": "patches/@vercel__og@1.0.1.patch",
       "tokens": 460458,
-      "share": 0.0132,
+      "share": 0.0134,
       "bytes": 1135576
     },
     {
       "path": "test/rspack-build-tests-manifest.json",
-      "tokens": 388289,
-      "share": 0.0111,
-      "bytes": 1722331
+      "tokens": 388489,
+      "share": 0.0113,
+      "bytes": 1723024
     },
     {
       "path": "packages/next/src/compiled/babel/bundle.js",
       "tokens": 381434,
-      "share": 0.0109,
+      "share": 0.0111,
       "bytes": 1364747,
       "noise": "minified"
     },
     {
       "path": "examples/cms-buttercms/css/fonts/LineIcons.svg",
       "tokens": 378836,
-      "share": 0.0109,
+      "share": 0.011,
       "bytes": 593511,
       "noise": "svg"
     },
     {
       "path": "turbopack/crates/turbopack-tracing/tests/node-file-trace/pnpm-lock.yaml",
       "tokens": 359548,
-      "share": 0.0103,
+      "share": 0.0105,
       "bytes": 762024,
       "noise": "lockfile"
     },
     {
       "path": "test/rspack-dev-tests-manifest.json",
-      "tokens": 358090,
-      "share": 0.0103,
-      "bytes": 1587569
+      "tokens": 358292,
+      "share": 0.0104,
+      "bytes": 1588266
     },
     {
       "path": ".github/actions/next-integration-stat/dist/index.js",
       "tokens": 344142,
-      "share": 0.0099,
+      "share": 0.01,
       "bytes": 1156183
     },
     {
       "path": ".github/actions/needs-triage/dist/index.js",
       "tokens": 326935,
-      "share": 0.0094,
+      "share": 0.0095,
       "bytes": 888268,
       "noise": "minified"
     },
     {
       "path": "packages/next/src/compiled/@vercel/og/index.node.js",
       "tokens": 309970,
-      "share": 0.0089,
+      "share": 0.009,
       "bytes": 837359
     },
     {
       "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-profiling.development.js",
       "tokens": 264697,
-      "share": 0.0076,
+      "share": 0.0077,
       "bytes": 1299293
-    },
-    {
-      "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-unstable_testing.development.js",
-      "tokens": 264685,
-      "share": 0.0076,
-      "bytes": 1298771
     },
     {
       "path": "packages/next/src/compiled/react-dom-experimental/cjs/react-dom-client.development.js",
       "tokens": 261058,
-      "share": 0.0075,
+      "share": 0.0076,
       "bytes": 1282226
     },
     {
       "path": "packages/next/src/compiled/@vercel/og/index.edge.js",
       "tokens": 253392,
-      "share": 0.0073,
+      "share": 0.0074,
       "bytes": 738910
     },
     {
       "path": "packages/font/src/google/index.ts",
       "tokens": 249325,
-      "share": 0.0071,
+      "share": 0.0073,
       "bytes": 871681
     },
     {
       "path": "packages/next/src/compiled/react-dom/cjs/react-dom-profiling.development.js",
       "tokens": 246420,
-      "share": 0.0071,
+      "share": 0.0072,
       "bytes": 1203271
     },
     {
       "path": "turbopack/crates/turbopack-ecmascript/tests/benches/app-page-turbo.runtime.prod.js",
       "tokens": 244654,
-      "share": 0.007,
+      "share": 0.0071,
       "bytes": 1089700
     },
     {
       "path": "test/e2e/api-support/big.json",
       "tokens": 244627,
-      "share": 0.007,
+      "share": 0.0071,
       "bytes": 1191672
     },
     {
       "path": "packages/next/src/compiled/react-dom/cjs/react-dom-client.development.js",
       "tokens": 242765,
-      "share": 0.007,
+      "share": 0.0071,
       "bytes": 1186139
     },
     {
       "path": "packages/next/src/compiled/@edge-runtime/primitives/load.js",
       "tokens": 233830,
-      "share": 0.0067,
+      "share": 0.0068,
       "bytes": 800754
+    },
+    {
+      "path": "packages/next/src/compiled/@edge-runtime/primitives/fetch.js",
+      "tokens": 232853,
+      "share": 0.0068,
+      "bytes": 796597
     }
   ]
 }

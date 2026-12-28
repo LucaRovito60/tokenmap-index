@@ -3,343 +3,343 @@
   "repo": "ollama/ollama",
   "category": "ai",
   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-  "stars": 190931,
-  "commit": "660a5de9ac871df5414594320a133d21b101f6d6",
-  "scannedAt": "2026-12-21T13:00:40.716Z",
+  "stars": 191701,
+  "commit": "6f1fe30200629b1fe58bd3307e698ba2cfef65da",
+  "scannedAt": "2026-12-28T14:19:16.167Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 9990334,
-    "bytes": 28664631,
-    "files": 1989,
-    "skippedFiles": 69
+    "tokens": 10348524,
+    "bytes": 29926539,
+    "files": 2125,
+    "skippedFiles": 68
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 78.0495
+      "share": 80.8478
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 49.9517
+      "share": 51.7426
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 9.9903
+      "share": 10.3485
     }
   ],
   "folders": [
     {
+      "name": "tokenizer",
+      "tokens": 3348187,
+      "files": 39,
+      "share": 0.3235
+    },
+    {
       "name": "mlxrunner",
-      "tokens": 4874514,
-      "files": 556,
-      "share": 0.4879
+      "tokens": 1573644,
+      "files": 526,
+      "share": 0.1521
     },
     {
       "name": "app",
-      "tokens": 1314614,
+      "tokens": 1315452,
       "files": 244,
-      "share": 0.1316
+      "share": 0.1271
     },
     {
       "name": "cmd",
-      "tokens": 699211,
-      "files": 116,
-      "share": 0.07
+      "tokens": 856524,
+      "files": 182,
+      "share": 0.0828
     },
     {
       "name": "model",
-      "tokens": 663784,
+      "tokens": 667414,
       "files": 194,
-      "share": 0.0664
+      "share": 0.0645
     },
     {
       "name": "server",
-      "tokens": 397845,
-      "files": 79,
-      "share": 0.0398
+      "tokens": 398025,
+      "files": 82,
+      "share": 0.0385
     },
     {
       "name": "integration",
-      "tokens": 385493,
+      "tokens": 385926,
       "files": 39,
-      "share": 0.0386
+      "share": 0.0373
     },
     {
       "name": "mlx",
-      "tokens": 272255,
-      "files": 131,
-      "share": 0.0273
+      "tokens": 271271,
+      "files": 130,
+      "share": 0.0262
     },
     {
       "name": "docs",
-      "tokens": 184185,
-      "files": 92,
-      "share": 0.0184
+      "tokens": 185273,
+      "files": 93,
+      "share": 0.0179
     },
     {
       "name": "create",
-      "tokens": 149272,
+      "tokens": 150601,
       "files": 79,
-      "share": 0.0149
+      "share": 0.0146
     },
     {
-      "name": "openai",
-      "tokens": 105173,
-      "files": 13,
-      "share": 0.0105
+      "name": "agent",
+      "tokens": 128417,
+      "files": 50,
+      "share": 0.0124
     },
     {
       "name": "llm",
-      "tokens": 100088,
-      "files": 33,
-      "share": 0.01
+      "tokens": 106559,
+      "files": 35,
+      "share": 0.0103
+    },
+    {
+      "name": "openai",
+      "tokens": 105514,
+      "files": 13,
+      "share": 0.0102
     },
     {
       "name": "internal",
-      "tokens": 98561,
-      "files": 29,
-      "share": 0.0099
+      "tokens": 103913,
+      "files": 34,
+      "share": 0.01
     },
     {
       "name": "middleware",
-      "tokens": 87632,
+      "tokens": 90534,
       "files": 16,
-      "share": 0.0088
+      "share": 0.0087
     },
     {
       "name": "compatmigrate",
       "tokens": 76540,
       "files": 34,
-      "share": 0.0077
+      "share": 0.0074
     },
     {
       "name": "llama",
-      "tokens": 68818,
-      "files": 11,
-      "share": 0.0069
+      "tokens": 69610,
+      "files": 13,
+      "share": 0.0067
     },
     {
       "name": "discover",
-      "tokens": 50489,
+      "tokens": 50310,
       "files": 31,
-      "share": 0.0051
+      "share": 0.0049
     },
     {
       "name": "transfer",
-      "tokens": 46638,
+      "tokens": 46744,
       "files": 8,
-      "share": 0.0047
+      "share": 0.0045
     },
     {
       "name": "api",
-      "tokens": 37561,
+      "tokens": 37614,
       "files": 13,
-      "share": 0.0038
-    },
-    {
-      "name": "scripts",
-      "tokens": 35553,
-      "files": 14,
       "share": 0.0036
-    },
-    {
-      "name": "anthropic",
-      "tokens": 33454,
-      "files": 5,
-      "share": 0.0033
     }
   ],
-  "foldersOmitted": 21,
+  "foldersOmitted": 23,
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 38,
-      "tokens": 5354655,
-      "share": 0.536
+      "count": 40,
+      "tokens": 5399318,
+      "share": 0.5217
     },
     "noise": {
-      "tokens": 383559,
+      "tokens": 384109,
       "files": 53,
-      "share": 0.0384,
+      "share": 0.0371,
       "kinds": [
         {
           "kind": "lockfile",
-          "tokens": 194016,
+          "tokens": 194566,
           "files": 2,
-          "share": 0.0194
+          "share": 0.0188
         },
         {
           "kind": "generated",
           "tokens": 118168,
           "files": 21,
-          "share": 0.0118
+          "share": 0.0114
         },
         {
           "kind": "svg",
           "tokens": 71375,
           "files": 30,
-          "share": 0.0071
+          "share": 0.0069
         }
       ]
     }
   },
   "files": [
     {
-      "path": "mlxrunner/tokenizer/testdata/llama3.2/vocab.bpe",
+      "path": "tokenizer/testdata/llama3.2/vocab.bpe",
       "tokens": 1880935,
-      "share": 0.1883,
+      "share": 0.1818,
       "bytes": 3243736
     },
     {
-      "path": "mlxrunner/tokenizer/testdata/llama3.2/encoder.json",
+      "path": "tokenizer/testdata/llama3.2/encoder.json",
       "tokens": 1369838,
-      "share": 0.1371,
+      "share": 0.1324,
       "bytes": 2748871
     },
     {
       "path": "app/webview/WebView2.h",
       "tokens": 626034,
-      "share": 0.0627,
+      "share": 0.0605,
       "bytes": 2471734
     },
     {
       "path": "app/ui/app/package-lock.json",
       "tokens": 182969,
-      "share": 0.0183,
+      "share": 0.0177,
       "bytes": 477555,
       "noise": "lockfile"
     },
     {
       "path": "integration/audio_test_data_test.go",
       "tokens": 152059,
-      "share": 0.0152,
+      "share": 0.0147,
       "bytes": 224796
     },
     {
       "path": "integration/testdata/embed.json",
       "tokens": 74351,
-      "share": 0.0074,
+      "share": 0.0072,
       "bytes": 131796
     },
     {
       "path": "cmd/bench/prompts/HumanEval.jsonl",
       "tokens": 71508,
-      "share": 0.0072,
+      "share": 0.0069,
       "bytes": 214438
     },
     {
       "path": "mlx/generated.h",
       "tokens": 68146,
-      "share": 0.0068,
+      "share": 0.0066,
       "bytes": 266034,
       "noise": "generated"
     },
     {
       "path": "mlxrunner/testdata/qwen35_yarn.json",
       "tokens": 62019,
-      "share": 0.0062,
+      "share": 0.006,
       "bytes": 133103
+    },
+    {
+      "path": "llm/llama_server_test.go",
+      "tokens": 47193,
+      "share": 0.0046,
+      "bytes": 151831
     },
     {
       "path": "llama/compat/llama-ollama-compat.cpp",
       "tokens": 46395,
-      "share": 0.0046,
+      "share": 0.0045,
       "bytes": 171133
-    },
-    {
-      "path": "llm/llama_server_test.go",
-      "tokens": 42024,
-      "share": 0.0042,
-      "bytes": 135787
     },
     {
       "path": "integration/vision_test_data_test.go",
       "tokens": 41622,
-      "share": 0.0042,
+      "share": 0.004,
       "bytes": 61789
     },
     {
       "path": "docs/openapi.yaml",
       "tokens": 40577,
-      "share": 0.0041,
+      "share": 0.0039,
       "bytes": 180889
     },
     {
       "path": "cmd/launch/launch_test.go",
-      "tokens": 40070,
-      "share": 0.004,
-      "bytes": 150593
+      "tokens": 40136,
+      "share": 0.0039,
+      "bytes": 150839
     },
     {
       "path": "cmd/launch/codex_app_test.go",
-      "tokens": 39552,
-      "share": 0.004,
-      "bytes": 131437
+      "tokens": 39561,
+      "share": 0.0038,
+      "bytes": 131498
     },
     {
       "path": "openai/responses_test.go",
       "tokens": 36976,
-      "share": 0.0037,
+      "share": 0.0036,
       "bytes": 125520
     },
     {
       "path": "app/webview/webview.h",
       "tokens": 33307,
-      "share": 0.0033,
+      "share": 0.0032,
       "bytes": 132574
     },
     {
-      "path": "server/routes_generate_test.go",
-      "tokens": 32840,
-      "share": 0.0033,
-      "bytes": 110640
+      "path": "server/routes_create_test.go",
+      "tokens": 32423,
+      "share": 0.0031,
+      "bytes": 106875
     },
     {
-      "path": "server/routes_create_test.go",
-      "tokens": 32046,
-      "share": 0.0032,
-      "bytes": 105622
+      "path": "cmd/cmd_test.go",
+      "tokens": 31640,
+      "share": 0.0031,
+      "bytes": 110389
+    },
+    {
+      "path": "server/routes.go",
+      "tokens": 31321,
+      "share": 0.003,
+      "bytes": 114658
     },
     {
       "path": "app/cmd/app/app_darwin_test.go",
       "tokens": 31251,
-      "share": 0.0031,
+      "share": 0.003,
       "bytes": 117231
-    },
-    {
-      "path": "cmd/cmd_test.go",
-      "tokens": 31233,
-      "share": 0.0031,
-      "bytes": 108908
-    },
-    {
-      "path": "server/routes.go",
-      "tokens": 30842,
-      "share": 0.0031,
-      "bytes": 112753
     },
     {
       "path": "mlx/generated.c",
       "tokens": 29815,
-      "share": 0.003,
+      "share": 0.0029,
       "bytes": 113126,
       "noise": "generated"
     },
     {
-      "path": "middleware/anthropic_test.go",
-      "tokens": 27277,
+      "path": "llm/llama_server.go",
+      "tokens": 28433,
       "share": 0.0027,
-      "bytes": 98307
+      "bytes": 104519
     },
     {
-      "path": "llm/llama_server.go",
-      "tokens": 27234,
+      "path": "middleware/anthropic_test.go",
+      "tokens": 28347,
       "share": 0.0027,
-      "bytes": 100034
+      "bytes": 101950
+    },
+    {
+      "path": "server/routes_generate_test.go",
+      "tokens": 27713,
+      "share": 0.0027,
+      "bytes": 95693
     }
   ]
 }

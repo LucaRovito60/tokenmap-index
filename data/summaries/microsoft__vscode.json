@@ -3,74 +3,74 @@
   "repo": "microsoft/vscode",
   "category": "app",
   "description": "Visual Studio Code",
-  "stars": 194615,
-  "commit": "5752945b2d8eb4caadb1b01aa3dfd02858643701",
-  "scannedAt": "2026-12-21T13:01:20.869Z",
+  "stars": 194816,
+  "commit": "97b635a8255ca02a193f0b871d14739430fa1589",
+  "scannedAt": "2026-12-28T14:20:24.752Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 81793828,
-    "bytes": 318109364,
-    "files": 21399,
+    "tokens": 81895982,
+    "bytes": 318519840,
+    "files": 21429,
     "skippedFiles": 342
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 639.0143
+      "share": 639.8124
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 408.9691
+      "share": 409.4799
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 81.7938
+      "share": 81.896
     }
   ],
   "folders": [
     {
       "name": "src",
-      "tokens": 56290715,
-      "files": 14011,
-      "share": 0.6882
+      "tokens": 56388515,
+      "files": 14040,
+      "share": 0.6885
     },
     {
       "name": "extensions",
-      "tokens": 21480657,
-      "files": 5894,
-      "share": 0.2626
+      "tokens": 21483527,
+      "files": 5895,
+      "share": 0.2623
     },
     {
       "name": "build",
-      "tokens": 1284610,
+      "tokens": 1286503,
       "files": 591,
       "share": 0.0157
     },
     {
       "name": ".github",
-      "tokens": 604476,
+      "tokens": 604626,
       "files": 223,
       "share": 0.0074
     },
     {
       "name": "(root files)",
-      "tokens": 486909,
+      "tokens": 485898,
       "files": 30,
-      "share": 0.006
+      "share": 0.0059
     },
     {
       "name": "cli",
-      "tokens": 446626,
+      "tokens": 446424,
       "files": 93,
       "share": 0.0055
     },
     {
       "name": "test",
-      "tokens": 422640,
+      "tokens": 423192,
       "files": 222,
       "share": 0.0052
     },
@@ -82,7 +82,7 @@
     },
     {
       "name": "scripts",
-      "tokens": 177211,
+      "tokens": 177295,
       "files": 73,
       "share": 0.0022
     },
@@ -112,7 +112,7 @@
     },
     {
       "name": "remote",
-      "tokens": 26110,
+      "tokens": 26128,
       "files": 5,
       "share": 0.0003
     },
@@ -133,36 +133,36 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 566,
-      "tokens": 32626840,
-      "share": 0.3989
+      "count": 558,
+      "tokens": 32487626,
+      "share": 0.3967
     },
     "noise": {
-      "tokens": 3564632,
+      "tokens": 3529670,
       "files": 977,
-      "share": 0.0436,
+      "share": 0.0431,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 1633541,
           "files": 472,
-          "share": 0.02
+          "share": 0.0199
         },
         {
           "kind": "snapshot",
-          "tokens": 1048991,
+          "tokens": 1015215,
           "files": 480,
-          "share": 0.0128
+          "share": 0.0124
         },
         {
           "kind": "lockfile",
-          "tokens": 535381,
+          "tokens": 534192,
           "files": 9,
           "share": 0.0065
         },
         {
           "kind": "generated",
-          "tokens": 273743,
+          "tokens": 273746,
           "files": 15,
           "share": 0.0033
         },
@@ -190,21 +190,21 @@
     },
     {
       "path": "src/vs/platform/agentHost/test/node/agentService.test.ts",
-      "tokens": 624293,
+      "tokens": 624401,
       "share": 0.0076,
-      "bytes": 2654672
+      "bytes": 2655263
     },
     {
       "path": "src/vs/platform/agentHost/test/node/copilotAgentSession.test.ts",
-      "tokens": 555435,
-      "share": 0.0068,
-      "bytes": 2256480
+      "tokens": 552700,
+      "share": 0.0067,
+      "bytes": 2244995
     },
     {
       "path": "src/vs/platform/agentHost/test/node/copilotAgent.test.ts",
-      "tokens": 491799,
+      "tokens": 491985,
       "share": 0.006,
-      "bytes": 2020660
+      "bytes": 2021519
     },
     {
       "path": "src/vs/workbench/contrib/chat/test/browser/agentSessions/agentHostChatContribution.test.ts",
@@ -220,9 +220,9 @@
     },
     {
       "path": "pnpm-lock.yaml",
-      "tokens": 360736,
+      "tokens": 359725,
       "share": 0.0044,
-      "bytes": 773503,
+      "bytes": 771438,
       "noise": "lockfile"
     },
     {
@@ -259,7 +259,7 @@
     {
       "path": "extensions/latex/syntaxes/cpp-grammar-bailout.tmLanguage.json",
       "tokens": 241513,
-      "share": 0.003,
+      "share": 0.0029,
       "bytes": 684590
     },
     {
@@ -311,16 +311,16 @@
       "bytes": 840645
     },
     {
-      "path": "src/vs/platform/agentHost/node/copilot/copilotAgentSession.ts",
-      "tokens": 198420,
-      "share": 0.0024,
-      "bytes": 830053
-    },
-    {
       "path": "extensions/vscode-colorize-tests/test/colorize-results/test_css.json",
       "tokens": 197949,
       "share": 0.0024,
       "bytes": 545979
+    },
+    {
+      "path": "src/vs/platform/agentHost/node/copilot/copilotAgentSession.ts",
+      "tokens": 197518,
+      "share": 0.0024,
+      "bytes": 826259
     },
     {
       "path": "src/vs/workbench/contrib/welcomeGettingStarted/common/media/multi-file-edits.svg",

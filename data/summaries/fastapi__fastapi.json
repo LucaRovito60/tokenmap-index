@@ -3,74 +3,74 @@
   "repo": "fastapi/fastapi",
   "category": "framework",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-  "stars": 105608,
-  "commit": "a667b69cae38ac7bfb8cf63c6d1ab4fa06967afe",
-  "scannedAt": "2026-12-21T12:59:49.642Z",
+  "stars": 105834,
+  "commit": "daed8bb9bb6b89cfff877aa7014fe82d6352add1",
+  "scannedAt": "2026-12-28T14:18:26.813Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 8381102,
-    "bytes": 25362120,
-    "files": 3114,
+    "tokens": 8448304,
+    "bytes": 25528837,
+    "files": 3126,
     "skippedFiles": 191
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 65.4774
+      "share": 66.0024
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 41.9055
+      "share": 42.2415
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 8.3811
+      "share": 8.4483
     }
   ],
   "folders": [
     {
       "name": "docs",
-      "tokens": 7047571,
-      "files": 1785,
-      "share": 0.8409
+      "tokens": 7050021,
+      "files": 1786,
+      "share": 0.8345
     },
     {
       "name": "tests",
-      "tokens": 649378,
-      "files": 664,
+      "tokens": 654900,
+      "files": 669,
       "share": 0.0775
     },
     {
       "name": "(root files)",
-      "tokens": 380417,
+      "tokens": 436067,
       "files": 8,
-      "share": 0.0454
+      "share": 0.0516
     },
     {
       "name": "fastapi",
-      "tokens": 185894,
-      "files": 66,
-      "share": 0.0222
+      "tokens": 188778,
+      "files": 68,
+      "share": 0.0223
     },
     {
       "name": "docs_src",
-      "tokens": 56690,
-      "files": 497,
-      "share": 0.0068
+      "tokens": 56984,
+      "files": 501,
+      "share": 0.0067
     },
     {
       "name": "scripts",
-      "tokens": 44565,
+      "tokens": 44570,
       "files": 67,
       "share": 0.0053
     },
     {
       "name": ".github",
-      "tokens": 16587,
+      "tokens": 16984,
       "files": 27,
       "share": 0.002
     }
@@ -80,25 +80,25 @@
     "largeFiles": {
       "thresholdTokens": 20000,
       "count": 32,
-      "tokens": 4521621,
-      "share": 0.5395
+      "tokens": 4580136,
+      "share": 0.5421
     },
     "noise": {
-      "tokens": 4330905,
+      "tokens": 4386503,
       "files": 58,
-      "share": 0.5167,
+      "share": 0.5192,
       "kinds": [
         {
           "kind": "svg",
           "tokens": 3958755,
           "files": 56,
-          "share": 0.4723
+          "share": 0.4686
         },
         {
           "kind": "lockfile",
-          "tokens": 369229,
+          "tokens": 424827,
           "files": 1,
-          "share": 0.0441
+          "share": 0.0503
         },
         {
           "kind": "generated",
@@ -113,62 +113,62 @@
     {
       "path": "docs/en/docs/img/deployment/https/https03.drawio.svg",
       "tokens": 822642,
-      "share": 0.0982,
+      "share": 0.0974,
       "bytes": 1230733,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/deployment/https/https.drawio.svg",
       "tokens": 425072,
-      "share": 0.0507,
+      "share": 0.0503,
       "bytes": 662904,
       "noise": "svg"
     },
     {
+      "path": "uv.lock",
+      "tokens": 424827,
+      "share": 0.0503,
+      "bytes": 908969,
+      "noise": "lockfile"
+    },
+    {
       "path": "docs/en/docs/img/deployment/https/https06.drawio.svg",
       "tokens": 418994,
-      "share": 0.05,
+      "share": 0.0496,
       "bytes": 642102,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/deployment/https/https05.drawio.svg",
       "tokens": 418123,
-      "share": 0.0499,
+      "share": 0.0495,
       "bytes": 639231,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/tutorial/bigger-applications/package.drawio.svg",
       "tokens": 411800,
-      "share": 0.0491,
+      "share": 0.0487,
       "bytes": 618917,
       "noise": "svg"
     },
     {
-      "path": "uv.lock",
-      "tokens": 369229,
-      "share": 0.0441,
-      "bytes": 789677,
-      "noise": "lockfile"
-    },
-    {
       "path": "docs/en/docs/img/sponsors/fern.svg",
       "tokens": 238074,
-      "share": 0.0284,
+      "share": 0.0282,
       "bytes": 357652,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/release-notes.md",
-      "tokens": 235629,
-      "share": 0.0281,
-      "bytes": 749735
+      "tokens": 236709,
+      "share": 0.028,
+      "bytes": 753330
     },
     {
       "path": "docs/en/docs/img/sponsors/jina.svg",
       "tokens": 102200,
-      "share": 0.0122,
+      "share": 0.0121,
       "bytes": 220435,
       "noise": "svg"
     },
@@ -182,35 +182,35 @@
     {
       "path": "docs/en/docs/img/sponsors/cryptapi-banner.svg",
       "tokens": 80938,
-      "share": 0.0097,
+      "share": 0.0096,
       "bytes": 133690,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/sponsors/databento.svg",
       "tokens": 74525,
-      "share": 0.0089,
+      "share": 0.0088,
       "bytes": 122267,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/sponsors/cryptapi.svg",
       "tokens": 67868,
-      "share": 0.0081,
+      "share": 0.008,
       "bytes": 111142,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/sponsors/docarray.svg",
       "tokens": 67482,
-      "share": 0.0081,
+      "share": 0.008,
       "bytes": 129629,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/sponsors/imgwhale.svg",
       "tokens": 64137,
-      "share": 0.0077,
+      "share": 0.0076,
       "bytes": 108995,
       "noise": "svg"
     },
@@ -224,22 +224,22 @@
     {
       "path": "docs/en/docs/img/sponsors/jina2.svg",
       "tokens": 60381,
-      "share": 0.0072,
+      "share": 0.0071,
       "bytes": 108837,
       "noise": "svg"
     },
     {
       "path": "docs/en/docs/img/sponsors/docarray-top-banner.svg",
       "tokens": 56899,
-      "share": 0.0068,
+      "share": 0.0067,
       "bytes": 110000,
       "noise": "svg"
     },
     {
       "path": "fastapi/routing.py",
-      "tokens": 53766,
-      "share": 0.0064,
-      "bytes": 280509
+      "tokens": 55325,
+      "share": 0.0065,
+      "bytes": 288185
     },
     {
       "path": "docs/en/docs/img/sponsors/doist.svg",
@@ -256,9 +256,9 @@
     },
     {
       "path": "fastapi/applications.py",
-      "tokens": 37399,
+      "tokens": 37677,
       "share": 0.0045,
-      "bytes": 199134
+      "bytes": 200294
     },
     {
       "path": "docs/en/docs/img/sponsors/deta.svg",
@@ -270,7 +270,7 @@
     {
       "path": "docs/en/docs/img/sponsors/doist-banner.svg",
       "tokens": 30719,
-      "share": 0.0037,
+      "share": 0.0036,
       "bytes": 53417,
       "noise": "svg"
     },

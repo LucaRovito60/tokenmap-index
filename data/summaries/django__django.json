@@ -3,14 +3,14 @@
   "repo": "django/django",
   "category": "framework",
   "description": "The Web framework for perfectionists with deadlines.",
-  "stars": 90273,
-  "commit": "75c356457b9c742933124e6dc2eb7422135c5c30",
-  "scannedAt": "2026-12-21T12:59:59.805Z",
+  "stars": 90418,
+  "commit": "bb4be85f88aa6535bcebf2cf2f7ea5661d8b45b5",
+  "scannedAt": "2026-12-28T14:18:38.403Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 9392081,
-    "bytes": 38081540,
+    "tokens": 9392096,
+    "bytes": 38081621,
     "files": 5729,
     "skippedFiles": 1379
   },
@@ -18,12 +18,12 @@
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 73.3756
+      "share": 73.3758
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 46.9604
+      "share": 46.9605
     },
     {
       "label": "1M",
@@ -46,7 +46,7 @@
     },
     {
       "name": "docs",
-      "tokens": 1567492,
+      "tokens": 1567507,
       "files": 705,
       "share": 0.1669
     },

@@ -3,9 +3,9 @@
   "repo": "tailwindlabs/tailwindcss",
   "category": "tooling",
   "description": "A utility-first CSS framework for rapid UI development.",
-  "stars": 99240,
+  "stars": 99315,
   "commit": "4a74dde2ee972de7f58548ac6f8b626ffc19f002",
-  "scannedAt": "2026-12-21T12:58:56.976Z",
+  "scannedAt": "2026-12-28T14:17:21.925Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {

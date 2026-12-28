@@ -3,92 +3,92 @@
   "repo": "nodejs/node",
   "category": "runtime",
   "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-  "stars": 122655,
-  "commit": "86c68e6449cefc7038cb7a33f9cab3d87de0dcd9",
-  "scannedAt": "2026-12-21T13:00:24.417Z",
+  "stars": 122775,
+  "commit": "9f4a64fbfc6ceeace5b06f794530b8af88bafca1",
+  "scannedAt": "2026-12-28T14:18:55.622Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 225951277,
-    "bytes": 661360467,
-    "files": 57225,
+    "tokens": 226049462,
+    "bytes": 661731060,
+    "files": 57342,
     "skippedFiles": 892
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 1765.2444
+      "share": 1766.0114
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 1129.7564
+      "share": 1130.2473
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 225.9513
+      "share": 226.0495
     }
   ],
   "folders": [
     {
       "name": "deps",
-      "tokens": 194521489,
-      "files": 41520,
-      "share": 0.8609
+      "tokens": 194459319,
+      "files": 41503,
+      "share": 0.8603
     },
     {
       "name": "test",
-      "tokens": 19432601,
-      "files": 13386,
-      "share": 0.086
+      "tokens": 19519234,
+      "files": 13511,
+      "share": 0.0863
     },
     {
       "name": "doc",
-      "tokens": 6221550,
+      "tokens": 6243356,
       "files": 165,
-      "share": 0.0275
+      "share": 0.0276
     },
     {
       "name": "src",
-      "tokens": 1940384,
-      "files": 501,
-      "share": 0.0086
+      "tokens": 1969452,
+      "files": 505,
+      "share": 0.0087
     },
     {
       "name": "tools",
-      "tokens": 1641212,
-      "files": 350,
+      "tokens": 1643814,
+      "files": 351,
       "share": 0.0073
     },
     {
       "name": "lib",
-      "tokens": 1559137,
-      "files": 445,
-      "share": 0.0069
+      "tokens": 1578755,
+      "files": 448,
+      "share": 0.007
     },
     {
       "name": "benchmark",
-      "tokens": 306915,
-      "files": 696,
+      "tokens": 307704,
+      "files": 698,
       "share": 0.0014
     },
     {
       "name": "(root files)",
-      "tokens": 222911,
+      "tokens": 223096,
       "files": 39,
       "share": 0.001
     },
     {
       "name": ".github",
-      "tokens": 60655,
-      "files": 61,
+      "tokens": 60075,
+      "files": 60,
       "share": 0.0003
     },
     {
       "name": "typings",
-      "tokens": 41680,
+      "tokens": 41914,
       "files": 56,
       "share": 0.0002
     },
@@ -115,13 +115,13 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 1549,
-      "tokens": 143151503,
-      "share": 0.6336
+      "count": 1550,
+      "tokens": 143200557,
+      "share": 0.6335
     },
     "noise": {
-      "tokens": 19702263,
-      "files": 707,
+      "tokens": 19702473,
+      "files": 710,
       "share": 0.0872,
       "kinds": [
         {
@@ -134,17 +134,17 @@
           "kind": "snapshot",
           "tokens": 6114564,
           "files": 215,
-          "share": 0.0271
+          "share": 0.027
         },
         {
           "kind": "generated",
-          "tokens": 4537501,
-          "files": 393,
+          "tokens": 4537965,
+          "files": 396,
           "share": 0.0201
         },
         {
           "kind": "lockfile",
-          "tokens": 647634,
+          "tokens": 647380,
           "files": 47,
           "share": 0.0029
         },

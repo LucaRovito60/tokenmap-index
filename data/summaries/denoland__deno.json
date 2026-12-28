@@ -3,64 +3,64 @@
   "repo": "denoland/deno",
   "category": "runtime",
   "description": "A modern runtime for JavaScript and TypeScript.",
-  "stars": 109146,
-  "commit": "e619bfc68843e4f0b4333622a979e2e9d47ae4b8",
-  "scannedAt": "2026-12-21T12:59:25.698Z",
+  "stars": 109131,
+  "commit": "5dc81de6790f4e801eb44cc78f2a313ed11b31f7",
+  "scannedAt": "2026-12-28T14:18:00.143Z",
   "toolVersion": "1.1.0",
   "tokenizer": "o200k_base (via gpt-tokenizer)",
   "totals": {
-    "tokens": 13189575,
-    "bytes": 49335870,
-    "files": 14564,
+    "tokens": 13212715,
+    "bytes": 49424424,
+    "files": 14592,
     "skippedFiles": 401
   },
   "contextWindows": [
     {
       "label": "128K",
       "tokens": 128000,
-      "share": 103.0436
+      "share": 103.2243
     },
     {
       "label": "200K",
       "tokens": 200000,
-      "share": 65.9479
+      "share": 66.0636
     },
     {
       "label": "1M",
       "tokens": 1000000,
-      "share": 13.1896
+      "share": 13.2127
     }
   ],
   "folders": [
     {
       "name": "tests",
-      "tokens": 3854404,
-      "files": 12306,
+      "tokens": 3861107,
+      "files": 12334,
       "share": 0.2922
     },
     {
       "name": "cli",
-      "tokens": 3141588,
+      "tokens": 3141684,
       "files": 507,
-      "share": 0.2382
+      "share": 0.2378
     },
     {
       "name": "ext",
-      "tokens": 2862447,
+      "tokens": 2865018,
       "files": 748,
-      "share": 0.217
+      "share": 0.2168
     },
     {
       "name": "libs",
-      "tokens": 2440433,
+      "tokens": 2450044,
       "files": 796,
-      "share": 0.185
+      "share": 0.1854
     },
     {
       "name": "(root files)",
-      "tokens": 317434,
+      "tokens": 317624,
       "files": 17,
-      "share": 0.0241
+      "share": 0.024
     },
     {
       "name": "runtime",
@@ -70,15 +70,15 @@
     },
     {
       "name": ".github",
-      "tokens": 173445,
+      "tokens": 176545,
       "files": 32,
-      "share": 0.0132
+      "share": 0.0134
     },
     {
       "name": "tools",
-      "tokens": 106996,
+      "tokens": 107865,
       "files": 67,
-      "share": 0.0081
+      "share": 0.0082
     },
     {
       "name": "doc",
@@ -109,20 +109,20 @@
   "insights": {
     "largeFiles": {
       "thresholdTokens": 20000,
-      "count": 109,
-      "tokens": 5574817,
-      "share": 0.4227
+      "count": 110,
+      "tokens": 5602147,
+      "share": 0.424
     },
     "noise": {
-      "tokens": 419815,
+      "tokens": 422377,
       "files": 101,
-      "share": 0.0318,
+      "share": 0.032,
       "kinds": [
         {
           "kind": "generated",
-          "tokens": 171614,
+          "tokens": 174176,
           "files": 22,
-          "share": 0.013
+          "share": 0.0132
         },
         {
           "kind": "lockfile",
@@ -173,32 +173,32 @@
     {
       "path": "tests/unit_node/crypto/gcmEncryptExtIV128.json",
       "tokens": 203827,
-      "share": 0.0155,
+      "share": 0.0154,
       "bytes": 543693
     },
     {
       "path": "cli/tsc/dts/lib.webworker.d.ts",
       "tokens": 186954,
-      "share": 0.0142,
+      "share": 0.0141,
       "bytes": 787183
     },
     {
       "path": "Releases.md",
-      "tokens": 181454,
-      "share": 0.0138,
-      "bytes": 672404
+      "tokens": 181644,
+      "share": 0.0137,
+      "bytes": 673076
     },
     {
       "path": "tests/integration/lsp_tests.rs",
       "tokens": 172191,
-      "share": 0.0131,
+      "share": 0.013,
       "bytes": 627825
     },
     {
       "path": ".github/workflows/ci.generated.yml",
-      "tokens": 118957,
-      "share": 0.009,
-      "bytes": 417299,
+      "tokens": 121461,
+      "share": 0.0092,
+      "bytes": 425108,
       "noise": "generated"
     },
     {
@@ -211,7 +211,7 @@
       "path": "Cargo.lock",
       "tokens": 110914,
       "share": 0.0084,
-      "bytes": 293147,
+      "bytes": 293151,
       "noise": "lockfile"
     },
     {
@@ -229,7 +229,7 @@
     {
       "path": "libs/npm/resolution/graph.rs",
       "tokens": 87773,
-      "share": 0.0067,
+      "share": 0.0066,
       "bytes": 332147
     },
     {
@@ -252,9 +252,9 @@
     },
     {
       "path": "tests/node_compat/config.jsonc",
-      "tokens": 72685,
+      "tokens": 72767,
       "share": 0.0055,
-      "bytes": 293137
+      "bytes": 293473
     },
     {
       "path": "tests/wpt/runner/expectations/WebCryptoAPI.json",
@@ -264,15 +264,15 @@
     },
     {
       "path": "libs/cli_parser/src/tests_full.rs",
-      "tokens": 65803,
+      "tokens": 66545,
       "share": 0.005,
-      "bytes": 242039
+      "bytes": 244665
     },
     {
       "path": "ext/node/ops/tls_wrap.rs",
-      "tokens": 60697,
+      "tokens": 60963,
       "share": 0.0046,
-      "bytes": 236786
+      "bytes": 237849
     },
     {
       "path": "ext/web/06_streams.js",
